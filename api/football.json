@@ -749,7 +749,20 @@
       "startTimeUTC": "2026/11/28 17:45:00 +0000",
       "endTimeUTC": "2026/11/28 20:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PREMIER SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+        "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+      },
+      {
+        "title": "SPORTDIGITAL FUSSBALL 2 AQ",
+        "type": "hls",
+        "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 4663,
@@ -770,7 +783,14 @@
       "startTimeUTC": "2026/11/28 17:45:00 +0000",
       "endTimeUTC": "2026/11/28 20:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "SPORTDIGITAL FUSSBALL - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+        "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+      }
+    ]
   },
   {
     "id": 4664,
@@ -1235,7 +1255,7 @@
     "dashStreams": []
   },
   {
-    "id": 6696,
+    "id": 6698,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -1256,7 +1276,7 @@
     "dashStreams": []
   },
   {
-    "id": 6697,
+    "id": 6699,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
