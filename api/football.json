@@ -1235,7 +1235,7 @@
     "dashStreams": []
   },
   {
-    "id": 6694,
+    "id": 6696,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -1256,7 +1256,7 @@
     "dashStreams": []
   },
   {
-    "id": 6695,
+    "id": 6697,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -1317,40 +1317,6 @@
       "endTimeUTC": "2026/11/29 15:50:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 4643,
-    "title": "Al-Ettifaq vs Al-Hilal",
-    "slug": "Al-Ettifaq-vs-Al-Hilal",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Saudi Pro League",
-      "category": "Football",
-      "teamA": "Al-Ettifaq",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
-      "teamB": "Al-Hilal",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/21895/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTimeIST": "2026-11-28 19:50:00 IST",
-      "endTimeIST": "2026-11-28 22:10:00 IST",
-      "startTimeUTC": "2026/11/28 14:20:00 +0000",
-      "endTimeUTC": "2026/11/28 16:40:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FOX SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-        "key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
-      },
-      {
-        "title": "SPORTDIGITAL FUSSBALL - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-        "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-      }
-    ]
   },
   {
     "id": 6536,
