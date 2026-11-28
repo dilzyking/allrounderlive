@@ -299,7 +299,14 @@
       "startTimeUTC": "2026/11/28 14:30:00 +0000",
       "endTimeUTC": "2026/11/28 16:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "SHAHID EN/AR - AQ",
+        "type": "dash",
+        "url": "https://shahid-sports-2-enc.edgenextcdn.net/out/v1/589aa6b16ce942388695b5b214f4ae93/index.mpd",
+        "key": "50a7f3afc00a40b38face4db639d0e4c:ad7000691326064706281a700b7d6714"
+      }
+    ]
   },
   {
     "id": 6537,
@@ -1415,7 +1422,7 @@
     "dashStreams": []
   },
   {
-    "id": 6587,
+    "id": 6591,
     "title": "1. FC Magdeburg vs Energie Cottbus",
     "slug": "1.-FC-Magdeburg-vs-Energie-Cottbus",
     "cat": "Football",
@@ -1436,7 +1443,7 @@
     "dashStreams": []
   },
   {
-    "id": 6589,
+    "id": 6593,
     "title": "1. FC Magdeburg vs Energie Cottbus",
     "slug": "1.-FC-Magdeburg-vs-Energie-Cottbus",
     "cat": "Football",
@@ -1457,7 +1464,7 @@
     "dashStreams": []
   },
   {
-    "id": 6588,
+    "id": 6592,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -1478,7 +1485,7 @@
     "dashStreams": []
   },
   {
-    "id": 6590,
+    "id": 6594,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
