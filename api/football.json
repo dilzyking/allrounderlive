@@ -711,7 +711,7 @@
     "dashStreams": []
   },
   {
-    "id": 6738,
+    "id": 6740,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -732,7 +732,7 @@
     "dashStreams": []
   },
   {
-    "id": 6739,
+    "id": 6741,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -793,45 +793,5 @@
       "endTimeUTC": "2026/11/29 15:50:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 6678,
-    "title": "Angers vs RC Lens",
-    "slug": "Angers-vs-RC-Lens",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Ligue 1",
-      "category": "Football",
-      "teamA": "Angers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1684/image",
-      "teamB": "RC Lens",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1648/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTimeIST": "2026-11-28 21:45:00 IST",
-      "endTimeIST": "2026-11-29 00:05:00 IST",
-      "startTimeUTC": "2026/11/28 16:15:00 +0000",
-      "endTimeUTC": "2026/11/28 18:35:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ovc9ckljg8/out/v1/76a556891e9447309205972ad4ae6d48/cenc.mpd",
-        "key": "f6ee12913c97cb9fe2941ba8b81c5bab:995b153c1d7c8c486c0116e5b45e4a0d"
-      },
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-      },
-      {
-        "title": "beIN SPANISH - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-      }
-    ]
   }
 ]
