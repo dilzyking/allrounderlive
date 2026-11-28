@@ -772,7 +772,7 @@
     "dashStreams": []
   },
   {
-    "id": 6715,
+    "id": 6717,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -793,7 +793,7 @@
     "dashStreams": []
   },
   {
-    "id": 6716,
+    "id": 6718,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -854,89 +854,5 @@
       "endTimeUTC": "2026/11/29 15:50:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 4174,
-    "title": "Albacete Balompié vs CD Tenerife",
-    "slug": "Albacete-Balompié-vs-CD-Tenerife",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "LaLiga 2",
-      "category": "Football",
-      "teamA": "Albacete Balompié",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2848/image",
-      "teamB": "CD Tenerife",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2822/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "startTimeIST": "2026-11-28 20:45:00 IST",
-      "endTimeIST": "2026-11-28 23:05:00 IST",
-      "startTimeUTC": "2026/11/28 15:15:00 +0000",
-      "endTimeUTC": "2026/11/28 17:35:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "LALIGA HYPEMOTION ES - AQ",
-        "type": "dash",
-        "url": "https://cache4.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-      }
-    ]
-  },
-  {
-    "id": 6677,
-    "title": "CD Eldense vs Girona FC",
-    "slug": "CD-Eldense-vs-Girona-FC",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "LaLiga 2",
-      "category": "Football",
-      "teamA": "CD Eldense",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/47321/image",
-      "teamB": "Girona FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/24264/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "startTimeIST": "2026-11-28 20:45:00 IST",
-      "endTimeIST": "2026-11-28 23:05:00 IST",
-      "startTimeUTC": "2026/11/28 15:15:00 +0000",
-      "endTimeUTC": "2026/11/28 17:35:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PlayZ TV Live",
-        "type": "dash",
-        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd",
-        "key": "5fc8da8b94c447468ffe392157f8c75e:333b934fdde4c1ee87e7f1c5dac4cb8f"
-      }
-    ]
-  },
-  {
-    "id": 4175,
-    "title": "Málaga CF vs Athletic Club",
-    "slug": "Málaga-CF-vs-Athletic-Club",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "LaLiga",
-      "category": "Football",
-      "teamA": "Málaga CF",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2830/image",
-      "teamB": "Athletic Club",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2825/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "startTimeIST": "2026-11-28 20:45:00 IST",
-      "endTimeIST": "2026-11-28 23:05:00 IST",
-      "startTimeUTC": "2026/11/28 15:15:00 +0000",
-      "endTimeUTC": "2026/11/28 17:35:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/um0kkq6pea/out/v1/49c2ad5a13d14c4a895fb77f23f93fcb/cenc.mpd",
-        "key": "c977d5dc5dd558690680f51ed66d948d:b8f0d19112c33479b9cfc6382beba457"
-      }
-    ]
   }
 ]
