@@ -225,7 +225,7 @@
     "title": "Al-Ahli vs Al-Taawoun",
     "slug": "Al-Ahli-vs-Al-Taawoun",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Saudi Pro League",
       "category": "Football",
@@ -239,14 +239,21 @@
       "startTimeUTC": "2026/11/28 17:30:00 +0000",
       "endTimeUTC": "2026/11/28 19:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nu9lmcfehr/out/v1/a64019ce0dec406a8cb5887d9cf4c656/cenc.mpd",
+        "key": "fa97cd41f480c64d263549038b855fd2:bd9ab8735a2ac117c4f77d9862510d8c"
+      }
+    ]
   },
   {
     "id": 4661,
     "title": "Charlotte FC vs Chicago Fire",
     "slug": "Charlotte-FC-vs-Chicago-Fire",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "MLS",
       "category": "Football",
@@ -267,7 +274,7 @@
     "title": "Eibar vs Burgos Club de Fútbol",
     "slug": "Eibar-vs-Burgos-Club-de-Fútbol",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "LaLiga 2",
       "category": "Football",
@@ -281,14 +288,21 @@
       "startTimeUTC": "2026/11/28 17:30:00 +0000",
       "endTimeUTC": "2026/11/28 19:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "LaLiga Hypermotion",
+        "type": "dash",
+        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+      }
+    ]
   },
   {
     "id": 6540,
     "title": "Elche vs Atlético Madrid",
     "slug": "Elche-vs-Atlético-Madrid",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "LaLiga",
       "category": "Football",
@@ -322,7 +336,7 @@
     "title": "Ipswich Town vs Aston Villa",
     "slug": "Ipswich-Town-vs-Aston-Villa",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Premier League",
       "category": "Football",
@@ -350,7 +364,7 @@
     "title": "VfB Stuttgart vs Eintracht Frankfurt",
     "slug": "VfB-Stuttgart-vs-Eintracht-Frankfurt",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Bundesliga",
       "category": "Football",
@@ -898,7 +912,7 @@
     "dashStreams": []
   },
   {
-    "id": 6702,
+    "id": 6704,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -919,7 +933,7 @@
     "dashStreams": []
   },
   {
-    "id": 6703,
+    "id": 6705,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
