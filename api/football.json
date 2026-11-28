@@ -120,7 +120,14 @@
       "startTimeUTC": "2026/11/28 17:30:00 +0000",
       "endTimeUTC": "2026/11/28 19:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "SD STREAM",
+        "type": "hls",
+        "url": "https://www.rtmpcdn.com/live/6bb289ec-5111-4049-8994-590f323f1825.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 4179,
@@ -765,7 +772,7 @@
     "dashStreams": []
   },
   {
-    "id": 6709,
+    "id": 6711,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -786,7 +793,7 @@
     "dashStreams": []
   },
   {
-    "id": 6710,
+    "id": 6712,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -847,258 +854,6 @@
       "endTimeUTC": "2026/11/29 15:50:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 4646,
-    "title": "Bodø/Glimt vs KFUM Oslo",
-    "slug": "Bodø-Glimt-vs-KFUM-Oslo",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Eliteserien",
-      "category": "Football",
-      "teamA": "Bodø/Glimt",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/656/image",
-      "teamB": "KFUM Oslo",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/786/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/20/image/dark",
-      "startTimeIST": "2026-11-28 20:30:00 IST",
-      "endTimeIST": "2026-11-28 22:50:00 IST",
-      "startTimeUTC": "2026/11/28 15:00:00 +0000",
-      "endTimeUTC": "2026/11/28 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD STREAM",
-        "type": "hls",
-        "url": "https://live1.quickscoreboardz.com/live/channel18/playlist.m3u8?wsSecret=bb6fb17e307bad9b72ab4ea942992409&wsABSTime=1795919112",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 4647,
-    "title": "Derby County vs Watford",
-    "slug": "Derby-County-vs-Watford",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Championship",
-      "category": "Football",
-      "teamA": "Derby County",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/27/image",
-      "teamB": "Watford",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/24/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-11-28 20:30:00 IST",
-      "endTimeIST": "2026-11-28 22:50:00 IST",
-      "startTimeUTC": "2026/11/28 15:00:00 +0000",
-      "endTimeUTC": "2026/11/28 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD STREAM",
-        "type": "hls",
-        "url": "https://live1.quickscoreboardz.com/live/channel66/playlist.m3u8?wsSecret=f2221122317774f1f32a7c57b4d30247&wsABSTime=1795919484",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 4172,
-    "title": "Leeds United vs Coventry City",
-    "slug": "Leeds-United-vs-Coventry-City",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Premier League",
-      "category": "Football",
-      "teamA": "Leeds United",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34/image",
-      "teamB": "Coventry City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/11/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-11-28 20:30:00 IST",
-      "endTimeIST": "2026-11-28 22:50:00 IST",
-      "startTimeUTC": "2026/11/28 15:00:00 +0000",
-      "endTimeUTC": "2026/11/28 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/j8amxihvvf/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
-        "key": "78f7863d9908f8e036a0e19515e8e848:30e4471a447f134df0caf05559cb6fe3"
-      }
-    ]
-  },
-  {
-    "id": 4173,
-    "title": "Manchester United vs Brentford",
-    "slug": "Manchester-United-vs-Brentford",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Premier League",
-      "category": "Football",
-      "teamA": "Manchester United",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/35/image",
-      "teamB": "Brentford",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/50/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-11-28 20:30:00 IST",
-      "endTimeIST": "2026-11-28 22:50:00 IST",
-      "startTimeUTC": "2026/11/28 15:00:00 +0000",
-      "endTimeUTC": "2026/11/28 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
-        "key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
-      }
-    ]
-  },
-  {
-    "id": 4649,
-    "title": "Millwall vs Burnley",
-    "slug": "Millwall-vs-Burnley",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Championship",
-      "category": "Football",
-      "teamA": "Millwall",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/25/image",
-      "teamB": "Burnley",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/6/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-11-28 20:30:00 IST",
-      "endTimeIST": "2026-11-28 22:50:00 IST",
-      "startTimeUTC": "2026/11/28 15:00:00 +0000",
-      "endTimeUTC": "2026/11/28 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD STREAM",
-        "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel22.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 4650,
-    "title": "Queens Park Rangers vs Sheffield United",
-    "slug": "Queens-Park-Rangers-vs-Sheffield-United",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Championship",
-      "category": "Football",
-      "teamA": "Queens Park Rangers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1/image",
-      "teamB": "Sheffield United",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-11-28 20:30:00 IST",
-      "endTimeIST": "2026-11-28 22:50:00 IST",
-      "startTimeUTC": "2026/11/28 15:00:00 +0000",
-      "endTimeUTC": "2026/11/28 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD STREAM",
-        "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel10.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 4653,
-    "title": "West Bromwich Albion vs Bristol City",
-    "slug": "West-Bromwich-Albion-vs-Bristol-City",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Championship",
-      "category": "Football",
-      "teamA": "West Bromwich Albion",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
-      "teamB": "Bristol City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/58/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-11-28 20:30:00 IST",
-      "endTimeIST": "2026-11-28 22:50:00 IST",
-      "startTimeUTC": "2026/11/28 15:00:00 +0000",
-      "endTimeUTC": "2026/11/28 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD STREAM",
-        "type": "hls",
-        "url": "https://live1.quickscoreboardz.com/live/channel67/playlist.m3u8?wsSecret=35f8e49410c8c7bbf6514e368d84278d&wsABSTime=1795919111",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 4654,
-    "title": "West Ham United vs Stoke City",
-    "slug": "West-Ham-United-vs-Stoke-City",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Championship",
-      "category": "Football",
-      "teamA": "West Ham United",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/37/image",
-      "teamB": "Stoke City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/29/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-11-28 20:30:00 IST",
-      "endTimeIST": "2026-11-28 22:50:00 IST",
-      "startTimeUTC": "2026/11/28 15:00:00 +0000",
-      "endTimeUTC": "2026/11/28 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lvfql4t30e/out/v1/0e7cd57db7a346bdb57f1b84809f5ef7/cenc.mpd",
-        "key": "dd564ce6ea42136e413d8d18ba4eda5e:f49a28f4ac60bf390c4a89f96554f9ff"
-      }
-    ]
-  },
-  {
-    "id": 4655,
-    "title": "Wrexham vs Portsmouth",
-    "slug": "Wrexham-vs-Portsmouth",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Championship",
-      "category": "Football",
-      "teamA": "Wrexham",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
-      "teamB": "Portsmouth",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-11-28 20:30:00 IST",
-      "endTimeIST": "2026-11-28 22:50:00 IST",
-      "startTimeUTC": "2026/11/28 15:00:00 +0000",
-      "endTimeUTC": "2026/11/28 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD STREAM",
-        "type": "hls",
-        "url": "https://live1.quickscoreboardz.com/live/channel66/playlist.m3u8?wsSecret=f2221122317774f1f32a7c57b4d30247&wsABSTime=1795919484",
-        "key": null
-      }
-    ]
   },
   {
     "id": 4174,
