@@ -1362,7 +1362,7 @@
     "dashStreams": []
   },
   {
-    "id": 6645,
+    "id": 6649,
     "title": "1. FC Magdeburg vs Energie Cottbus",
     "slug": "1.-FC-Magdeburg-vs-Energie-Cottbus",
     "cat": "Football",
@@ -1383,7 +1383,7 @@
     "dashStreams": []
   },
   {
-    "id": 6647,
+    "id": 6651,
     "title": "1. FC Magdeburg vs Energie Cottbus",
     "slug": "1.-FC-Magdeburg-vs-Energie-Cottbus",
     "cat": "Football",
@@ -1404,7 +1404,7 @@
     "dashStreams": []
   },
   {
-    "id": 6646,
+    "id": 6650,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -1425,7 +1425,7 @@
     "dashStreams": []
   },
   {
-    "id": 6648,
+    "id": 6652,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -1486,33 +1486,5 @@
       "endTimeUTC": "2026/11/29 15:50:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 4013,
-    "title": "Real Betis vs Rayo Vallecano",
-    "slug": "Real-Betis-vs-Rayo-Vallecano",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "LaLiga",
-      "category": "Football",
-      "teamA": "Real Betis",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2816/image",
-      "teamB": "Rayo Vallecano",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2818/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "startTimeIST": "2026-11-28 18:30:00 IST",
-      "endTimeIST": "2026-11-28 20:50:00 IST",
-      "startTimeUTC": "2026/11/28 13:00:00 +0000",
-      "endTimeUTC": "2026/11/28 15:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PREMIER SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-        "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-      }
-    ]
   }
 ]
