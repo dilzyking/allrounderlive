@@ -1,91 +1,5 @@
 [
   {
-    "id": 4642,
-    "title": "Chennaiyin FC vs Mumbai City FC",
-    "slug": "Chennaiyin-FC-vs-Mumbai-City-FC",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Indian Super League",
-      "category": "Football",
-      "teamA": "Chennaiyin FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/174590/image",
-      "teamB": "Mumbai City FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/174600/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-      "startTimeIST": "2026-11-28 19:30:00 IST",
-      "endTimeIST": "2026-11-28 21:50:00 IST",
-      "startTimeUTC": "2026/11/28 14:00:00 +0000",
-      "endTimeUTC": "2026/11/28 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SONYLIV ENG - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795916779~acl=/*~id=37231020905388299657628168043808~hmac=56e2936b7a948864abe2725acd97ed9f43991aace5275a27fbda12b676eb6ff4",
-        "key": null
-      },
-      {
-        "title": "SONYLIV HIN - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795916779~acl=/*~id=37231020905388299657628168043808~hmac=56e2936b7a948864abe2725acd97ed9f43991aace5275a27fbda12b676eb6ff4",
-        "key": null
-      },
-      {
-        "title": "SONYLIV TAM - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795916779~acl=/*~id=37231020905388299657628168043808~hmac=56e2936b7a948864abe2725acd97ed9f43991aace5275a27fbda12b676eb6ff4",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 4171,
-    "title": "Frosinone vs Parma",
-    "slug": "Frosinone-vs-Parma",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Serie A",
-      "category": "Football",
-      "teamA": "Frosinone",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2801/image",
-      "teamB": "Parma",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2690/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "startTimeIST": "2026-11-28 19:30:00 IST",
-      "endTimeIST": "2026-11-28 21:50:00 IST",
-      "startTimeUTC": "2026/11/28 14:00:00 +0000",
-      "endTimeUTC": "2026/11/28 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/deut0uoays/out/v1/dc0b396f73ed4c8db8bfc70c985798d5/cenc.mpd",
-        "key": "c74afb61c9ed0eb91595e1afbe43d7f1:aa1acd988dee6106039eac115c49f79d"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
-        "key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
-      },
-      {
-        "title": "DAZN ITALIA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fxdzg12g3i/out/v1/4165e1e7162c4c81b3a64b1f45094210/cenc.mpd",
-        "key": "d03a51b92c10882ddc7fc23f1c1c182e:1729453ea2188cc9fea59a572dc440ba"
-      },
-      {
-        "title": "SPORT 2 CZ - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      }
-    ]
-  },
-  {
     "id": 4643,
     "title": "Al-Ettifaq vs Al-Hilal",
     "slug": "Al-Ettifaq-vs-Al-Hilal",
@@ -1362,7 +1276,7 @@
     "dashStreams": []
   },
   {
-    "id": 6669,
+    "id": 6673,
     "title": "1. FC Magdeburg vs Energie Cottbus",
     "slug": "1.-FC-Magdeburg-vs-Energie-Cottbus",
     "cat": "Football",
@@ -1383,7 +1297,7 @@
     "dashStreams": []
   },
   {
-    "id": 6671,
+    "id": 6675,
     "title": "1. FC Magdeburg vs Energie Cottbus",
     "slug": "1.-FC-Magdeburg-vs-Energie-Cottbus",
     "cat": "Football",
@@ -1404,7 +1318,7 @@
     "dashStreams": []
   },
   {
-    "id": 6670,
+    "id": 6674,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -1425,7 +1339,7 @@
     "dashStreams": []
   },
   {
-    "id": 6672,
+    "id": 6676,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -1486,5 +1400,91 @@
       "endTimeUTC": "2026/11/29 15:50:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 4642,
+    "title": "Chennaiyin FC vs Mumbai City FC",
+    "slug": "Chennaiyin-FC-vs-Mumbai-City-FC",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Indian Super League",
+      "category": "Football",
+      "teamA": "Chennaiyin FC",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/174590/image",
+      "teamB": "Mumbai City FC",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/174600/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
+      "startTimeIST": "2026-11-28 19:30:00 IST",
+      "endTimeIST": "2026-11-28 21:50:00 IST",
+      "startTimeUTC": "2026/11/28 14:00:00 +0000",
+      "endTimeUTC": "2026/11/28 16:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "SONYLIV ENG - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795916779~acl=/*~id=37231020905388299657628168043808~hmac=56e2936b7a948864abe2725acd97ed9f43991aace5275a27fbda12b676eb6ff4",
+        "key": null
+      },
+      {
+        "title": "SONYLIV HIN - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795916779~acl=/*~id=37231020905388299657628168043808~hmac=56e2936b7a948864abe2725acd97ed9f43991aace5275a27fbda12b676eb6ff4",
+        "key": null
+      },
+      {
+        "title": "SONYLIV TAM - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795916779~acl=/*~id=37231020905388299657628168043808~hmac=56e2936b7a948864abe2725acd97ed9f43991aace5275a27fbda12b676eb6ff4",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 4171,
+    "title": "Frosinone vs Parma",
+    "slug": "Frosinone-vs-Parma",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Serie A",
+      "category": "Football",
+      "teamA": "Frosinone",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2801/image",
+      "teamB": "Parma",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2690/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "startTimeIST": "2026-11-28 19:30:00 IST",
+      "endTimeIST": "2026-11-28 21:50:00 IST",
+      "startTimeUTC": "2026/11/28 14:00:00 +0000",
+      "endTimeUTC": "2026/11/28 16:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/deut0uoays/out/v1/dc0b396f73ed4c8db8bfc70c985798d5/cenc.mpd",
+        "key": "c74afb61c9ed0eb91595e1afbe43d7f1:aa1acd988dee6106039eac115c49f79d"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+        "key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
+      },
+      {
+        "title": "DAZN ITALIA - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fxdzg12g3i/out/v1/4165e1e7162c4c81b3a64b1f45094210/cenc.mpd",
+        "key": "d03a51b92c10882ddc7fc23f1c1c182e:1729453ea2188cc9fea59a572dc440ba"
+      },
+      {
+        "title": "SPORT 2 CZ - AQ",
+        "type": "dash",
+        "url": "https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd",
+        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      }
+    ]
   }
 ]
