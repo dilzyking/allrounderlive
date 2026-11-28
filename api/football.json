@@ -1,89 +1,5 @@
 [
   {
-    "id": 4639,
-    "title": "Blackburn Rovers vs Charlton Athletic",
-    "slug": "Blackburn-Rovers-vs-Charlton-Athletic",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Championship",
-      "category": "Football",
-      "teamA": "Blackburn Rovers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/46/image",
-      "teamB": "Charlton Athletic",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/47/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-11-28 18:00:00 IST",
-      "endTimeIST": "2026-11-28 20:20:00 IST",
-      "startTimeUTC": "2026/11/28 12:30:00 +0000",
-      "endTimeUTC": "2026/11/28 14:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PLAYZ TV LIVE",
-        "type": "hls",
-        "url": "https://www.rtmpcdn.com/live/c6aaf932-9ba9-4f5a-b154-a9de997c9be4.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 4640,
-    "title": "Lincoln City vs Wolverhampton",
-    "slug": "Lincoln-City-vs-Wolverhampton",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Championship",
-      "category": "Football",
-      "teamA": "Lincoln City",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/92/image",
-      "teamB": "Wolverhampton",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-11-28 18:00:00 IST",
-      "endTimeIST": "2026-11-28 20:20:00 IST",
-      "startTimeUTC": "2026/11/28 12:30:00 +0000",
-      "endTimeUTC": "2026/11/28 14:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/x6ginyunf7/out/v1/ed32e46a405247b7a8f07c9f8d4391fb/cenc.mpd",
-        "key": "64fcc9ada4b24f5f671f04b0599ac141:2207c97243479b71f98ff8a2eb778de8"
-      }
-    ]
-  },
-  {
-    "id": 4641,
-    "title": "Preston North End vs Norwich City",
-    "slug": "Preston-North-End-vs-Norwich-City",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Championship",
-      "category": "Football",
-      "teamA": "Preston North End",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/21/image",
-      "teamB": "Norwich City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/263/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-11-28 18:00:00 IST",
-      "endTimeIST": "2026-11-28 20:20:00 IST",
-      "startTimeUTC": "2026/11/28 12:30:00 +0000",
-      "endTimeUTC": "2026/11/28 14:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?",
-        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-      }
-    ]
-  },
-  {
     "id": 4013,
     "title": "Real Betis vs Rayo Vallecano",
     "slug": "Real-Betis-vs-Rayo-Vallecano",
@@ -108,34 +24,6 @@
         "type": "dash",
         "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
         "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-      }
-    ]
-  },
-  {
-    "id": 4232,
-    "title": "UD Las Palmas vs FC Andorra",
-    "slug": "UD-Las-Palmas-vs-FC-Andorra",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "LaLiga 2",
-      "category": "Football",
-      "teamA": "UD Las Palmas",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/6577/image",
-      "teamB": "FC Andorra",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/324871/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "startTimeIST": "2026-11-28 18:30:00 IST",
-      "endTimeIST": "2026-11-28 20:50:00 IST",
-      "startTimeUTC": "2026/11/28 13:00:00 +0000",
-      "endTimeUTC": "2026/11/28 15:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "LALIGA HYPEMOTION ES - AQ",
-        "type": "dash",
-        "url": "https://cache4.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
       }
     ]
   },
@@ -278,7 +166,20 @@
       "startTimeUTC": "2026/11/28 14:30:00 +0000",
       "endTimeUTC": "2026/11/28 16:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PEACOCK ES - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rknfkonbnx/out/v1/366e578cf16f468397abd0c10be40d67/cenc.mpd",
+        "key": "5fd082fda7d6a9f67e706d697ff8f217:2ac6e5ec76cc0213f1a5b560bb6384bf"
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://www.rtmpcdn.com/live/ea8f0543-549b-4878-adb1-bac47d831a9b.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 4200,
@@ -355,7 +256,32 @@
       "startTimeUTC": "2026/11/28 14:30:00 +0000",
       "endTimeUTC": "2026/11/28 16:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "SKY SPORT DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd",
+        "key": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e"
+      },
+      {
+        "title": "PEACOCK ES - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rtcrpj7yj1/out/v1/bb07c5a510f643239a0a73878377d9d6/cenc.mpd",
+        "key": "e888efc6b190f36237ea0cfb37b29d4f:a61e14099def87a5185b27235ae83800"
+      },
+      {
+        "title": "SHAHID EN/AR - AQ",
+        "type": "dash",
+        "url": "https://shahid-sports-3-enc.edgenextcdn.net/out/v1/2658c96bbfa54f339e357fe36361587e/index.mpd",
+        "key": "2b6f6b340aa8467785e4e82f9320fb5a:8889701d704078c4d910ed1409413d9b"
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://www.rtmpcdn.com/live/82bae1ed-3746-40a3-985d-33b75a41fccf.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 4644,
@@ -446,7 +372,14 @@
       "startTimeUTC": "2026/11/28 15:00:00 +0000",
       "endTimeUTC": "2026/11/28 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live1.quickscoreboardz.com/live/channel66/playlist.m3u8?wsSecret=f2221122317774f1f32a7c57b4d30247&wsABSTime=1795919484",
+        "key": null
+      }
+    ]
   },
   {
     "id": 4648,
@@ -1422,7 +1355,7 @@
     "dashStreams": []
   },
   {
-    "id": 6591,
+    "id": 6595,
     "title": "1. FC Magdeburg vs Energie Cottbus",
     "slug": "1.-FC-Magdeburg-vs-Energie-Cottbus",
     "cat": "Football",
@@ -1443,7 +1376,7 @@
     "dashStreams": []
   },
   {
-    "id": 6593,
+    "id": 6597,
     "title": "1. FC Magdeburg vs Energie Cottbus",
     "slug": "1.-FC-Magdeburg-vs-Energie-Cottbus",
     "cat": "Football",
@@ -1464,7 +1397,7 @@
     "dashStreams": []
   },
   {
-    "id": 6592,
+    "id": 6596,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -1485,7 +1418,7 @@
     "dashStreams": []
   },
   {
-    "id": 6594,
+    "id": 6598,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
