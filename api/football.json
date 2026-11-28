@@ -555,6 +555,34 @@
     ]
   },
   {
+    "id": 6677,
+    "title": "CD Eldense vs Girona FC",
+    "slug": "CD-Eldense-vs-Girona-FC",
+    "cat": "Football",
+    "status": "live",
+    "event": {
+      "name": "LaLiga 2",
+      "category": "Football",
+      "teamA": "CD Eldense",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/47321/image",
+      "teamB": "Girona FC",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/24264/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "startTimeIST": "2026-11-28 20:45:00 IST",
+      "endTimeIST": "2026-11-28 23:05:00 IST",
+      "startTimeUTC": "2026/11/28 15:15:00 +0000",
+      "endTimeUTC": "2026/11/28 17:35:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "PlayZ TV Live",
+        "type": "dash",
+        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd",
+        "key": "5fc8da8b94c447468ffe392157f8c75e:333b934fdde4c1ee87e7f1c5dac4cb8f"
+      }
+    ]
+  },
+  {
     "id": 4175,
     "title": "Málaga CF vs Athletic Club",
     "slug": "Málaga-CF-vs-Athletic-Club",
@@ -644,6 +672,46 @@
       "endTimeUTC": "2026/11/28 17:50:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 6678,
+    "title": "Angers vs RC Lens",
+    "slug": "Angers-vs-RC-Lens",
+    "cat": "Football",
+    "status": "live",
+    "event": {
+      "name": "Ligue 1",
+      "category": "Football",
+      "teamA": "Angers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/1684/image",
+      "teamB": "RC Lens",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/1648/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "startTimeIST": "2026-11-28 21:45:00 IST",
+      "endTimeIST": "2026-11-29 00:05:00 IST",
+      "startTimeUTC": "2026/11/28 16:15:00 +0000",
+      "endTimeUTC": "2026/11/28 18:35:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ovc9ckljg8/out/v1/76a556891e9447309205972ad4ae6d48/cenc.mpd",
+        "key": "f6ee12913c97cb9fe2941ba8b81c5bab:995b153c1d7c8c486c0116e5b45e4a0d"
+      },
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+      },
+      {
+        "title": "beIN SPANISH - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+      }
+    ]
   },
   {
     "id": 4178,
@@ -1276,27 +1344,6 @@
     "dashStreams": []
   },
   {
-    "id": 6673,
-    "title": "1. FC Magdeburg vs Energie Cottbus",
-    "slug": "1.-FC-Magdeburg-vs-Energie-Cottbus",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "2. Bundesliga",
-      "category": "Football",
-      "teamA": "1. FC Magdeburg",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2591/image",
-      "teamB": "Energie Cottbus",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2532/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "startTimeIST": "2026-11-29 18:00:00 IST",
-      "endTimeIST": "2026-11-29 20:20:00 IST",
-      "startTimeUTC": "2026/11/29 12:30:00 +0000",
-      "endTimeUTC": "2026/11/29 14:50:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 6675,
     "title": "1. FC Magdeburg vs Energie Cottbus",
     "slug": "1.-FC-Magdeburg-vs-Energie-Cottbus",
@@ -1318,7 +1365,7 @@
     "dashStreams": []
   },
   {
-    "id": 6674,
+    "id": 6679,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -1339,7 +1386,7 @@
     "dashStreams": []
   },
   {
-    "id": 6676,
+    "id": 6680,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
