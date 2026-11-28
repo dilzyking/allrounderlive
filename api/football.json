@@ -264,7 +264,7 @@
     "title": "1. FC Köln vs SV 07 Elversberg",
     "slug": "1.-FC-Köln-vs-SV-07-Elversberg",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Bundesliga",
       "category": "Football",
@@ -285,7 +285,7 @@
     "title": "1. FSV Mainz 05 vs 1. FC Union Berlin",
     "slug": "1.-FSV-Mainz-05-vs-1.-FC-Union-Berlin",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Bundesliga",
       "category": "Football",
@@ -306,7 +306,7 @@
     "title": "Hamburger SV vs FC Bayern München",
     "slug": "Hamburger-SV-vs-FC-Bayern-München",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Bundesliga",
       "category": "Football",
@@ -334,7 +334,7 @@
     "title": "SC Paderborn 07 vs FC Schalke 04",
     "slug": "SC-Paderborn-07-vs-FC-Schalke-04",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Bundesliga",
       "category": "Football",
@@ -411,7 +411,14 @@
       "startTimeUTC": "2026/11/28 15:00:00 +0000",
       "endTimeUTC": "2026/11/28 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live1.quickscoreboardz.com/live/channel18/playlist.m3u8?wsSecret=bb6fb17e307bad9b72ab4ea942992409&wsABSTime=1795919112",
+        "key": null
+      }
+    ]
   },
   {
     "id": 4647,
@@ -516,7 +523,14 @@
       "startTimeUTC": "2026/11/28 15:00:00 +0000",
       "endTimeUTC": "2026/11/28 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel22.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 4650,
@@ -537,7 +551,14 @@
       "startTimeUTC": "2026/11/28 15:00:00 +0000",
       "endTimeUTC": "2026/11/28 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel10.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 4651,
@@ -600,7 +621,14 @@
       "startTimeUTC": "2026/11/28 15:00:00 +0000",
       "endTimeUTC": "2026/11/28 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live1.quickscoreboardz.com/live/channel67/playlist.m3u8?wsSecret=35f8e49410c8c7bbf6514e368d84278d&wsABSTime=1795919111",
+        "key": null
+      }
+    ]
   },
   {
     "id": 4654,
@@ -642,7 +670,14 @@
       "startTimeUTC": "2026/11/28 15:00:00 +0000",
       "endTimeUTC": "2026/11/28 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live1.quickscoreboardz.com/live/channel66/playlist.m3u8?wsSecret=f2221122317774f1f32a7c57b4d30247&wsABSTime=1795919484",
+        "key": null
+      }
+    ]
   },
   {
     "id": 4174,
@@ -1380,7 +1415,7 @@
     "dashStreams": []
   },
   {
-    "id": 6583,
+    "id": 6587,
     "title": "1. FC Magdeburg vs Energie Cottbus",
     "slug": "1.-FC-Magdeburg-vs-Energie-Cottbus",
     "cat": "Football",
@@ -1401,7 +1436,7 @@
     "dashStreams": []
   },
   {
-    "id": 6585,
+    "id": 6589,
     "title": "1. FC Magdeburg vs Energie Cottbus",
     "slug": "1.-FC-Magdeburg-vs-Energie-Cottbus",
     "cat": "Football",
@@ -1422,7 +1457,7 @@
     "dashStreams": []
   },
   {
-    "id": 6584,
+    "id": 6588,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -1443,7 +1478,7 @@
     "dashStreams": []
   },
   {
-    "id": 6586,
+    "id": 6590,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
