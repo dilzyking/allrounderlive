@@ -1,141 +1,5 @@
 [
   {
-    "id": 6536,
-    "title": "1. FC Köln vs SV 07 Elversberg",
-    "slug": "1.-FC-Köln-vs-SV-07-Elversberg",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Bundesliga",
-      "category": "Football",
-      "teamA": "1. FC Köln",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2671/image",
-      "teamB": "SV 07 Elversberg",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2598/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTimeIST": "2026-11-28 20:00:00 IST",
-      "endTimeIST": "2026-11-28 22:20:00 IST",
-      "startTimeUTC": "2026/11/28 14:30:00 +0000",
-      "endTimeUTC": "2026/11/28 16:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PEACOCK ES - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rknfkonbnx/out/v1/366e578cf16f468397abd0c10be40d67/cenc.mpd",
-        "key": "5fd082fda7d6a9f67e706d697ff8f217:2ac6e5ec76cc0213f1a5b560bb6384bf"
-      },
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://www.rtmpcdn.com/live/ea8f0543-549b-4878-adb1-bac47d831a9b.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 4200,
-    "title": "1. FSV Mainz 05 vs 1. FC Union Berlin",
-    "slug": "1.-FSV-Mainz-05-vs-1.-FC-Union-Berlin",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Bundesliga",
-      "category": "Football",
-      "teamA": "1. FSV Mainz 05",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2556/image",
-      "teamB": "1. FC Union Berlin",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2547/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTimeIST": "2026-11-28 20:00:00 IST",
-      "endTimeIST": "2026-11-28 22:20:00 IST",
-      "startTimeUTC": "2026/11/28 14:30:00 +0000",
-      "endTimeUTC": "2026/11/28 16:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SHAHID EN/AR - AQ",
-        "type": "dash",
-        "url": "https://shahid-sports-2-enc.edgenextcdn.net/out/v1/589aa6b16ce942388695b5b214f4ae93/index.mpd",
-        "key": "50a7f3afc00a40b38face4db639d0e4c:ad7000691326064706281a700b7d6714"
-      }
-    ]
-  },
-  {
-    "id": 6537,
-    "title": "Hamburger SV vs FC Bayern München",
-    "slug": "Hamburger-SV-vs-FC-Bayern-München",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Bundesliga",
-      "category": "Football",
-      "teamA": "Hamburger SV",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2676/image",
-      "teamB": "FC Bayern München",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2672/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTimeIST": "2026-11-28 20:00:00 IST",
-      "endTimeIST": "2026-11-28 22:20:00 IST",
-      "startTimeUTC": "2026/11/28 14:30:00 +0000",
-      "endTimeUTC": "2026/11/28 16:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      }
-    ]
-  },
-  {
-    "id": 6538,
-    "title": "SC Paderborn 07 vs FC Schalke 04",
-    "slug": "SC-Paderborn-07-vs-FC-Schalke-04",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Bundesliga",
-      "category": "Football",
-      "teamA": "SC Paderborn 07",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2561/image",
-      "teamB": "FC Schalke 04",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2530/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTimeIST": "2026-11-28 20:00:00 IST",
-      "endTimeIST": "2026-11-28 22:20:00 IST",
-      "startTimeUTC": "2026/11/28 14:30:00 +0000",
-      "endTimeUTC": "2026/11/28 16:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SKY SPORT DE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd",
-        "key": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e"
-      },
-      {
-        "title": "PEACOCK ES - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rtcrpj7yj1/out/v1/bb07c5a510f643239a0a73878377d9d6/cenc.mpd",
-        "key": "e888efc6b190f36237ea0cfb37b29d4f:a61e14099def87a5185b27235ae83800"
-      },
-      {
-        "title": "SHAHID EN/AR - AQ",
-        "type": "dash",
-        "url": "https://shahid-sports-3-enc.edgenextcdn.net/out/v1/2658c96bbfa54f339e357fe36361587e/index.mpd",
-        "key": "2b6f6b340aa8467785e4e82f9320fb5a:8889701d704078c4d910ed1409413d9b"
-      },
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://www.rtmpcdn.com/live/82bae1ed-3746-40a3-985d-33b75a41fccf.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 4644,
     "title": "Aberdeen vs Dundee FC",
     "slug": "Aberdeen-vs-Dundee-FC",
@@ -1344,7 +1208,7 @@
     "dashStreams": []
   },
   {
-    "id": 6687,
+    "id": 6689,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -1365,7 +1229,7 @@
     "dashStreams": []
   },
   {
-    "id": 6688,
+    "id": 6690,
     "title": "Eintracht Braunschweig vs VfL Wolfsburg",
     "slug": "Eintracht-Braunschweig-vs-VfL-Wolfsburg",
     "cat": "Football",
@@ -1428,92 +1292,6 @@
     "dashStreams": []
   },
   {
-    "id": 4642,
-    "title": "Chennaiyin FC vs Mumbai City FC",
-    "slug": "Chennaiyin-FC-vs-Mumbai-City-FC",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Indian Super League",
-      "category": "Football",
-      "teamA": "Chennaiyin FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/174590/image",
-      "teamB": "Mumbai City FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/174600/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-      "startTimeIST": "2026-11-28 19:30:00 IST",
-      "endTimeIST": "2026-11-28 21:50:00 IST",
-      "startTimeUTC": "2026/11/28 14:00:00 +0000",
-      "endTimeUTC": "2026/11/28 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SONYLIV ENG - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795916779~acl=/*~id=37231020905388299657628168043808~hmac=56e2936b7a948864abe2725acd97ed9f43991aace5275a27fbda12b676eb6ff4",
-        "key": null
-      },
-      {
-        "title": "SONYLIV HIN - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795916779~acl=/*~id=37231020905388299657628168043808~hmac=56e2936b7a948864abe2725acd97ed9f43991aace5275a27fbda12b676eb6ff4",
-        "key": null
-      },
-      {
-        "title": "SONYLIV TAM - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795916779~acl=/*~id=37231020905388299657628168043808~hmac=56e2936b7a948864abe2725acd97ed9f43991aace5275a27fbda12b676eb6ff4",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 4171,
-    "title": "Frosinone vs Parma",
-    "slug": "Frosinone-vs-Parma",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Serie A",
-      "category": "Football",
-      "teamA": "Frosinone",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2801/image",
-      "teamB": "Parma",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2690/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "startTimeIST": "2026-11-28 19:30:00 IST",
-      "endTimeIST": "2026-11-28 21:50:00 IST",
-      "startTimeUTC": "2026/11/28 14:00:00 +0000",
-      "endTimeUTC": "2026/11/28 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/deut0uoays/out/v1/dc0b396f73ed4c8db8bfc70c985798d5/cenc.mpd",
-        "key": "c74afb61c9ed0eb91595e1afbe43d7f1:aa1acd988dee6106039eac115c49f79d"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
-        "key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
-      },
-      {
-        "title": "DAZN ITALIA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fxdzg12g3i/out/v1/4165e1e7162c4c81b3a64b1f45094210/cenc.mpd",
-        "key": "d03a51b92c10882ddc7fc23f1c1c182e:1729453ea2188cc9fea59a572dc440ba"
-      },
-      {
-        "title": "SPORT 2 CZ - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      }
-    ]
-  },
-  {
     "id": 4643,
     "title": "Al-Ettifaq vs Al-Hilal",
     "slug": "Al-Ettifaq-vs-Al-Hilal",
@@ -1544,6 +1322,142 @@
         "type": "dash",
         "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
         "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+      }
+    ]
+  },
+  {
+    "id": 6536,
+    "title": "1. FC Köln vs SV 07 Elversberg",
+    "slug": "1.-FC-Köln-vs-SV-07-Elversberg",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Bundesliga",
+      "category": "Football",
+      "teamA": "1. FC Köln",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2671/image",
+      "teamB": "SV 07 Elversberg",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2598/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "startTimeIST": "2026-11-28 20:00:00 IST",
+      "endTimeIST": "2026-11-28 22:20:00 IST",
+      "startTimeUTC": "2026/11/28 14:30:00 +0000",
+      "endTimeUTC": "2026/11/28 16:50:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "PEACOCK ES - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rknfkonbnx/out/v1/366e578cf16f468397abd0c10be40d67/cenc.mpd",
+        "key": "5fd082fda7d6a9f67e706d697ff8f217:2ac6e5ec76cc0213f1a5b560bb6384bf"
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://www.rtmpcdn.com/live/ea8f0543-549b-4878-adb1-bac47d831a9b.m3u8",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 4200,
+    "title": "1. FSV Mainz 05 vs 1. FC Union Berlin",
+    "slug": "1.-FSV-Mainz-05-vs-1.-FC-Union-Berlin",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Bundesliga",
+      "category": "Football",
+      "teamA": "1. FSV Mainz 05",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2556/image",
+      "teamB": "1. FC Union Berlin",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2547/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "startTimeIST": "2026-11-28 20:00:00 IST",
+      "endTimeIST": "2026-11-28 22:20:00 IST",
+      "startTimeUTC": "2026/11/28 14:30:00 +0000",
+      "endTimeUTC": "2026/11/28 16:50:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "SHAHID EN/AR - AQ",
+        "type": "dash",
+        "url": "https://shahid-sports-2-enc.edgenextcdn.net/out/v1/589aa6b16ce942388695b5b214f4ae93/index.mpd",
+        "key": "50a7f3afc00a40b38face4db639d0e4c:ad7000691326064706281a700b7d6714"
+      }
+    ]
+  },
+  {
+    "id": 6537,
+    "title": "Hamburger SV vs FC Bayern München",
+    "slug": "Hamburger-SV-vs-FC-Bayern-München",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Bundesliga",
+      "category": "Football",
+      "teamA": "Hamburger SV",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2676/image",
+      "teamB": "FC Bayern München",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2672/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "startTimeIST": "2026-11-28 20:00:00 IST",
+      "endTimeIST": "2026-11-28 22:20:00 IST",
+      "startTimeUTC": "2026/11/28 14:30:00 +0000",
+      "endTimeUTC": "2026/11/28 16:50:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      }
+    ]
+  },
+  {
+    "id": 6538,
+    "title": "SC Paderborn 07 vs FC Schalke 04",
+    "slug": "SC-Paderborn-07-vs-FC-Schalke-04",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Bundesliga",
+      "category": "Football",
+      "teamA": "SC Paderborn 07",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2561/image",
+      "teamB": "FC Schalke 04",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2530/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "startTimeIST": "2026-11-28 20:00:00 IST",
+      "endTimeIST": "2026-11-28 22:20:00 IST",
+      "startTimeUTC": "2026/11/28 14:30:00 +0000",
+      "endTimeUTC": "2026/11/28 16:50:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "SKY SPORT DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd",
+        "key": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e"
+      },
+      {
+        "title": "PEACOCK ES - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rtcrpj7yj1/out/v1/bb07c5a510f643239a0a73878377d9d6/cenc.mpd",
+        "key": "e888efc6b190f36237ea0cfb37b29d4f:a61e14099def87a5185b27235ae83800"
+      },
+      {
+        "title": "SHAHID EN/AR - AQ",
+        "type": "dash",
+        "url": "https://shahid-sports-3-enc.edgenextcdn.net/out/v1/2658c96bbfa54f339e357fe36361587e/index.mpd",
+        "key": "2b6f6b340aa8467785e4e82f9320fb5a:8889701d704078c4d910ed1409413d9b"
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://www.rtmpcdn.com/live/82bae1ed-3746-40a3-985d-33b75a41fccf.m3u8",
+        "key": null
       }
     ]
   }
