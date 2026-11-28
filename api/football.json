@@ -1,54 +1,5 @@
 [
   {
-    "id": 4665,
-    "title": "Houston Dynamo vs San Jose Earthquakes",
-    "slug": "Houston-Dynamo-vs-San-Jose-Earthquakes",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "MLS",
-      "category": "Football",
-      "teamA": "Houston Dynamo",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2508/image",
-      "teamB": "San Jose Earthquakes",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/21825/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-      "startTimeIST": "2026-11-29 01:00:00 IST",
-      "endTimeIST": "2026-11-29 03:20:00 IST",
-      "startTimeUTC": "2026/11/28 19:30:00 +0000",
-      "endTimeUTC": "2026/11/28 21:50:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 6757,
-    "title": "VfL Osnabrück vs Hannover 96",
-    "slug": "VfL-Osnabrück-vs-Hannover-96",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "2. Bundesliga",
-      "category": "Football",
-      "teamA": "VfL Osnabrück",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2581/image",
-      "teamB": "Hannover 96",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2541/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "startTimeIST": "2026-11-29 01:00:00 IST",
-      "endTimeIST": "2026-11-29 03:20:00 IST",
-      "startTimeUTC": "2026/11/28 19:30:00 +0000",
-      "endTimeUTC": "2026/11/28 21:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SKY BUNDESLIGA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd",
-        "key": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966"
-      }
-    ]
-  },
-  {
     "id": 4181,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
@@ -1552,5 +1503,54 @@
       "endTimeUTC": "2026/11/30 15:50:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 4665,
+    "title": "Houston Dynamo vs San Jose Earthquakes",
+    "slug": "Houston-Dynamo-vs-San-Jose-Earthquakes",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "MLS",
+      "category": "Football",
+      "teamA": "Houston Dynamo",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2508/image",
+      "teamB": "San Jose Earthquakes",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/21825/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
+      "startTimeIST": "2026-11-29 01:00:00 IST",
+      "endTimeIST": "2026-11-29 03:20:00 IST",
+      "startTimeUTC": "2026/11/28 19:30:00 +0000",
+      "endTimeUTC": "2026/11/28 21:50:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 6757,
+    "title": "VfL Osnabrück vs Hannover 96",
+    "slug": "VfL-Osnabrück-vs-Hannover-96",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "2. Bundesliga",
+      "category": "Football",
+      "teamA": "VfL Osnabrück",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2581/image",
+      "teamB": "Hannover 96",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2541/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+      "startTimeIST": "2026-11-29 01:00:00 IST",
+      "endTimeIST": "2026-11-29 03:20:00 IST",
+      "startTimeUTC": "2026/11/28 19:30:00 +0000",
+      "endTimeUTC": "2026/11/28 21:50:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "SKY BUNDESLIGA - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd",
+        "key": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966"
+      }
+    ]
   }
 ]
