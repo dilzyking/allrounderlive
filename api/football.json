@@ -1,26 +1,5 @@
 [
   {
-    "id": 6771,
-    "title": "PEC Zwolle vs AZ Alkmaar",
-    "slug": "PEC-Zwolle-vs-AZ-Alkmaar",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "VriendenLoterij Eredivisie",
-      "category": "Football",
-      "teamA": "PEC Zwolle",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2971/image",
-      "teamB": "AZ Alkmaar",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2950/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "startTimeIST": "2026-11-29 21:15:00 IST",
-      "endTimeIST": "2026-11-29 23:35:00 IST",
-      "startTimeUTC": "2026/11/29 15:45:00 +0000",
-      "endTimeUTC": "2026/11/29 18:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 6772,
     "title": "Fenerbahçe vs Erzurumspor FK",
     "slug": "Fenerbahçe-vs-Erzurumspor-FK",
@@ -792,89 +771,24 @@
     "dashStreams": []
   },
   {
-    "id": 6769,
-    "title": "Deportivo de A Coruña vs FC Barcelona",
-    "slug": "Deportivo-de-A-Coruña-vs-FC-Barcelona",
+    "id": 6771,
+    "title": "PEC Zwolle vs AZ Alkmaar",
+    "slug": "PEC-Zwolle-vs-AZ-Alkmaar",
     "cat": "Football",
     "status": "ended",
     "event": {
-      "name": "LaLiga",
+      "name": "VriendenLoterij Eredivisie",
       "category": "Football",
-      "teamA": "Deportivo de A Coruña",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2832/image",
-      "teamB": "FC Barcelona",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2817/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "startTimeIST": "2026-11-29 20:45:00 IST",
-      "endTimeIST": "2026-11-29 23:05:00 IST",
-      "startTimeUTC": "2026/11/29 15:15:00 +0000",
-      "endTimeUTC": "2026/11/29 17:35:00 +0000"
+      "teamA": "PEC Zwolle",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2971/image",
+      "teamB": "AZ Alkmaar",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2950/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+      "startTimeIST": "2026-11-29 21:15:00 IST",
+      "endTimeIST": "2026-11-29 23:35:00 IST",
+      "startTimeUTC": "2026/11/29 15:45:00 +0000",
+      "endTimeUTC": "2026/11/29 18:05:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ [Multi Audio]",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zkvbddmc8u/out/v1/507255da124c470cb60bb56e2c72aa68/cenc.mpd",
-        "key": "4a176ad0ebdbd0389a7be7c571e3aed9:67a865b79a674d37bc895d3bf81692c3"
-      },
-      {
-        "title": "PREMIER SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-        "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-      },
-      {
-        "title": "CAZETV BR - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vzeco5ty0v/out/v1/44c6b8f31a2544e3b2a9bb41ed5e241e/cenc.mpd",
-        "key": "ac7abaa9c9481aacfbdac64fc3ec3312:c0c504a2ed2e70b879a650b8770a38c6"
-      },
-      {
-        "title": "D SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-        "key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-        "key": null
-      },
-      {
-        "title": "BeIN Arabic HD",
-        "type": "hls",
-        "url": "https://ylp.akhbarnewscdn.store/cdn/master.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 6770,
-    "title": "Mallorca vs CD Castellón",
-    "slug": "Mallorca-vs-CD-Castellón",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "LaLiga 2",
-      "category": "Football",
-      "teamA": "Mallorca",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2826/image",
-      "teamB": "CD Castellón",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/5067/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "startTimeIST": "2026-11-29 20:45:00 IST",
-      "endTimeIST": "2026-11-29 23:05:00 IST",
-      "startTimeUTC": "2026/11/29 15:15:00 +0000",
-      "endTimeUTC": "2026/11/29 17:35:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PlayZ TV LIVE",
-        "type": "dash",
-        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-      }
-    ]
+    "dashStreams": []
   }
 ]
