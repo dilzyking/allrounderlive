@@ -1,91 +1,5 @@
 [
   {
-    "id": 6785,
-    "title": "Como vs Juventus",
-    "slug": "Como-vs-Juventus",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Serie A",
-      "category": "Football",
-      "teamA": "Como",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2704/image",
-      "teamB": "Juventus",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2687/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "startTimeIST": "2026-11-30 01:15:00 IST",
-      "endTimeIST": "2026-11-30 03:35:00 IST",
-      "startTimeUTC": "2026/11/29 19:45:00 +0000",
-      "endTimeUTC": "2026/11/29 22:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/j2uj3on7o0/out/v1/95e8a32a8931478da4670891b75e176c/cenc.mpd",
-        "key": "6a3a3fcea85366b86c33ac93b5b9b847:726c493e09fe43deab9cafda6d0b001d"
-      },
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-      },
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      },
-      {
-        "title": "Sport CZ - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      }
-    ]
-  },
-  {
-    "id": 6786,
-    "title": "Olympique Lyonnais vs AS Monaco",
-    "slug": "Olympique-Lyonnais-vs-AS-Monaco",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Ligue 1",
-      "category": "Football",
-      "teamA": "Olympique Lyonnais",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1649/image",
-      "teamB": "AS Monaco",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1653/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTimeIST": "2026-11-30 01:15:00 IST",
-      "endTimeIST": "2026-11-30 03:35:00 IST",
-      "startTimeUTC": "2026/11/29 19:45:00 +0000",
-      "endTimeUTC": "2026/11/29 22:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-      },
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4iwda3trn/out/v1/98e15860204b4f9cad04a34ea986223f/cenc.mpd",
-        "key": "e36a022ebb926c27be748120ee84ba25:38d6c1a6a72ccfa2de3ee87e7c4b9413"
-      },
-      {
-        "title": "SETANTA SPORTS RU AQ",
-        "type": "hls",
-        "url": "https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 6787,
     "title": "Almería vs Sporting Gijón",
     "slug": "Almería-vs-Sporting-Gijón",
@@ -313,7 +227,14 @@
       "startTimeUTC": "2026/11/29 22:30:00 +0000",
       "endTimeUTC": "2026/11/30 00:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PlayZ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd",
+        "key": "9dc40460c93087aea84d6315f08ecb64:f69c8d4624fddff4ca89bd0b31bdc4a7"
+      }
+    ]
   },
   {
     "id": 6794,
@@ -398,5 +319,91 @@
       "endTimeUTC": "2026/11/30 15:50:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 6785,
+    "title": "Como vs Juventus",
+    "slug": "Como-vs-Juventus",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Serie A",
+      "category": "Football",
+      "teamA": "Como",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2704/image",
+      "teamB": "Juventus",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2687/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "startTimeIST": "2026-11-30 01:15:00 IST",
+      "endTimeIST": "2026-11-30 03:35:00 IST",
+      "startTimeUTC": "2026/11/29 19:45:00 +0000",
+      "endTimeUTC": "2026/11/29 22:05:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/j2uj3on7o0/out/v1/95e8a32a8931478da4670891b75e176c/cenc.mpd",
+        "key": "6a3a3fcea85366b86c33ac93b5b9b847:726c493e09fe43deab9cafda6d0b001d"
+      },
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+      },
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      },
+      {
+        "title": "Sport CZ - AQ",
+        "type": "dash",
+        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      }
+    ]
+  },
+  {
+    "id": 6786,
+    "title": "Olympique Lyonnais vs AS Monaco",
+    "slug": "Olympique-Lyonnais-vs-AS-Monaco",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Ligue 1",
+      "category": "Football",
+      "teamA": "Olympique Lyonnais",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/1649/image",
+      "teamB": "AS Monaco",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/1653/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "startTimeIST": "2026-11-30 01:15:00 IST",
+      "endTimeIST": "2026-11-30 03:35:00 IST",
+      "startTimeUTC": "2026/11/29 19:45:00 +0000",
+      "endTimeUTC": "2026/11/29 22:05:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+      },
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4iwda3trn/out/v1/98e15860204b4f9cad04a34ea986223f/cenc.mpd",
+        "key": "e36a022ebb926c27be748120ee84ba25:38d6c1a6a72ccfa2de3ee87e7c4b9413"
+      },
+      {
+        "title": "SETANTA SPORTS RU AQ",
+        "type": "hls",
+        "url": "https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8",
+        "key": null
+      }
+    ]
   }
 ]
