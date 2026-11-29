@@ -1,85 +1,5 @@
 [
   {
-    "id": 6759,
-    "title": "Granada vs AD Ceuta",
-    "slug": "Granada-vs-AD-Ceuta",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "LaLiga 2",
-      "category": "Football",
-      "teamA": "Granada",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/33779/image",
-      "teamB": "AD Ceuta",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2869/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "startTimeIST": "2026-11-29 18:30:00 IST",
-      "endTimeIST": "2026-11-29 20:50:00 IST",
-      "startTimeUTC": "2026/11/29 13:00:00 +0000",
-      "endTimeUTC": "2026/11/29 15:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "LaLiga Hypermotion",
-        "type": "dash",
-        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-      }
-    ]
-  },
-  {
-    "id": 6829,
-    "title": "Valencia vs Osasuna",
-    "slug": "Valencia-vs-Osasuna",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "LaLiga",
-      "category": "Football",
-      "teamA": "Valencia",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2828/image",
-      "teamB": "Osasuna",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2820/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "startTimeIST": "2026-11-29 18:30:00 IST",
-      "endTimeIST": "2026-11-29 20:50:00 IST",
-      "startTimeUTC": "2026/11/29 13:00:00 +0000",
-      "endTimeUTC": "2026/11/29 15:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kreoeg9mf7/out/v1/7fd3a3b670d5488e918c73d544bb6055/cenc.mpd",
-        "key": "8cddadb4e55c35aee3a7014639665834:7349dc83ca998c9f2917599a72f16a5f"
-      },
-      {
-        "title": "PREMIER SPORTS AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-        "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-      },
-      {
-        "title": "CAZE TV BR AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?",
-        "key": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4"
-      },
-      {
-        "title": "D SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-        "key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 4685,
     "title": "Feyenoord vs AFC Ajax",
     "slug": "Feyenoord-vs-AFC-Ajax",
@@ -1091,58 +1011,82 @@
     "dashStreams": []
   },
   {
-    "id": 6675,
-    "title": "1. FC Magdeburg vs Energie Cottbus",
-    "slug": "1.-FC-Magdeburg-vs-Energie-Cottbus",
+    "id": 6759,
+    "title": "Granada vs AD Ceuta",
+    "slug": "Granada-vs-AD-Ceuta",
     "cat": "Football",
     "status": "ended",
     "event": {
-      "name": "2. Bundesliga",
+      "name": "LaLiga 2",
       "category": "Football",
-      "teamA": "1. FC Magdeburg",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2591/image",
-      "teamB": "Energie Cottbus",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2532/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "startTimeIST": "2026-11-29 18:00:00 IST",
-      "endTimeIST": "2026-11-29 20:20:00 IST",
-      "startTimeUTC": "2026/11/29 12:30:00 +0000",
-      "endTimeUTC": "2026/11/29 14:50:00 +0000"
+      "teamA": "Granada",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/33779/image",
+      "teamB": "AD Ceuta",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2869/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "startTimeIST": "2026-11-29 18:30:00 IST",
+      "endTimeIST": "2026-11-29 20:50:00 IST",
+      "startTimeUTC": "2026/11/29 13:00:00 +0000",
+      "endTimeUTC": "2026/11/29 15:20:00 +0000"
     },
     "dashStreams": [
       {
-        "title": "SKY BUNDESLIGA - AQ",
+        "title": "LaLiga Hypermotion",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd",
-        "key": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966"
+        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
       }
     ]
   },
   {
-    "id": 4683,
-    "title": "SpVgg Greuther Fürth vs Arminia Bielefeld",
-    "slug": "SpVgg-Greuther-Fürth-vs-Arminia-Bielefeld",
+    "id": 6829,
+    "title": "Valencia vs Osasuna",
+    "slug": "Valencia-vs-Osasuna",
     "cat": "Football",
     "status": "ended",
     "event": {
-      "name": "2. Bundesliga",
+      "name": "LaLiga",
       "category": "Football",
-      "teamA": "SpVgg Greuther Fürth",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2551/image",
-      "teamB": "Arminia Bielefeld",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2540/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "startTimeIST": "2026-11-29 18:00:00 IST",
-      "endTimeIST": "2026-11-29 20:20:00 IST",
-      "startTimeUTC": "2026/11/29 12:30:00 +0000",
-      "endTimeUTC": "2026/11/29 14:50:00 +0000"
+      "teamA": "Valencia",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2828/image",
+      "teamB": "Osasuna",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2820/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "startTimeIST": "2026-11-29 18:30:00 IST",
+      "endTimeIST": "2026-11-29 20:50:00 IST",
+      "startTimeUTC": "2026/11/29 13:00:00 +0000",
+      "endTimeUTC": "2026/11/29 15:20:00 +0000"
     },
     "dashStreams": [
       {
-        "title": "SKY BUNDESLIGA - AQ",
+        "title": "DAZN SPORTS - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd",
-        "key": "f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kreoeg9mf7/out/v1/7fd3a3b670d5488e918c73d544bb6055/cenc.mpd",
+        "key": "8cddadb4e55c35aee3a7014639665834:7349dc83ca998c9f2917599a72f16a5f"
+      },
+      {
+        "title": "PREMIER SPORTS AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+        "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+      },
+      {
+        "title": "CAZE TV BR AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?",
+        "key": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4"
+      },
+      {
+        "title": "D SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+        "key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
+        "key": null
       }
     ]
   }
