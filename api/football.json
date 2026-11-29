@@ -160,6 +160,12 @@
         "type": "dash",
         "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
         "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+      },
+      {
+        "title": "SD STREAM",
+        "type": "hls",
+        "url": "https://www.rtmpcdn.com/live/1563f4f7-e59f-481c-b3ef-a3bc97a4678b.m3u8",
+        "key": null
       }
     ]
   },
@@ -269,6 +275,24 @@
       "endTimeUTC": "2026/11/29 16:20:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rqtine63tt/out/v1/3c670fa866854b08ba181b2bc86a8249/cenc.mpd",
+        "key": "28f3c2ecfc7dcaa8022f0ad16162f49d:8bc55933c092bbed4ea49c16fce9d1ec"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xvnzzsyllw/out/v1/f7ba3e824c1d4d8190f7bf5cd5a7ee3c/cenc.mpd",
+        "key": "36ac5f669a356e66bbaad5af379e03f1:957eaf3e473b33460819944501f0ea59"
+      },
+      {
+        "title": "PEACOCK ES - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a7kkpzqq7w/out/v1/585dbdfcaa8e479b82e8d80aca895d35/cenc.mpd",
+        "key": "553b5d766ec3ee145d958deb559332e2:4e9a004a64b20f2a5c3b8e9a7a8d7483"
+      },
       {
         "title": "beIN ENGLISH - AQ",
         "type": "dash",
@@ -1083,45 +1107,5 @@
       "endTimeUTC": "2026/11/30 15:50:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 4680,
-    "title": "Swansea City vs Cardiff City",
-    "slug": "Swansea-City-vs-Cardiff-City",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Championship",
-      "category": "Football",
-      "teamA": "Swansea City",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/74/image",
-      "teamB": "Cardiff City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-11-29 17:30:00 IST",
-      "endTimeIST": "2026-11-29 19:41:00 IST",
-      "startTimeUTC": "2026/11/29 12:00:00 +0000",
-      "endTimeUTC": "2026/11/29 14:11:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yklo3xitu4/out/v1/449e62f1ebea438289c58dd254978fcd/cenc.mpd",
-        "key": "b43fc97cd1b5d1454259f89ab0adb8bd:bc4c911efd6f43a5ee98e8a9f045f9ec"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?",
-        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-      },
-      {
-        "title": "CBS SPORTS AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-      }
-    ]
   }
 ]
