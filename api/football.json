@@ -1,33 +1,5 @@
 [
   {
-    "id": 6767,
-    "title": "SC Freiburg vs RB Leipzig",
-    "slug": "SC-Freiburg-vs-RB-Leipzig",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Bundesliga",
-      "category": "Football",
-      "teamA": "SC Freiburg",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2538/image",
-      "teamB": "RB Leipzig",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/36360/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTimeIST": "2026-11-29 20:00:00 IST",
-      "endTimeIST": "2026-11-29 22:20:00 IST",
-      "startTimeUTC": "2026/11/29 14:30:00 +0000",
-      "endTimeUTC": "2026/11/29 16:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7msjgkynyq/out/v1/2281c516ee2c44c8a2ad7bd55bc12b25/cenc.mpd",
-        "key": "6c1ad8dd877731d318acdf3b7a2c3a37:123776cbe0d25e91ef27a436710b6e0c"
-      }
-    ]
-  },
-  {
     "id": 6768,
     "title": "Heart of Midlothian vs Celtic",
     "slug": "Heart-of-Midlothian-vs-Celtic",
@@ -871,144 +843,6 @@
     "dashStreams": []
   },
   {
-    "id": 6760,
-    "title": "AJ Auxerre vs Olympique de Marseille",
-    "slug": "AJ-Auxerre-vs-Olympique-de-Marseille",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Ligue 1",
-      "category": "Football",
-      "teamA": "AJ Auxerre",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1646/image",
-      "teamB": "Olympique de Marseille",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1641/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTimeIST": "2026-11-29 19:30:00 IST",
-      "endTimeIST": "2026-11-29 21:50:00 IST",
-      "startTimeUTC": "2026/11/29 14:00:00 +0000",
-      "endTimeUTC": "2026/11/29 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7msjgkynyq/out/v1/2281c516ee2c44c8a2ad7bd55bc12b25/cenc.mpd",
-        "key": "6c1ad8dd877731d318acdf3b7a2c3a37:123776cbe0d25e91ef27a436710b6e0c"
-      },
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-      },
-      {
-        "title": "beIN SPANISH - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-      }
-    ]
-  },
-  {
-    "id": 6761,
-    "title": "East Bengal FC vs Mohun Bagan Super Giant",
-    "slug": "East-Bengal-FC-vs-Mohun-Bagan-Super-Giant",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Indian Super League",
-      "category": "Football",
-      "teamA": "East Bengal FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/40655/image",
-      "teamB": "Mohun Bagan Super Giant",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/370834/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-      "startTimeIST": "2026-11-29 19:30:00 IST",
-      "endTimeIST": "2026-11-29 21:50:00 IST",
-      "startTimeUTC": "2026/11/29 14:00:00 +0000",
-      "endTimeUTC": "2026/11/29 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SONYLIV PPV - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/d7azpeh8wy/out/v1/ea476739635f4091920d39faf81217d9/cenc.mpd",
-        "key": "c734d22a121ac699c79ffb89776f60a3:fb388870fb8cc69ad83155072a32adb2"
-      },
-      {
-        "title": "SONYLIV ENG - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796003052~acl=/*~id=17068463686755190488915111903956~hmac=386614992024c679adbc72f3eecbbc631e7ba237bfa366dc01695a6fcffdd471",
-        "key": null
-      },
-      {
-        "title": "SONYLIV HIN - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796003052~acl=/*~id=17068463686755190488915111903956~hmac=386614992024c679adbc72f3eecbbc631e7ba237bfa366dc01695a6fcffdd471",
-        "key": null
-      },
-      {
-        "title": "SONYLIV BEN - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive2911/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796003052~acl=/*~id=17068463686755190488915111903956~hmac=386614992024c679adbc72f3eecbbc631e7ba237bfa366dc01695a6fcffdd471",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 6762,
-    "title": "Sassuolo vs SSC Napoli",
-    "slug": "Sassuolo-vs-SSC-Napoli",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Serie A",
-      "category": "Football",
-      "teamA": "Sassuolo",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2793/image",
-      "teamB": "SSC Napoli",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2714/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "startTimeIST": "2026-11-29 19:30:00 IST",
-      "endTimeIST": "2026-11-29 21:50:00 IST",
-      "startTimeUTC": "2026/11/29 14:00:00 +0000",
-      "endTimeUTC": "2026/11/29 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rqtine63tt/out/v1/3c670fa866854b08ba181b2bc86a8249/cenc.mpd",
-        "key": "28f3c2ecfc7dcaa8022f0ad16162f49d:8bc55933c092bbed4ea49c16fce9d1ec"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xvnzzsyllw/out/v1/f7ba3e824c1d4d8190f7bf5cd5a7ee3c/cenc.mpd",
-        "key": "36ac5f669a356e66bbaad5af379e03f1:957eaf3e473b33460819944501f0ea59"
-      },
-      {
-        "title": "PEACOCK ES - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a7kkpzqq7w/out/v1/585dbdfcaa8e479b82e8d80aca895d35/cenc.mpd",
-        "key": "553b5d766ec3ee145d958deb559332e2:4e9a004a64b20f2a5c3b8e9a7a8d7483"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      },
-      {
-        "title": "Sport CZ - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      }
-    ]
-  },
-  {
     "id": 6763,
     "title": "Brighton & Hove Albion vs Newcastle United",
     "slug": "Brighton-&-Hove-Albion-vs-Newcastle-United",
@@ -1055,80 +889,6 @@
     ]
   },
   {
-    "id": 6764,
-    "title": "Crystal Palace vs Hull City",
-    "slug": "Crystal-Palace-vs-Hull-City",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Premier League",
-      "category": "Football",
-      "teamA": "Crystal Palace",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/7/image",
-      "teamB": "Hull City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/96/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-11-29 19:35:00 IST",
-      "endTimeIST": "2026-11-29 21:51:00 IST",
-      "startTimeUTC": "2026/11/29 14:05:00 +0000",
-      "endTimeUTC": "2026/11/29 16:21:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bbqncz9xze/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
-        "key": "7e83525522a6346a4392c36c23896eb7:ffe137e70a698675b966154b284a891c"
-      },
-      {
-        "title": "SKY SPORT PL - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yd0huk04ob/out/v1/bc2ed690e3134c4c82a7c51b7174b5ae/cenc.mpd",
-        "key": "09d34ac8d64803c1f8b1bddada99d638:752ab3efc7eb3601c8d3c6b5a89ffa39"
-      },
-      {
-        "title": "PEACOCK - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nsnhxbq1uc/out/v1/0a0eb7855e244ccf83c6966e0e066aaf/cenc.mpd",
-        "key": "ca350e6b836165d6168545af7c80a6fd:961cd9d7932f36763276000e63b97e61"
-      }
-    ]
-  },
-  {
-    "id": 6765,
-    "title": "Fulham vs Bournemouth",
-    "slug": "Fulham-vs-Bournemouth",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Premier League",
-      "category": "Football",
-      "teamA": "Fulham",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/43/image",
-      "teamB": "Bournemouth",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/60/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-11-29 19:35:00 IST",
-      "endTimeIST": "2026-11-29 21:51:00 IST",
-      "startTimeUTC": "2026/11/29 14:05:00 +0000",
-      "endTimeUTC": "2026/11/29 16:21:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pbudec2iba/out/v1/4da9b7d2b1414cb28afd976da2c3b840/cenc.mpd",
-        "key": "2908efe67349885748bea90aa7d469ff:cb21a6fe3d1ab7d02204eee92d4c1dd6"
-      },
-      {
-        "title": "SKY SPORT PL - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/prz0rkrufh/out/v1/3e1744230e064833b44a1dec9d1ba268/cenc.mpd",
-        "key": "0f50911ca94963e80ce59a189d4b90aa:436e241be2a8fe317e45cc7a9a3115ab"
-      }
-    ]
-  },
-  {
     "id": 6766,
     "title": "Sunderland vs Tottenham Hotspur",
     "slug": "Sunderland-vs-Tottenham-Hotspur",
@@ -1159,6 +919,34 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tpns1yvlrb/out/v1/9d085d12e0d543a7ac61f3952596b74b/cenc.mpd",
         "key": "97aa59e6533ccb9e0c845f89c7f62d5b:7398f993c14ef74b98fd7e46dc9efcad"
+      }
+    ]
+  },
+  {
+    "id": 6767,
+    "title": "SC Freiburg vs RB Leipzig",
+    "slug": "SC-Freiburg-vs-RB-Leipzig",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Bundesliga",
+      "category": "Football",
+      "teamA": "SC Freiburg",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2538/image",
+      "teamB": "RB Leipzig",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/36360/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "startTimeIST": "2026-11-29 20:00:00 IST",
+      "endTimeIST": "2026-11-29 22:20:00 IST",
+      "startTimeUTC": "2026/11/29 14:30:00 +0000",
+      "endTimeUTC": "2026/11/29 16:50:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7msjgkynyq/out/v1/2281c516ee2c44c8a2ad7bd55bc12b25/cenc.mpd",
+        "key": "6c1ad8dd877731d318acdf3b7a2c3a37:123776cbe0d25e91ef27a436710b6e0c"
       }
     ]
   }
