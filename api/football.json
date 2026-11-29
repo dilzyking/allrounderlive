@@ -1,45 +1,5 @@
 [
   {
-    "id": 6781,
-    "title": "Borussia Dortmund vs Bayer 04 Leverkusen",
-    "slug": "Borussia-Dortmund-vs-Bayer-04-Leverkusen",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Bundesliga",
-      "category": "Football",
-      "teamA": "Borussia Dortmund",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2673/image",
-      "teamB": "Bayer 04 Leverkusen",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2681/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTimeIST": "2026-11-30 00:00:00 IST",
-      "endTimeIST": "2026-11-30 02:20:00 IST",
-      "startTimeUTC": "2026/11/29 18:30:00 +0000",
-      "endTimeUTC": "2026/11/29 20:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3nnv0tmpor/out/v1/7cd4846c6a8d46199dca89653838853a/cenc.mpd",
-        "key": "f7ea4cb797113dba3e664e5be1a2c179:ed96de11b35d2bae6e50eca90f2dcc2c"
-      },
-      {
-        "title": "SporTV BR - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
-        "key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
-      },
-      {
-        "title": "DAZN DE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bdeeqle04m/out/v1/551fa55f119a4612954b3e93b5befee3/cenc.mpd",
-        "key": "208ca4b35b82a1d591fb58630398a478:55112aab795d74916283fa882970738e"
-      }
-    ]
-  },
-  {
     "id": 6782,
     "title": "Coritiba vs Flamengo",
     "slug": "Coritiba-vs-Flamengo",
@@ -488,5 +448,45 @@
       "endTimeUTC": "2026/11/29 20:35:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 6781,
+    "title": "Borussia Dortmund vs Bayer 04 Leverkusen",
+    "slug": "Borussia-Dortmund-vs-Bayer-04-Leverkusen",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Bundesliga",
+      "category": "Football",
+      "teamA": "Borussia Dortmund",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2673/image",
+      "teamB": "Bayer 04 Leverkusen",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2681/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "startTimeIST": "2026-11-30 00:00:00 IST",
+      "endTimeIST": "2026-11-30 02:20:00 IST",
+      "startTimeUTC": "2026/11/29 18:30:00 +0000",
+      "endTimeUTC": "2026/11/29 20:50:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3nnv0tmpor/out/v1/7cd4846c6a8d46199dca89653838853a/cenc.mpd",
+        "key": "f7ea4cb797113dba3e664e5be1a2c179:ed96de11b35d2bae6e50eca90f2dcc2c"
+      },
+      {
+        "title": "SporTV BR - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+        "key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
+      },
+      {
+        "title": "DAZN DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bdeeqle04m/out/v1/551fa55f119a4612954b3e93b5befee3/cenc.mpd",
+        "key": "208ca4b35b82a1d591fb58630398a478:55112aab795d74916283fa882970738e"
+      }
+    ]
   }
 ]
