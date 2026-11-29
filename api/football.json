@@ -1,26 +1,5 @@
 [
   {
-    "id": 4674,
-    "title": "Los Angeles FC vs St.Louis City",
-    "slug": "Los-Angeles-FC-vs-St.Louis-City",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "MLS",
-      "category": "Football",
-      "teamA": "Los Angeles FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/274650/image",
-      "teamB": "St.Louis City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/407803/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-      "startTimeIST": "2026-11-29 07:00:00 IST",
-      "endTimeIST": "2026-11-29 09:20:00 IST",
-      "startTimeUTC": "2026/11/29 01:30:00 +0000",
-      "endTimeUTC": "2026/11/29 03:50:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 4675,
     "title": "Wellington Phoenix vs Adelaide United",
     "slug": "Wellington-Phoenix-vs-Adelaide-United",
@@ -1057,23 +1036,23 @@
     "dashStreams": []
   },
   {
-    "id": 5500,
-    "title": "Atlas FC vs CD Toluca",
-    "slug": "Atlas-FC-vs-CD-Toluca",
+    "id": 4674,
+    "title": "Los Angeles FC vs St.Louis City",
+    "slug": "Los-Angeles-FC-vs-St.Louis-City",
     "cat": "Football",
     "status": "ended",
     "event": {
-      "name": "Liga MX, Apertura",
+      "name": "MLS",
       "category": "Football",
-      "teamA": "Atlas FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1949/image",
-      "teamB": "CD Toluca",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1931/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
-      "startTimeIST": "2026-11-29 06:30:00 IST",
-      "endTimeIST": "2026-11-29 08:50:00 IST",
-      "startTimeUTC": "2026/11/29 01:00:00 +0000",
-      "endTimeUTC": "2026/11/29 03:20:00 +0000"
+      "teamA": "Los Angeles FC",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/274650/image",
+      "teamB": "St.Louis City",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/407803/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
+      "startTimeIST": "2026-11-29 07:00:00 IST",
+      "endTimeIST": "2026-11-29 09:20:00 IST",
+      "startTimeUTC": "2026/11/29 01:30:00 +0000",
+      "endTimeUTC": "2026/11/29 03:50:00 +0000"
     },
     "dashStreams": []
   }
