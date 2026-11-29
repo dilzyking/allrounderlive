@@ -1069,33 +1069,5 @@
       "endTimeUTC": "2026/11/30 15:50:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 4673,
-    "title": "Botafogo vs Bahia",
-    "slug": "Botafogo-vs-Bahia",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Campeonato Brasileiro Série A",
-      "category": "Football",
-      "teamA": "Botafogo",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1958/image",
-      "teamB": "Bahia",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1955/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-      "startTimeIST": "2026-11-29 05:30:00 IST",
-      "endTimeIST": "2026-11-29 07:50:00 IST",
-      "startTimeUTC": "2026/11/29 00:00:00 +0000",
-      "endTimeUTC": "2026/11/29 02:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PREMIERE BR - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd?",
-        "key": "56b79c1782b30e6b6fc973b0e8fd4104:fa38aaa865a57eda7c77444697ba8ed3"
-      }
-    ]
   }
 ]
