@@ -1,39 +1,5 @@
 [
   {
-    "id": 4685,
-    "title": "Feyenoord vs AFC Ajax",
-    "slug": "Feyenoord-vs-AFC-Ajax",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "VriendenLoterij Eredivisie",
-      "category": "Football",
-      "teamA": "Feyenoord",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2959/image",
-      "teamB": "AFC Ajax",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2953/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "startTimeIST": "2026-11-29 19:00:00 IST",
-      "endTimeIST": "2026-11-29 21:20:00 IST",
-      "startTimeUTC": "2026/11/29 13:30:00 +0000",
-      "endTimeUTC": "2026/11/29 15:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SPORTDIGITAL FUSSBALL AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-        "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-      },
-      {
-        "title": "SD STREAM",
-        "type": "hls",
-        "url": "https://www.rtmpcdn.com/live/1563f4f7-e59f-481c-b3ef-a3bc97a4678b.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 6760,
     "title": "AJ Auxerre vs Olympique de Marseille",
     "slug": "AJ-Auxerre-vs-Olympique-de-Marseille",
