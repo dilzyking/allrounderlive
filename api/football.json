@@ -1,143 +1,5 @@
 [
   {
-    "id": 6760,
-    "title": "AJ Auxerre vs Olympique de Marseille",
-    "slug": "AJ-Auxerre-vs-Olympique-de-Marseille",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Ligue 1",
-      "category": "Football",
-      "teamA": "AJ Auxerre",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1646/image",
-      "teamB": "Olympique de Marseille",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1641/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTimeIST": "2026-11-29 19:30:00 IST",
-      "endTimeIST": "2026-11-29 21:50:00 IST",
-      "startTimeUTC": "2026/11/29 14:00:00 +0000",
-      "endTimeUTC": "2026/11/29 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7msjgkynyq/out/v1/2281c516ee2c44c8a2ad7bd55bc12b25/cenc.mpd",
-        "key": "6c1ad8dd877731d318acdf3b7a2c3a37:123776cbe0d25e91ef27a436710b6e0c"
-      },
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-      },
-      {
-        "title": "beIN SPANISH - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-      }
-    ]
-  },
-  {
-    "id": 6761,
-    "title": "East Bengal FC vs Mohun Bagan Super Giant",
-    "slug": "East-Bengal-FC-vs-Mohun-Bagan-Super-Giant",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Indian Super League",
-      "category": "Football",
-      "teamA": "East Bengal FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/40655/image",
-      "teamB": "Mohun Bagan Super Giant",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/370834/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-      "startTimeIST": "2026-11-29 19:30:00 IST",
-      "endTimeIST": "2026-11-29 21:50:00 IST",
-      "startTimeUTC": "2026/11/29 14:00:00 +0000",
-      "endTimeUTC": "2026/11/29 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SONYLIV PPV - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/d7azpeh8wy/out/v1/ea476739635f4091920d39faf81217d9/cenc.mpd",
-        "key": "c734d22a121ac699c79ffb89776f60a3:fb388870fb8cc69ad83155072a32adb2"
-      },
-      {
-        "title": "SONYLIV ENG - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796003052~acl=/*~id=17068463686755190488915111903956~hmac=386614992024c679adbc72f3eecbbc631e7ba237bfa366dc01695a6fcffdd471",
-        "key": null
-      },
-      {
-        "title": "SONYLIV HIN - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796003052~acl=/*~id=17068463686755190488915111903956~hmac=386614992024c679adbc72f3eecbbc631e7ba237bfa366dc01695a6fcffdd471",
-        "key": null
-      },
-      {
-        "title": "SONYLIV BEN - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive2911/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796003052~acl=/*~id=17068463686755190488915111903956~hmac=386614992024c679adbc72f3eecbbc631e7ba237bfa366dc01695a6fcffdd471",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 6762,
-    "title": "Sassuolo vs SSC Napoli",
-    "slug": "Sassuolo-vs-SSC-Napoli",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Serie A",
-      "category": "Football",
-      "teamA": "Sassuolo",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2793/image",
-      "teamB": "SSC Napoli",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2714/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "startTimeIST": "2026-11-29 19:30:00 IST",
-      "endTimeIST": "2026-11-29 21:50:00 IST",
-      "startTimeUTC": "2026/11/29 14:00:00 +0000",
-      "endTimeUTC": "2026/11/29 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rqtine63tt/out/v1/3c670fa866854b08ba181b2bc86a8249/cenc.mpd",
-        "key": "28f3c2ecfc7dcaa8022f0ad16162f49d:8bc55933c092bbed4ea49c16fce9d1ec"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xvnzzsyllw/out/v1/f7ba3e824c1d4d8190f7bf5cd5a7ee3c/cenc.mpd",
-        "key": "36ac5f669a356e66bbaad5af379e03f1:957eaf3e473b33460819944501f0ea59"
-      },
-      {
-        "title": "PEACOCK ES - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a7kkpzqq7w/out/v1/585dbdfcaa8e479b82e8d80aca895d35/cenc.mpd",
-        "key": "553b5d766ec3ee145d958deb559332e2:4e9a004a64b20f2a5c3b8e9a7a8d7483"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      },
-      {
-        "title": "Sport CZ - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      }
-    ]
-  },
-  {
     "id": 6763,
     "title": "Brighton & Hove Albion vs Newcastle United",
     "slug": "Brighton-&-Hove-Albion-vs-Newcastle-United",
@@ -475,7 +337,7 @@
     "title": "Toulouse vs Stade Rennais",
     "slug": "Toulouse-vs-Stade-Rennais",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Ligue 1",
       "category": "Football",
@@ -1038,5 +900,143 @@
       "endTimeUTC": "2026/11/30 15:50:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 6760,
+    "title": "AJ Auxerre vs Olympique de Marseille",
+    "slug": "AJ-Auxerre-vs-Olympique-de-Marseille",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Ligue 1",
+      "category": "Football",
+      "teamA": "AJ Auxerre",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/1646/image",
+      "teamB": "Olympique de Marseille",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/1641/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "startTimeIST": "2026-11-29 19:30:00 IST",
+      "endTimeIST": "2026-11-29 21:50:00 IST",
+      "startTimeUTC": "2026/11/29 14:00:00 +0000",
+      "endTimeUTC": "2026/11/29 16:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7msjgkynyq/out/v1/2281c516ee2c44c8a2ad7bd55bc12b25/cenc.mpd",
+        "key": "6c1ad8dd877731d318acdf3b7a2c3a37:123776cbe0d25e91ef27a436710b6e0c"
+      },
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+      },
+      {
+        "title": "beIN SPANISH - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+      }
+    ]
+  },
+  {
+    "id": 6761,
+    "title": "East Bengal FC vs Mohun Bagan Super Giant",
+    "slug": "East-Bengal-FC-vs-Mohun-Bagan-Super-Giant",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Indian Super League",
+      "category": "Football",
+      "teamA": "East Bengal FC",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/40655/image",
+      "teamB": "Mohun Bagan Super Giant",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/370834/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
+      "startTimeIST": "2026-11-29 19:30:00 IST",
+      "endTimeIST": "2026-11-29 21:50:00 IST",
+      "startTimeUTC": "2026/11/29 14:00:00 +0000",
+      "endTimeUTC": "2026/11/29 16:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "SONYLIV PPV - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/d7azpeh8wy/out/v1/ea476739635f4091920d39faf81217d9/cenc.mpd",
+        "key": "c734d22a121ac699c79ffb89776f60a3:fb388870fb8cc69ad83155072a32adb2"
+      },
+      {
+        "title": "SONYLIV ENG - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796003052~acl=/*~id=17068463686755190488915111903956~hmac=386614992024c679adbc72f3eecbbc631e7ba237bfa366dc01695a6fcffdd471",
+        "key": null
+      },
+      {
+        "title": "SONYLIV HIN - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796003052~acl=/*~id=17068463686755190488915111903956~hmac=386614992024c679adbc72f3eecbbc631e7ba237bfa366dc01695a6fcffdd471",
+        "key": null
+      },
+      {
+        "title": "SONYLIV BEN - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive2911/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796003052~acl=/*~id=17068463686755190488915111903956~hmac=386614992024c679adbc72f3eecbbc631e7ba237bfa366dc01695a6fcffdd471",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 6762,
+    "title": "Sassuolo vs SSC Napoli",
+    "slug": "Sassuolo-vs-SSC-Napoli",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Serie A",
+      "category": "Football",
+      "teamA": "Sassuolo",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2793/image",
+      "teamB": "SSC Napoli",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2714/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "startTimeIST": "2026-11-29 19:30:00 IST",
+      "endTimeIST": "2026-11-29 21:50:00 IST",
+      "startTimeUTC": "2026/11/29 14:00:00 +0000",
+      "endTimeUTC": "2026/11/29 16:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rqtine63tt/out/v1/3c670fa866854b08ba181b2bc86a8249/cenc.mpd",
+        "key": "28f3c2ecfc7dcaa8022f0ad16162f49d:8bc55933c092bbed4ea49c16fce9d1ec"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xvnzzsyllw/out/v1/f7ba3e824c1d4d8190f7bf5cd5a7ee3c/cenc.mpd",
+        "key": "36ac5f669a356e66bbaad5af379e03f1:957eaf3e473b33460819944501f0ea59"
+      },
+      {
+        "title": "PEACOCK ES - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a7kkpzqq7w/out/v1/585dbdfcaa8e479b82e8d80aca895d35/cenc.mpd",
+        "key": "553b5d766ec3ee145d958deb559332e2:4e9a004a64b20f2a5c3b8e9a7a8d7483"
+      },
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      },
+      {
+        "title": "Sport CZ - AQ",
+        "type": "dash",
+        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      }
+    ]
   }
 ]
