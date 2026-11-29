@@ -66,6 +66,36 @@
     },
     "dashStreams": [
       {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fqweonbr6w/out/v1/7d9360ccd5404ae88d6089b46c132fb8/cenc.mpd",
+        "key": "37896dadd070e07cb321a1cb7b2e013d:e17458cf57460a5de6bfcbadb9130ee7"
+      },
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/il0j73hglc/out/v1/38d29480cefc4a80a4dcbec9e7eb5402/cenc.mpd",
+        "key": "a941312b73cf49511103766937b1c59e:e6685a687fb18848b1baa8234a162989"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+        "key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
+      },
+      {
+        "title": "PEACOCK ES - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9r99lflebv/out/v1/55312afec05d457e89921693a7456d68/cenc.mpd",
+        "key": "a142b3adba4d55291a364e89bff94de0:6b2db729f2230f1734e7fef04ef92211"
+      },
+      {
+        "title": "DAZN ITALIA - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8xuvy7e1rg/out/v1/25d6244b1b344822b8b0b7c58dabf6bb/cenc.mpd",
+        "key": "f75eecd60cc409f394f75b2232bb57a9:c23ff6d0120b1f7ff0cc60757a6eb4f6"
+      },
+      {
         "title": "beIN SPORTS - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
