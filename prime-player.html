@@ -516,17 +516,12 @@
     <div class="dr-foot" style="--i:9"><a class="dr-login" href="#">Sign in / Sign up</a><p class="dr-legal"><a href="#">Terms</a><a href="#">Privacy</a><a href="#">Support</a></p></div>
   </aside>
 
-  
-      </div>
-    </div>
-  </div>
-
   <script>
     (() => {
       'use strict';
       const WHATSAPP_LINK = 'https://whatsapp.com/channel/0029Vb99cQ95K3zXgZsecR29';
       // ===== PRIME VIDEO PLAYER + MATCH INFORMATION =====
-      const API_URL = 'https://raw.githubusercontent.com/doctor-8trange/tekzya9/refs/heads/main/data/primevideoindia.json';
+      const API_URL = 'https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.json';
       const MATCH_ID = new URLSearchParams(location.search).get('id');
       const MAX_RETRIES = 2;
       const LOAD_TIMEOUT = 15000;
@@ -586,13 +581,28 @@
 
       // ---------- PLAYBACK HELPERS ----------
 
+      /**
+       * Extract a playable URL from a match object.
+       * The new JSON provides stream_url_alpha / stream_url_bravo as
+       * objects mapping server names to URLs. Prefer alpha, then bravo,
+       * then any server within either.
+       */
       function getPlaybackUrl(match) {
-        const urls = match?.playback_details?.playback_url;
-        if (!Array.isArray(urls)) return '';
-        for (const entry of urls) {
-          const url = validURL(entry?.url);
-          if (url) return url;
-        }
+        if (!match) return '';
+
+        const collect = (obj) => {
+          if (!obj || typeof obj !== 'object') return [];
+          return Object.values(obj)
+            .map(validURL)
+            .filter(Boolean);
+        };
+
+        const alphaUrls = collect(match.stream_url_alpha);
+        if (alphaUrls.length) return alphaUrls[0];
+
+        const bravoUrls = collect(match.stream_url_bravo);
+        if (bravoUrls.length) return bravoUrls[0];
+
         return '';
       }
 
@@ -600,97 +610,57 @@
         return !!getPlaybackUrl(match);
       }
 
-      function playbackScore(m) {
-        if (!m) return -1;
-        const p = m.playback_details || {};
-        let score = 0;
-        if (hasPlayback(m)) score += 100;
-        if (Array.isArray(p.clearkey_pairs) && p.clearkey_pairs.length) score += 50;
-        if (p.jwk_keys) score += 10;
-        if (!/broadcast/i.test(m.title || '')) score += 5;
-        return score;
-      }
-
+      /**
+       * DRM key for the new JSON is a single string in the form
+       * "kid:key". Convert it into a Shaka clearKeys map.
+       */
       function getClearKeys(match) {
         const out = {};
-        const pairs = match?.playback_details?.clearkey_pairs;
-        if (!Array.isArray(pairs)) return out;
-        pairs.forEach(entry => {
-          const m = String(entry).trim().match(/^([\da-f]{32})\s*:\s*([\da-f]{32})$/i);
-          if (m) out[m[1].toLowerCase()] = m[2].toLowerCase();
-        });
+        const raw = match?.drm_key;
+        if (typeof raw !== 'string' || !raw.trim()) return out;
+        const m = raw.trim().match(/^([\da-f]{32})\s*:\s*([\da-f]{32})$/i);
+        if (m) out[m[1].toLowerCase()] = m[2].toLowerCase();
         return out;
       }
 
       // ---------- GROUPING ----------
 
       function groupAllMatches(data) {
-        const live = Array.isArray(data?.live) ? data.live : [];
-        const upcoming = Array.isArray(data?.upcoming) ? data.upcoming : [];
-        const all = [...live, ...upcoming].filter(m => m && typeof m === 'object');
+        const matches = Array.isArray(data?.Matches) ? data.Matches : [];
+        const all = matches.filter(m => m && typeof m === 'object');
 
-        const groups = new Map();
-        for (const m of all) {
-          const cat = m.catalogMetadata?.catalog || {};
-          const key = cat.eventId || m.titleId || m.streamId || m.title;
-          if (!key) continue;
-          const lang = (cat.originalLanguages?.[0] || cat.primarySpokenLanguages?.[0] || 'English').trim();
-          const status = String(m?.liveSchedule?.status || 'UPCOMING').toUpperCase();
-
-          if (!groups.has(key)) {
-            groups.set(key, {
-              key,
-              status,
-              title: cat.title || cat.eventTitle || m.title || 'Live Match',
-              series: m.providerLogoInfo?.name || '',
-              startTimeIST: m.catalogMetadata?.liveEventDateTime?.startTimeIST || '',
-              startTimeMillis: m.catalogMetadata?.liveEventDateTime?.startTimeMillis || 0,
-              images: m.catalogMetadata?.images || {},
-              venue: m.liveSchedule?.venue || '',
-              streams: {},
-              allEntries: [],
-              languages: [],
-            });
-          }
-          const g = groups.get(key);
-          g.allEntries.push(m);
-
-          // Keep the entry with the richest playback data per language.
-          const existing = g.streams[lang];
-          if (!existing || playbackScore(m) > playbackScore(existing)) {
-            g.streams[lang] = m;
-          }
-          if (lang && !g.languages.includes(lang)) g.languages.push(lang);
-          if (m.liveSchedule?.venue) g.venue = m.liveSchedule.venue;
-
-          // Prefer real fixture title over broadcast label.
-          if (/broadcast/i.test(g.title) && !/broadcast/i.test(cat.title || '')) {
-            g.title = cat.title || cat.eventTitle || g.title;
-          }
-        }
-        return [...groups.values()];
+        return all.map(m => {
+          const status = String(m?.status || 'UPCOMING').toUpperCase();
+          return {
+            key: m.match_id || m.title || Math.random().toString(36),
+            status,
+            title: m.title || 'Live Match',
+            series: 'Prime Video',
+            startTimeIST: m.time || '',
+            startTimeMillis: 0,
+            images: { coverImage: m.cover_image || '' },
+            venue: '',
+            streams: {},          // kept for API parity with original renderer
+            allEntries: [m],
+            languages: [],
+          };
+        });
       }
 
       // ---------- MATCH DETAILS RENDER ----------
 
       function pickPoster(group) {
-        return validURL(
-          group.images.coverImage ||
-          group.images.heroImage ||
-          group.images.boxartImage ||
-          group.allEntries.find(m => m.images?.coverImageFragments?.mediaCentralUrl)?.images?.coverImageFragments?.mediaCentralUrl ||
-          ''
-        );
+        const first = group.allEntries[0] || {};
+        return validURL(group.images.coverImage || first.cover_image || '');
       }
 
       function renderMatchDetails(group) {
         const status = String(group.status || 'SCHEDULED').toUpperCase();
         const title = group.title || 'Prime Video Match';
         const poster = pickPoster(group);
-        const langs = group.languages.join(' / ');
         const time = group.startTimeIST || 'To be announced';
         const series = group.series || 'Prime Video';
-        const venue = group.venue || '—';
+        const synopsis = group.allEntries[0]?.synopsis || '';
 
         const parts = String(title).split(/\s+vs?\.?\s+/i);
         const teams = parts.length === 2
@@ -699,9 +669,9 @@
 
         const cards = [
           ['event', 'Provider', series],
-          ['clock', 'Start Time', time],
+          ['clock', 'Schedule', time],
           ['status', 'Status', status],
-          ['lang', 'Languages', langs || '—'],
+          ['lang', 'Stream', hasPlayback(group.allEntries[0]) ? 'Available' : 'Not yet available'],
         ];
         const icons = {
           event: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 4v3M16 4v3"/></svg>',
@@ -717,7 +687,7 @@
             <div class="match-copy">
               <span class="match-chip" data-status="${status === 'LIVE' ? 'live' : status === 'UPCOMING' ? 'upcoming' : 'completed'}">${escapeData(status)}</span>
               <h3>${escapeData(title)}</h3>${teams}
-              <p>${escapeData(venue && venue !== '—' ? `Venue: ${venue}` : 'Stream info from Prime Video')}</p>
+              <p>${escapeData(synopsis || 'Stream info from Prime Video')}</p>
             </div>
           </article>
           <div class="match-facts">${cards.map(([icon,label,value]) => `<article class="match-fact"><span class="fact-label">${icons[icon]}${label}</span><strong class="fact-value">${escapeData(value)}</strong></article>`).join('')}</div>
@@ -728,10 +698,10 @@
         if (poster) video.poster = poster;
       }
 
-      // ---------- LANGUAGE SELECTOR ----------
+      // ---------- LANGUAGE SELECTOR (unused in new JSON but kept harmless) ----------
 
       function renderLanguageRow(group, activeLang) {
-        if (!group || group.languages.length <= 1) {
+        if (!group || !group.languages || group.languages.length <= 1) {
           langRow.innerHTML = '';
           return;
         }
@@ -851,51 +821,33 @@
 
       /**
        * Build the streams array for a match.
-       * Tries the chosen entry first; if it has no playback URL, falls back
-       * to any entry in the group (same language preferred, then any).
+       * In the new JSON, a single match object may expose multiple
+       * server URLs under stream_url_alpha / stream_url_bravo. We
+       * expand each into its own stream candidate so the player can
+       * fail over between CDNs.
        */
-      function buildStreamsFor(match, group) {
-        let url = getPlaybackUrl(match);
-        let src = match;
+      function buildStreamsFor(match) {
+        if (!match) return [];
 
-        if (!url && group) {
-          const lang =
-            match?.catalogMetadata?.catalog?.originalLanguages?.[0] ||
-            match?.catalogMetadata?.catalog?.primarySpokenLanguages?.[0];
+        const out = [];
 
-          // Prefer same-language entry with a URL
-          const sameLang = group.allEntries.find(m => {
-            if (!getPlaybackUrl(m)) return false;
-            const l =
-              m.catalogMetadata?.catalog?.originalLanguages?.[0] ||
-              m.catalogMetadata?.catalog?.primarySpokenLanguages?.[0];
-            return lang && l === lang;
-          });
-          if (sameLang) {
-            src = sameLang;
-            url = getPlaybackUrl(sameLang);
-          } else {
-            // Fall back to any entry with a URL
-            const any = group.allEntries.find(m => getPlaybackUrl(m));
-            if (any) {
-              src = any;
-              url = getPlaybackUrl(any);
-            }
+        const push = (label, obj) => {
+          if (!obj || typeof obj !== 'object') return;
+          for (const [serverName, url] of Object.entries(obj)) {
+            const safe = validURL(url);
+            if (!safe) continue;
+            out.push({
+              name: `${label} · ${serverName}`,
+              url: safe,
+              clearKeys: getClearKeys(match),
+            });
           }
-        }
+        };
 
-        if (!url) return [];
+        push('Alpha', match.stream_url_alpha);
+        push('Bravo', match.stream_url_bravo);
 
-        const langName =
-          src?.catalogMetadata?.catalog?.originalLanguages?.[0] ||
-          src?.catalogMetadata?.catalog?.primarySpokenLanguages?.[0] ||
-          'Stream';
-
-        return [{
-          name: langName,
-          url,
-          clearKeys: getClearKeys(src),
-        }];
+        return out;
       }
 
       function recoverStream() {
@@ -908,19 +860,14 @@
         loadAvailable(Math.min(Math.max(activeIndex,0)+1, streams.length-1));
       }
 
-      // ---------- LANGUAGE SWITCH ----------
+      // ---------- LANGUAGE SWITCH (no-op in new JSON) ----------
 
       async function switchLanguage(lang) {
         if (!currentGroup) return;
-        const match = currentGroup.streams[lang];
-        if (!match) return;
-        currentMatch = match;
-        streams = buildStreamsFor(match, currentGroup);   // ← pass group
-        if (!streams.length) {
-          showError('No stream for this language', `No playback URL is available for ${lang}.`, false);
-          return;
-        }
-        await loadAvailable(0);
+        // New JSON does not expose per-language streams, so we simply
+        // keep the currently active match. This preserves the UI in
+        // case `languages` is populated later.
+        return;
       }
 
       // ---------- FETCH + BOOTSTRAP ----------
@@ -955,17 +902,9 @@
             return;
           }
 
-          // Prefer English if available; otherwise first language
-          const preferred = group.languages.includes('English')
-            ? 'English'
-            : group.languages[0];
-          if (!preferred) {
-            showError('No live streams available','No language streams are listed for this match.', false);
-            return;
-          }
-          currentMatch = group.streams[preferred];
-          streams = buildStreamsFor(currentMatch, group);   // ← pass group
-          renderLanguageRow(group, preferred);
+          currentMatch = group.allEntries[0];
+          streams = buildStreamsFor(currentMatch);
+          renderLanguageRow(group, '');
 
           if (!streams.length) {
             showError('No live stream URL','Playback URL is missing for this match.', false);
@@ -1020,24 +959,25 @@
       const popupCloseBtn = document.getElementById('popupCloseBtn');
       let popupPreviousFocus = null;
       function dismissPopup() {
-        if (!waOverlay.classList.contains('show')) return;
+        if (!waOverlay || !waOverlay.classList.contains('show')) return;
         waOverlay.classList.remove('show');
         if (popupPreviousFocus?.focus) popupPreviousFocus.focus({ preventScroll: true });
       }
       function showPopup() {
+        if (!waOverlay) return;
         popupPreviousFocus = document.activeElement;
         waOverlay.classList.add('show');
-        popupCloseBtn.focus({ preventScroll: true });
+        popupCloseBtn?.focus({ preventScroll: true });
       }
       window.setTimeout(showPopup, 3000);
-      popupCloseBtn.addEventListener('click', dismissPopup);
-      document.getElementById('joinNow').addEventListener('click', () => {
+      popupCloseBtn?.addEventListener('click', dismissPopup);
+      document.getElementById('joinNow')?.addEventListener('click', () => {
         window.open(WHATSAPP_LINK, '_blank', 'noopener,noreferrer');
         dismissPopup();
       });
       const joinedBtn = document.getElementById('joinedBtn');
       let joinedClosing = false;
-      joinedBtn.addEventListener('click', event => {
+      joinedBtn?.addEventListener('click', event => {
         if (joinedClosing) return;
         joinedClosing = true;
         const rect = joinedBtn.getBoundingClientRect();
@@ -1057,9 +997,9 @@
           joinedClosing = false;
         }, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 360);
       });
-      waOverlay.addEventListener('click', e => { if (e.target === waOverlay) dismissPopup(); });
+      waOverlay?.addEventListener('click', e => { if (e.target === waOverlay) dismissPopup(); });
       document.addEventListener('keydown', e => {
-        if (!waOverlay.classList.contains('show')) return;
+        if (!waOverlay || !waOverlay.classList.contains('show')) return;
         if (e.key === 'Escape') dismissPopup();
         if (e.key === 'Tab') {
           const items = [...waOverlay.querySelectorAll('button')];
@@ -1068,10 +1008,10 @@
           else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
         }
       });
-      document.getElementById('stripJoinBtn').addEventListener('click', () => {
+      document.getElementById('stripJoinBtn')?.addEventListener('click', () => {
         window.open(WHATSAPP_LINK, '_blank', 'noopener,noreferrer');
       });
-      document.getElementById('stripCloseBtn').addEventListener('click', () => {
+      document.getElementById('stripCloseBtn')?.addEventListener('click', () => {
         document.getElementById('waStrip').hidden = true;
       });
 
