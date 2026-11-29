@@ -272,9 +272,27 @@
     },
     "dashStreams": [
       {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zwr8siqs5d/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd",
+        "key": "e413865a6bba00e895bcf8dd9cf55d58:4a0eed03f9e13b48d1e4839b9d21d837"
+      },
+      {
+        "title": "SKY SPORT PL - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s2r7qtpwwh/out/v1/cb9c8a4389b148889a2d4fc0e1b7b490/cenc.mpd",
+        "key": "73dbf4db53f3b3ab2ee5d31e8a52d188:b600d9fde1f441554a0f981dced9b1d1"
+      },
+      {
         "title": "SKY SPORTS PL - AQ",
         "type": "hls",
         "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
+        "key": null
+      },
+      {
+        "title": "SETANTA SPORTS RU AQ",
+        "type": "hls",
+        "url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8",
         "key": null
       }
     ]
