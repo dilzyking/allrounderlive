@@ -1,6 +1,6 @@
 /* =========================================================
    PRIME VIDEO LIVE
-   API: https://raw.githubusercontent.com/doctor-8trange/tekzya9/refs/heads/main/data/primevideoindia.json
+   API: https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.json
    Player: prime-player.html?id=...
    Same card layout as Willow. Poster images only.
    Lazy load when section is within 300px of viewport.
@@ -17,7 +17,7 @@
   }
 
   const API =
-    'https://raw.githubusercontent.com/doctor-8trange/tekzya9/refs/heads/main/data/primevideoindia.json';
+    'https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.json';
   const REFRESH_INTERVAL = 300000;
   const SKELETON_COUNT = 4;
 
@@ -58,7 +58,7 @@
   }
 
   function getStatus(match) {
-    const s = match?.liveSchedule?.status;
+    const s = match?.status;
     if (s) return String(s).trim().toUpperCase();
     return 'UPCOMING';
   }
@@ -66,130 +66,36 @@
   // ---------- PLAYBACK CHECK ----------
 
   function hasPlayback(m) {
-    const urls = m?.playback_details?.playback_url;
-    return Array.isArray(urls) && urls.some((e) => safeUrl(e?.url));
+    // Check for any non-empty stream URL in alpha or bravo servers.
+    const alpha = m?.stream_url_alpha;
+    const bravo = m?.stream_url_bravo;
+    const hasAlpha = alpha && typeof alpha === 'object' && Object.values(alpha).some(v => safeUrl(v));
+    const hasBravo = bravo && typeof bravo === 'object' && Object.values(bravo).some(v => safeUrl(v));
+    return hasAlpha || hasBravo;
   }
 
-  /**
-   * Higher score = better candidate to keep when two entries share the
-   * same language in a group.
-   * Prevents "FanCode 1 broadcast" (empty playback_details) from
-   * overriding "Bangladesh A vs Hong Kong" (has playback URL + keys).
-   */
-  function playbackScore(m) {
-    if (!m) return -1;
-    const p = m.playback_details || {};
-    let score = 0;
-    if (hasPlayback(m)) score += 100;
-    if (Array.isArray(p.clearkey_pairs) && p.clearkey_pairs.length) score += 50;
-    if (p.jwk_keys) score += 10;
-    if (!/broadcast/i.test(m.title || '')) score += 5;
-    return score;
-  }
-
-  // ---------- TITLE CLEANING ----------
-
-  const BROADCAST_PREFIX =
-    /^(?:FanCode\s*\d*\s*[:·-]\s*|Lakers\s+Broadcast\s*[:·-]?\s*|U\.?S\.?\s+Broadcast\s*[:·-]?\s*|Kings\s+Broadcast\s*[:·-]?\s*|NBA\s*TV\s*International\s*[:·-]\s*|HD\s*[:·-]\s*|LIVE\s*[:·-]\s*)/i;
-
-  function cleanTitle(raw) {
-    return String(raw || '')
-      .replace(BROADCAST_PREFIX, '')
-      .replace(/\s+-\s+\d{1,2}\s+\w+\s+\d{4}$/i, '')
-      .replace(/\s+[–—]\s+\d{1,2}\s+\w+\s+\d{4}$/i, '')
-      .trim();
-  }
-
-  function looksLikeMatch(text) {
-    return /\s+(?:vs?\.?|versus)\s+/i.test(text);
-  }
-
-  function pickMatchTitle(candidates) {
-    for (const raw of candidates) {
-      const cleaned = cleanTitle(raw);
-      if (!cleaned) continue;
-      if (looksLikeMatch(cleaned)) return cleaned;
-    }
-    for (const raw of candidates) {
-      const cleaned = cleanTitle(raw);
-      if (cleaned && !/broadcast$/i.test(cleaned)) return cleaned;
-    }
-    return cleanTitle(candidates[0]) || 'Live Match';
-  }
-
-  // ---------- NORMALISE (group languages + pick best stream per lang) ----------
+  // ---------- NORMALISE ----------
 
   function normalise(data) {
-    const live = Array.isArray(data?.live) ? data.live : [];
-    const upcoming = Array.isArray(data?.upcoming) ? data.upcoming : [];
-    const all = [...live, ...upcoming].filter((m) => m && typeof m === 'object');
-
-    const groups = new Map();
-
-    for (const m of all) {
-      const cat = m.catalogMetadata?.catalog || {};
-      const key =
-        cat.eventId ||
-        m.titleId ||
-        m.streamId ||
-        m.title ||
-        Math.random().toString(36);
-
-      const lang =
-        cat.originalLanguages?.[0] ||
-        cat.primarySpokenLanguages?.[0] ||
-        '';
-
+    const matches = Array.isArray(data?.Matches) ? data.Matches : [];
+    return matches.filter((m) => m && typeof m === 'object').map((m) => {
       const status = getStatus(m);
-
-      if (!groups.has(key)) {
-        const title = pickMatchTitle([
-          cat.title,
-          cat.eventTitle,
-          m.title,
-          m.eventTitle,
-        ]);
-        groups.set(key, {
-          key,
-          status,
-          title,
-          series:
-            m.providerLogoInfo?.name ||
-            (m.entityClassifications || []).join(', ') ||
-            '',
-          startTimeIST:
-            m.catalogMetadata?.liveEventDateTime?.startTimeIST || '',
-          startTimeMillis:
-            m.catalogMetadata?.liveEventDateTime?.startTimeMillis || 0,
-          images: m.catalogMetadata?.images || {},
-          languages: [],
-          streams: {},
-          allEntries: [],
-          venue: m.liveSchedule?.venue || '',
-        });
-      }
-
-      const g = groups.get(key);
-      g.allEntries.push(m);
-
-      // Keep the entry with the richest playback data per language.
-      if (lang) {
-        const existing = g.streams[lang];
-        if (!existing || playbackScore(m) > playbackScore(existing)) {
-          g.streams[lang] = m;
-        }
-        if (!g.languages.includes(lang)) g.languages.push(lang);
-      }
-
-      if (m.liveSchedule?.venue) g.venue = m.liveSchedule.venue;
-
-      // Prefer a real fixture title over a broadcast label.
-      if (/broadcast/i.test(g.title) && !/broadcast/i.test(cat.title || '')) {
-        g.title = pickMatchTitle([cat.title, cat.eventTitle, g.title]);
-      }
-    }
-
-    return [...groups.values()];
+      return {
+        key: m.match_id || m.title || Math.random().toString(36),
+        status,
+        title: m.title || 'Live Match',
+        series: '', // Not provided in new structure.
+        startTimeIST: m.time || '', // "time" field is the schedule info.
+        startTimeMillis: 0, // Not provided.
+        images: { coverImage: m.cover_image || '' },
+        languages: [], // Not provided.
+        streams: {}, // Not used directly.
+        allEntries: [m], // Keep original for playback check.
+        venue: '', // Not provided.
+        isFree: m.is_free || false,
+        matchUrl: m.match_url || '',
+      };
+    });
   }
 
   // ---------- POSTER CANDIDATES ----------
@@ -197,12 +103,8 @@
   function getPosterCandidates(group) {
     return [...new Set([
       group.images.coverImage,
-      group.images.boxartImage,
-      group.images.heroImage,
       ...group.allEntries.flatMap((m) => [
-        m.images?.coverImageFragments?.mediaCentralUrl,
-        m.images?.boxArtImageFragments?.mediaCentralUrl,
-        m.images?.heroImageFragments?.mediaCentralUrl,
+        m.cover_image,
       ]),
     ].map(safeUrl).filter(Boolean))];
   }
@@ -246,20 +148,14 @@
       `
       : '<span class="wl-no-poster">Poster unavailable</span>';
 
-    const langs = group.languages.join(' / ');
-
     const meta = [
-      group.series,
-      langs,
-      isLive ? (group.startTimeIST || 'Live now') : group.startTimeIST,
+      group.startTimeIST,
     ]
       .filter(Boolean)
       .join(' · ');
 
     // Playable if any entry in the group has a real playback URL.
-    const playable =
-      isLive &&
-      group.allEntries.some((m) => hasPlayback(m));
+    const playable = isLive && group.allEntries.some((m) => hasPlayback(m));
 
     const open = playable
       ? `<a class="card prime-live-card"
@@ -367,11 +263,11 @@
 
       const ordered = normalise(data);
 
-      // LIVE first, then upcoming sorted by start time.
+      // LIVE first, then upcoming.
       ordered.sort((a, b) => {
         if (a.status === 'LIVE' && b.status !== 'LIVE') return -1;
         if (b.status === 'LIVE' && a.status !== 'LIVE') return 1;
-        return (a.startTimeMillis || 0) - (b.startTimeMillis || 0);
+        return 0;
       });
 
       const nextCards = ordered.length
