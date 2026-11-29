@@ -307,6 +307,40 @@
     "dashStreams": []
   },
   {
+    "id": 6829,
+    "title": "Valencia vs Osasuna",
+    "slug": "Valencia-vs-Osasuna",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "LaLiga",
+      "category": "Football",
+      "teamA": "Valencia",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2828/image",
+      "teamB": "Osasuna",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2820/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "startTimeIST": "2026-11-29 18:30:00 IST",
+      "endTimeIST": "2026-11-29 20:50:00 IST",
+      "startTimeUTC": "2026/11/29 13:00:00 +0000",
+      "endTimeUTC": "2026/11/29 15:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "PREMIER SPORTS AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+        "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+      },
+      {
+        "title": "CAZE TV BR AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?",
+        "key": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4"
+      }
+    ]
+  },
+  {
     "id": 4685,
     "title": "Feyenoord vs AFC Ajax",
     "slug": "Feyenoord-vs-AFC-Ajax",
