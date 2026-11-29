@@ -243,6 +243,12 @@
         "key": null
       },
       {
+        "title": "STAN SPORTS AQ [AUS IP]",
+        "type": "dash",
+        "url": "https://fastlylive.stan.video/out/v1/live/live-8454037C/CENCxHD/timeline.mpd",
+        "key": "213ee47e23cf38e98f5412297d3c14ee:56dd92ba71dbe026b564c67901b58006"
+      },
+      {
         "title": "PlayZ TV HD",
         "type": "hls",
         "url": "https://www.rtmpcdn.com/live/migu1.m3u8",
@@ -326,6 +332,30 @@
       "endTimeUTC": "2026/11/29 19:20:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kys0s1btbx/out/v1/d0b2249e07964abb925d556e296e3b32/cenc.mpd",
+        "key": "d5afcfbf533eb00a716ded3c01a13176:3d9c1df3a31405cb6619f077a7a839e5"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ay1tdqudie/out/v1/abc8ac4b3a9e4bf6bc9d68705ecb7c90/cenc.mpd",
+        "key": "89ec8df780d54f80b240bf5251aca495:d92ec1bc6a9d75ead5aa86a88a87f5e6"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l7ekc4o8lw/out/v1/312cb5388cd94f7c9c257e86819368e0/cenc.mpd",
+        "key": "bff949cb32a3aa80017cb626b79f9757:3a12b89dd96985bb2a179e5146de92f2"
+      },
+      {
+        "title": "PEACOCK ES - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ffe0vleftf/out/v1/819774d5a1f24a77858ce8645ae5eb7f/cenc.mpd",
+        "key": "41c7f45cddd73e75564c8e0fa466d9e6:dd26835f63d31897e8a4116174da288e"
+      },
       {
         "title": "beIN ENGLISH - AQ",
         "type": "dash",
