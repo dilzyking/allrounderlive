@@ -853,34 +853,6 @@
     "dashStreams": []
   },
   {
-    "id": 6767,
-    "title": "SC Freiburg vs RB Leipzig",
-    "slug": "SC-Freiburg-vs-RB-Leipzig",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Bundesliga",
-      "category": "Football",
-      "teamA": "SC Freiburg",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2538/image",
-      "teamB": "RB Leipzig",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/36360/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTimeIST": "2026-11-29 20:00:00 IST",
-      "endTimeIST": "2026-11-29 22:20:00 IST",
-      "startTimeUTC": "2026/11/29 14:30:00 +0000",
-      "endTimeUTC": "2026/11/29 16:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7msjgkynyq/out/v1/2281c516ee2c44c8a2ad7bd55bc12b25/cenc.mpd",
-        "key": "6c1ad8dd877731d318acdf3b7a2c3a37:123776cbe0d25e91ef27a436710b6e0c"
-      }
-    ]
-  },
-  {
     "id": 6768,
     "title": "Heart of Midlothian vs Celtic",
     "slug": "Heart-of-Midlothian-vs-Celtic",
