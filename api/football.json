@@ -1,39 +1,5 @@
 [
   {
-    "id": 6975,
-    "title": "Belgium U17 vs Saudi Arabia U17",
-    "slug": "Belgium-U17-vs-Saudi-Arabia-U17",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "U17 World Championship",
-      "category": "Football",
-      "teamA": "Belgium U17",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/22583/image",
-      "teamB": "Saudi Arabia U17",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/468403/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-      "startTimeIST": "2026-11-30 19:00:00 IST",
-      "endTimeIST": "2026-11-30 21:20:00 IST",
-      "startTimeUTC": "2026/11/30 13:30:00 +0000",
-      "endTimeUTC": "2026/11/30 15:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "AUVIO SPORTS AQ",
-        "type": "dash",
-        "url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L3/fc35c395/ffa29180.isml/.mpd?t=2026-11-30T13:15:00.000",
-        "key": "50e1c4ff028e4064b9d8ee54a6b275e5:127e456c4fe93279b3e071ea12442613"
-      },
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 6834,
     "title": "NorthEast United FC vs Punjab FC",
     "slug": "NorthEast-United-FC-vs-Punjab-FC",
@@ -1351,7 +1317,7 @@
     "dashStreams": []
   },
   {
-    "id": 8214,
+    "id": 8220,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1372,7 +1338,7 @@
     "dashStreams": []
   },
   {
-    "id": 8217,
+    "id": 8223,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1519,7 +1485,7 @@
     "dashStreams": []
   },
   {
-    "id": 8216,
+    "id": 8222,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1540,7 +1506,7 @@
     "dashStreams": []
   },
   {
-    "id": 8218,
+    "id": 8224,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1561,7 +1527,7 @@
     "dashStreams": []
   },
   {
-    "id": 8219,
+    "id": 8225,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1771,41 +1737,35 @@
     "dashStreams": []
   },
   {
-    "id": 6796,
-    "title": "Brazil U17 vs Mozambique U17",
-    "slug": "Brazil-U17-vs-Mozambique-U17",
+    "id": 6975,
+    "title": "Belgium U17 vs Saudi Arabia U17",
+    "slug": "Belgium-U17-vs-Saudi-Arabia-U17",
     "cat": "Football",
     "status": "ended",
     "event": {
       "name": "U17 World Championship",
       "category": "Football",
-      "teamA": "Brazil U17",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/22586/image",
-      "teamB": "Mozambique U17",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1126751/image",
+      "teamA": "Belgium U17",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/22583/image",
+      "teamB": "Saudi Arabia U17",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/468403/image",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-      "startTimeIST": "2026-11-30 18:30:00 IST",
-      "endTimeIST": "2026-11-30 20:50:00 IST",
-      "startTimeUTC": "2026/11/30 13:00:00 +0000",
-      "endTimeUTC": "2026/11/30 15:20:00 +0000"
+      "startTimeIST": "2026-11-30 19:00:00 IST",
+      "endTimeIST": "2026-11-30 21:20:00 IST",
+      "startTimeUTC": "2026/11/30 13:30:00 +0000",
+      "endTimeUTC": "2026/11/30 15:50:00 +0000"
     },
     "dashStreams": [
       {
-        "title": "FOX SPORTS - AQ",
+        "title": "AUVIO SPORTS AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-        "key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
+        "url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L3/fc35c395/ffa29180.isml/.mpd?t=2026-11-30T13:15:00.000",
+        "key": "50e1c4ff028e4064b9d8ee54a6b275e5:127e456c4fe93279b3e071ea12442613"
       },
       {
-        "title": "SPORTV BR - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
-        "key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
-      },
-      {
-        "title": "HD STREAM",
+        "title": "HD SERVER",
         "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?",
         "key": null
       }
     ]
