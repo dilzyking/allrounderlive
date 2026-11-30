@@ -1,45 +1,5 @@
 [
   {
-    "id": 6834,
-    "title": "NorthEast United FC vs Punjab FC",
-    "slug": "NorthEast-United-FC-vs-Punjab-FC",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Indian Super League",
-      "category": "Football",
-      "teamA": "NorthEast United FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/174602/image",
-      "teamB": "Punjab FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/230661/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-      "startTimeIST": "2026-11-30 19:30:00 IST",
-      "endTimeIST": "2026-11-30 21:50:00 IST",
-      "startTimeUTC": "2026/11/30 14:00:00 +0000",
-      "endTimeUTC": "2026/11/30 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SONYLIV PPV - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/alaxtguvaq/out/v1/ef3b0edd6a594ed8b5d48a84adedf21e/cenc.mpd",
-        "key": "9f40d7ddc80108f6ff24ff364250e833:a4092d0abde84345a91b1ec7bfbeac2a"
-      },
-      {
-        "title": "SONYLIV ENG - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive3011/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796090488~acl=/*~id=79526423666161602751934531362309~hmac=a8707faef054109120c52568dfe6f2cccf613b0178cb65626ad4a1a355e042e5",
-        "key": null
-      },
-      {
-        "title": "SONYLIV HIN - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796090488~acl=/*~id=79526423666161602751934531362309~hmac=a8707faef054109120c52568dfe6f2cccf613b0178cb65626ad4a1a355e042e5",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 6835,
     "title": "Ireland U17 vs Côte d'Ivoire U17",
     "slug": "Ireland-U17-vs-Côte-d'Ivoire-U17",
@@ -1317,7 +1277,7 @@
     "dashStreams": []
   },
   {
-    "id": 8250,
+    "id": 8256,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1338,7 +1298,7 @@
     "dashStreams": []
   },
   {
-    "id": 8253,
+    "id": 8259,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1485,7 +1445,7 @@
     "dashStreams": []
   },
   {
-    "id": 8252,
+    "id": 8258,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1506,7 +1466,7 @@
     "dashStreams": []
   },
   {
-    "id": 8254,
+    "id": 8260,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1527,7 +1487,7 @@
     "dashStreams": []
   },
   {
-    "id": 8255,
+    "id": 8261,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1737,35 +1697,41 @@
     "dashStreams": []
   },
   {
-    "id": 6975,
-    "title": "Belgium U17 vs Saudi Arabia U17",
-    "slug": "Belgium-U17-vs-Saudi-Arabia-U17",
+    "id": 6834,
+    "title": "NorthEast United FC vs Punjab FC",
+    "slug": "NorthEast-United-FC-vs-Punjab-FC",
     "cat": "Football",
     "status": "ended",
     "event": {
-      "name": "U17 World Championship",
+      "name": "Indian Super League",
       "category": "Football",
-      "teamA": "Belgium U17",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/22583/image",
-      "teamB": "Saudi Arabia U17",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/468403/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-      "startTimeIST": "2026-11-30 19:00:00 IST",
-      "endTimeIST": "2026-11-30 21:20:00 IST",
-      "startTimeUTC": "2026/11/30 13:30:00 +0000",
-      "endTimeUTC": "2026/11/30 15:50:00 +0000"
+      "teamA": "NorthEast United FC",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/174602/image",
+      "teamB": "Punjab FC",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/230661/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
+      "startTimeIST": "2026-11-30 19:30:00 IST",
+      "endTimeIST": "2026-11-30 21:50:00 IST",
+      "startTimeUTC": "2026/11/30 14:00:00 +0000",
+      "endTimeUTC": "2026/11/30 16:20:00 +0000"
     },
     "dashStreams": [
       {
-        "title": "AUVIO SPORTS AQ",
+        "title": "SONYLIV PPV - AQ",
         "type": "dash",
-        "url": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L3/fc35c395/ffa29180.isml/.mpd?t=2026-11-30T13:15:00.000",
-        "key": "50e1c4ff028e4064b9d8ee54a6b275e5:127e456c4fe93279b3e071ea12442613"
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/alaxtguvaq/out/v1/ef3b0edd6a594ed8b5d48a84adedf21e/cenc.mpd",
+        "key": "9f40d7ddc80108f6ff24ff364250e833:a4092d0abde84345a91b1ec7bfbeac2a"
       },
       {
-        "title": "HD SERVER",
+        "title": "SONYLIV ENG - AQ",
         "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive3011/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796090488~acl=/*~id=79526423666161602751934531362309~hmac=a8707faef054109120c52568dfe6f2cccf613b0178cb65626ad4a1a355e042e5",
+        "key": null
+      },
+      {
+        "title": "SONYLIV HIN - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796090488~acl=/*~id=79526423666161602751934531362309~hmac=a8707faef054109120c52568dfe6f2cccf613b0178cb65626ad4a1a355e042e5",
         "key": null
       }
     ]
