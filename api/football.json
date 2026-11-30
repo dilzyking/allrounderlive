@@ -1,33 +1,5 @@
 [
   {
-    "id": 6794,
-    "title": "Croatia U17 vs Uruguay U17",
-    "slug": "Croatia-U17-vs-Uruguay-U17",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "U17 World Championship",
-      "category": "Football",
-      "teamA": "Croatia U17",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/22594/image",
-      "teamB": "Uruguay U17",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/37322/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-      "startTimeIST": "2026-11-30 18:00:00 IST",
-      "endTimeIST": "2026-11-30 20:20:00 IST",
-      "startTimeUTC": "2026/11/30 12:30:00 +0000",
-      "endTimeUTC": "2026/11/30 14:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD STREAM",
-        "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 6796,
     "title": "Brazil U17 vs Mozambique U17",
     "slug": "Brazil-U17-vs-Mozambique-U17",
@@ -1386,7 +1358,7 @@
     "dashStreams": []
   },
   {
-    "id": 8151,
+    "id": 8157,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1407,7 +1379,7 @@
     "dashStreams": []
   },
   {
-    "id": 8154,
+    "id": 8160,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1554,7 +1526,7 @@
     "dashStreams": []
   },
   {
-    "id": 8153,
+    "id": 8159,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1575,7 +1547,7 @@
     "dashStreams": []
   },
   {
-    "id": 8155,
+    "id": 8161,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1596,7 +1568,7 @@
     "dashStreams": []
   },
   {
-    "id": 8156,
+    "id": 8162,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1804,6 +1776,34 @@
       "endTimeUTC": "2026/12/02 22:50:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 6794,
+    "title": "Croatia U17 vs Uruguay U17",
+    "slug": "Croatia-U17-vs-Uruguay-U17",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "U17 World Championship",
+      "category": "Football",
+      "teamA": "Croatia U17",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/22594/image",
+      "teamB": "Uruguay U17",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/37322/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+      "startTimeIST": "2026-11-30 18:00:00 IST",
+      "endTimeIST": "2026-11-30 20:20:00 IST",
+      "startTimeUTC": "2026/11/30 12:30:00 +0000",
+      "endTimeUTC": "2026/11/30 14:50:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 6795,
