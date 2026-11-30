@@ -4,7 +4,7 @@
     "title": "Croatia U17 vs Uruguay U17",
     "slug": "Croatia-U17-vs-Uruguay-U17",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "U17 World Championship",
       "category": "Football",
@@ -32,7 +32,7 @@
     "title": "Italy U17 vs Tajikistan U17",
     "slug": "Italy-U17-vs-Tajikistan-U17",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "U17 World Championship",
       "category": "Football",
@@ -74,7 +74,26 @@
       "startTimeUTC": "2026/11/30 13:00:00 +0000",
       "endTimeUTC": "2026/11/30 15:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "FOX SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+        "key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
+      },
+      {
+        "title": "SPORTV BR - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+        "key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
+      },
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 6831,
@@ -623,7 +642,7 @@
     "dashStreams": []
   },
   {
-    "id": 7813,
+    "id": 7827,
     "title": "Australia U17 vs Senegal U17",
     "slug": "Australia-U17-vs-Senegal-U17",
     "cat": "Football",
@@ -644,7 +663,7 @@
     "dashStreams": []
   },
   {
-    "id": 7820,
+    "id": 7834,
     "title": "Australia U17 vs Senegal U17",
     "slug": "Australia-U17-vs-Senegal-U17",
     "cat": "Football",
@@ -665,7 +684,7 @@
     "dashStreams": []
   },
   {
-    "id": 7814,
+    "id": 7828,
     "title": "Mali U17 vs Dominican Republic U17",
     "slug": "Mali-U17-vs-Dominican-Republic-U17",
     "cat": "Football",
@@ -686,7 +705,7 @@
     "dashStreams": []
   },
   {
-    "id": 7821,
+    "id": 7835,
     "title": "Mali U17 vs Dominican Republic U17",
     "slug": "Mali-U17-vs-Dominican-Republic-U17",
     "cat": "Football",
@@ -707,7 +726,7 @@
     "dashStreams": []
   },
   {
-    "id": 7815,
+    "id": 7829,
     "title": "South Korea U17 vs Japan U17",
     "slug": "South-Korea-U17-vs-Japan-U17",
     "cat": "Football",
@@ -728,7 +747,7 @@
     "dashStreams": []
   },
   {
-    "id": 7822,
+    "id": 7836,
     "title": "South Korea U17 vs Japan U17",
     "slug": "South-Korea-U17-vs-Japan-U17",
     "cat": "Football",
@@ -770,7 +789,7 @@
     "dashStreams": []
   },
   {
-    "id": 7816,
+    "id": 7830,
     "title": "Serbia U17 vs China U17",
     "slug": "Serbia-U17-vs-China-U17",
     "cat": "Football",
@@ -791,7 +810,7 @@
     "dashStreams": []
   },
   {
-    "id": 7823,
+    "id": 7837,
     "title": "Serbia U17 vs China U17",
     "slug": "Serbia-U17-vs-China-U17",
     "cat": "Football",
@@ -1505,7 +1524,7 @@
     "dashStreams": []
   },
   {
-    "id": 7817,
+    "id": 7831,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1526,7 +1545,7 @@
     "dashStreams": []
   },
   {
-    "id": 7824,
+    "id": 7838,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1673,7 +1692,7 @@
     "dashStreams": []
   },
   {
-    "id": 7819,
+    "id": 7833,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1694,7 +1713,7 @@
     "dashStreams": []
   },
   {
-    "id": 7825,
+    "id": 7839,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1715,7 +1734,7 @@
     "dashStreams": []
   },
   {
-    "id": 7826,
+    "id": 7840,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
