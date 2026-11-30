@@ -100,7 +100,7 @@
     "title": "Lecce vs Atalanta",
     "slug": "Lecce-vs-Atalanta",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Serie A",
       "category": "Football",
@@ -148,7 +148,26 @@
       "startTimeUTC": "2026/11/30 18:00:00 +0000",
       "endTimeUTC": "2026/11/30 20:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+      },
+      {
+        "title": "beIN SPANISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+      },
+      {
+        "title": "beIN SPORTS 3 - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
+        "key": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
+      }
+    ]
   },
   {
     "id": 6861,
@@ -1180,7 +1199,7 @@
     "dashStreams": []
   },
   {
-    "id": 8328,
+    "id": 8334,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1201,7 +1220,7 @@
     "dashStreams": []
   },
   {
-    "id": 8331,
+    "id": 8337,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1348,7 +1367,7 @@
     "dashStreams": []
   },
   {
-    "id": 8330,
+    "id": 8336,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1369,7 +1388,7 @@
     "dashStreams": []
   },
   {
-    "id": 8332,
+    "id": 8338,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1390,7 +1409,7 @@
     "dashStreams": []
   },
   {
-    "id": 8333,
+    "id": 8339,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
