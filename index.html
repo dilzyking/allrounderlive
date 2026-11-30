@@ -35,6 +35,9 @@
 <link rel="dns-prefetch" href="https://flagpedia.net" />
 <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" />
 <!-- ====== THREE-DOMAIN SEO: MATCHDEKHO SEPARATE, ALLROUNDERLIVE .COM PREFERRED ====== -->
+
+    
+<!-- ====== THREE-DOMAIN SEO: MATCHDEKHO SEPARATE, ALLROUNDERLIVE.LIVE PREFERRED ====== -->
 <script>
   const currentDomain = window.location.hostname.toLowerCase();
   const isMatchDekho = currentDomain === 'matchdekho.in' ||
@@ -42,17 +45,18 @@
                        currentDomain.includes('matchdekho');
   const isAllrounderLive = !isMatchDekho;
 
-  // .in and .com share AllrounderLive identity; the preferred/indexable URL is .com.
-  // MatchDekho is kept strictly separate.
+  // allrounderlive.in and allrounderlive.com are old domains.
+  // The preferred/indexable URL for AllrounderLive is now https://allrounderlive.live/
+  // MatchDekho is kept strictly separate (unchanged).
   const siteName = isMatchDekho ? 'Match Dekho' : 'AllrounderLive';
   const siteTitle = isMatchDekho ? 'Match Dekho' : 'AllrounderLive';
-  const siteUrl = isMatchDekho ? 'https://matchdekho.in/' : 'https://allrounderlive.com/';
+  const siteUrl = isMatchDekho ? 'https://matchdekho.in/' : 'https://allrounderlive.live/';
   const siteDescription = isMatchDekho
     ? 'Match Dekho brings you live sports updates, football and cricket fixtures, match highlights, schedules, and real-time scores.'
-    : 'AllrounderLive (All Rounder Live) covers cricket, football, scores, fixtures and highlights. Looking for allrounderlive.in? Visit allrounderlive.com.';
+    : 'AllrounderLive (All Rounder Live) covers cricket, football, scores, fixtures and highlights. Looking for allrounderlive.in or allrounderlive.com? Our official site is allrounderlive.live.';
   const siteKeywords = isMatchDekho
     ? 'Match Dekho, MatchDekho, matchdekho.in, live sports updates, football fixtures, cricket scores, match highlights, sports schedules'
-    : 'AllrounderLive, allrounder live, all rounder live, allrounder live.in, all rounder live in, all rounder live.in, allrounderlive.in, allrounder.live in, allrounderlive.com, cricket, football, live sports updates, scores, match highlights, sports schedules';
+    : 'AllrounderLive, allrounder live, all rounder live, allrounderlive.live, allrounder live.in, all rounder live in, all rounder live.in, allrounderlive.in, allrounder.live in, allrounderlive.com, cricket, football, live sports updates, scores, match highlights, sports schedules';
   const twitterHandle = isMatchDekho ? '@matchdekho' : '@allrounderlive';
   const sitePageTitle = isMatchDekho
     ? 'Match Dekho | Live Sports Updates, Football, Cricket & Match Highlights'
@@ -102,7 +106,9 @@
       '@type': 'WebSite',
       '@id': url + '#website',
       'name': name,
-      'alternateName': isMD ? 'MatchDekho' : ['Allrounder Live', 'All Rounder Live', 'allrounderlive.com'],
+      'alternateName': isMD
+        ? 'MatchDekho'
+        : ['Allrounder Live', 'All Rounder Live', 'allrounderlive.live', 'allrounderlive.com', 'allrounderlive.in'],
       'url': url,
       'description': description,
       'potentialAction': {
@@ -144,20 +150,20 @@
   }
 </script>
 
-<!-- ====== STATIC META TAGS: .COM FALLBACK; MATCHDEKHO UPDATED BY JS ====== -->
+<!-- ====== STATIC META TAGS: .LIVE FALLBACK; MATCHDEKHO UPDATED BY JS ====== -->
 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 <title>AllrounderLive</title>
-<meta name="description" content="AllrounderLive covers cricket, football, scores, fixtures and highlights. Looking for allrounderlive.in? Visit allrounderlive.com." />
-<meta name="keywords" content="AllrounderLive, allrounder live, all rounder live, allrounder live.in, all rounder live in, all rounder live.in, allrounderlive.in, allrounder.live in, allrounderlive.com, cricket, football, live sports updates, scores, match highlights, sports schedules" />
-<link rel="canonical" href="https://allrounderlive.com/" />
+<meta name="description" content="AllrounderLive covers cricket, football, scores, fixtures and highlights. Looking for allrounderlive.in or allrounderlive.com? Our official site is allrounderlive.live." />
+<meta name="keywords" content="AllrounderLive, allrounder live, all rounder live, allrounderlive.live, allrounder live.in, all rounder live in, all rounder live.in, allrounderlive.in, allrounder.live in, allrounderlive.com, cricket, football, live sports updates, scores, match highlights, sports schedules" />
+<link rel="canonical" href="https://allrounderlive.live/" />
 
 <!-- Open Graph (OG) Tags -->
 <meta property="og:title" content="AllrounderLive | Cricket, Football & Live Sports" />
-<meta property="og:description" content="AllrounderLive : cricket, football, scores, fixtures and highlights. Looking for allrounderlive.in? Visit allrounderlive.com." />
-<meta property="og:url" content="https://allrounderlive.com/" />
+<meta property="og:description" content="AllrounderLive: cricket, football, scores, fixtures and highlights. Looking for allrounderlive.in or allrounderlive.com? Visit allrounderlive.live." />
+<meta property="og:url" content="https://allrounderlive.live/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="AllrounderLive" />
-<meta property="og:image" content="https://allrounderlive.com/images/og-image.jpg" />
+<meta property="og:image" content="https://allrounderlive.live/images/og-image.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:locale" content="en_IN" />
@@ -165,8 +171,8 @@
 <!-- Twitter Cards -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="AllrounderLive | Cricket, Football & Live Sports" />
-<meta name="twitter:description" content="AllrounderLive: cricket, football, live updates, fixtures and highlights at allrounderlive.com." />
-<meta name="twitter:image" content="https://allrounderlive.com/images/og-image.jpg" />
+<meta name="twitter:description" content="AllrounderLive: cricket, football, live updates, fixtures and highlights at allrounderlive.live." />
+<meta name="twitter:image" content="https://allrounderlive.live/images/og-image.jpg" />
 <meta name="twitter:site" content="@allrounderlive" />
 <meta name="twitter:creator" content="@allrounderlive" />
 
@@ -174,22 +180,22 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
 <meta name="googlebot" content="index, follow" />
 <meta name="bingbot" content="index, follow" />
-<link rel="alternate" hreflang="en" href="https://allrounderlive.com/" />
-<link rel="alternate" hreflang="en-IN" href="https://allrounderlive.com/" />
+<link rel="alternate" hreflang="en" href="https://allrounderlive.live/" />
+<link rel="alternate" hreflang="en-IN" href="https://allrounderlive.live/" />
 
 <!-- ====== SCHEMA MARKUP (JSON-LD) ====== -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "@id": "https://allrounderlive.com/#website",
+  "@id": "https://allrounderlive.live/#website",
   "name": "AllrounderLive",
-  "alternateName": ["Allrounder Live", "All Rounder Live", "allrounderlive.com"],
-  "url": "https://allrounderlive.com/",
-  "description": "AllrounderLive (All Rounder Live): cricket, football, live sports updates, match fixtures, scores and highlights at allrounderlive.com.",
+  "alternateName": ["Allrounder Live", "All Rounder Live", "allrounderlive.live", "allrounderlive.com", "allrounderlive.in"],
+  "url": "https://allrounderlive.live/",
+  "description": "AllrounderLive (All Rounder Live): cricket, football, live sports updates, match fixtures, scores and highlights at allrounderlive.live.",
   "potentialAction": {
     "@type": "SearchAction",
-    "target": "https://allrounderlive.com/search?q={search_term_string}",
+    "target": "https://allrounderlive.live/search?q={search_term_string}",
     "query-input": "required name=search_term_string"
   }
 }
@@ -198,10 +204,10 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "@id": "https://allrounderlive.com/#organization",
+  "@id": "https://allrounderlive.live/#organization",
   "name": "AllrounderLive",
-  "url": "https://allrounderlive.com/",
-  "logo": "https://allrounderlive.com/images/logo.png",
+  "url": "https://allrounderlive.live/",
+  "logo": "https://allrounderlive.live/images/logo.png",
   "description": "Cricket, football and live sports updates."
 }
 </script>
@@ -219,7 +225,8 @@
 
 <!-- Apply domain-specific SEO immediately after the static fallback tags
      and JSON-LD exist, before the page body is parsed. This ONE HTML file
-     works on matchdekho.in, allrounderlive.in and allrounderlive.com. -->
+     works on matchdekho.in, allrounderlive.live (main), and the old
+     allrounderlive.in / allrounderlive.com domains. -->
 <script>applyDomainSEO();</script>
 
 <!-- ====== VERIFICATION META TAGS ====== -->
@@ -274,7 +281,6 @@
   gtag('js', new Date());
   gtag('config', 'G-0PZNSQFRV7');
 </script>
-
 
 
     <style>
