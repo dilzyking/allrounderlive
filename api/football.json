@@ -163,7 +163,7 @@
     "title": "NorthEast United FC vs Punjab FC",
     "slug": "NorthEast-United-FC-vs-Punjab-FC",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Indian Super League",
       "category": "Football",
@@ -198,7 +198,14 @@
       "startTimeUTC": "2026/11/30 14:30:00 +0000",
       "endTimeUTC": "2026/11/30 16:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 6836,
@@ -642,7 +649,7 @@
     "dashStreams": []
   },
   {
-    "id": 8058,
+    "id": 8072,
     "title": "Australia U17 vs Senegal U17",
     "slug": "Australia-U17-vs-Senegal-U17",
     "cat": "Football",
@@ -663,7 +670,7 @@
     "dashStreams": []
   },
   {
-    "id": 8065,
+    "id": 8079,
     "title": "Australia U17 vs Senegal U17",
     "slug": "Australia-U17-vs-Senegal-U17",
     "cat": "Football",
@@ -684,7 +691,7 @@
     "dashStreams": []
   },
   {
-    "id": 8059,
+    "id": 8073,
     "title": "Mali U17 vs Dominican Republic U17",
     "slug": "Mali-U17-vs-Dominican-Republic-U17",
     "cat": "Football",
@@ -705,7 +712,7 @@
     "dashStreams": []
   },
   {
-    "id": 8066,
+    "id": 8080,
     "title": "Mali U17 vs Dominican Republic U17",
     "slug": "Mali-U17-vs-Dominican-Republic-U17",
     "cat": "Football",
@@ -726,7 +733,7 @@
     "dashStreams": []
   },
   {
-    "id": 8060,
+    "id": 8074,
     "title": "South Korea U17 vs Japan U17",
     "slug": "South-Korea-U17-vs-Japan-U17",
     "cat": "Football",
@@ -747,7 +754,7 @@
     "dashStreams": []
   },
   {
-    "id": 8067,
+    "id": 8081,
     "title": "South Korea U17 vs Japan U17",
     "slug": "South-Korea-U17-vs-Japan-U17",
     "cat": "Football",
@@ -789,7 +796,7 @@
     "dashStreams": []
   },
   {
-    "id": 8061,
+    "id": 8075,
     "title": "Serbia U17 vs China U17",
     "slug": "Serbia-U17-vs-China-U17",
     "cat": "Football",
@@ -810,7 +817,7 @@
     "dashStreams": []
   },
   {
-    "id": 8068,
+    "id": 8082,
     "title": "Serbia U17 vs China U17",
     "slug": "Serbia-U17-vs-China-U17",
     "cat": "Football",
@@ -1524,7 +1531,7 @@
     "dashStreams": []
   },
   {
-    "id": 8062,
+    "id": 8076,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1545,7 +1552,7 @@
     "dashStreams": []
   },
   {
-    "id": 8069,
+    "id": 8083,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1692,7 +1699,7 @@
     "dashStreams": []
   },
   {
-    "id": 8064,
+    "id": 8078,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1713,7 +1720,7 @@
     "dashStreams": []
   },
   {
-    "id": 8070,
+    "id": 8084,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1734,7 +1741,7 @@
     "dashStreams": []
   },
   {
-    "id": 8071,
+    "id": 8085,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
