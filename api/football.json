@@ -1,45 +1,5 @@
 [
   {
-    "id": 6839,
-    "title": "Göztepe vs Trabzonspor",
-    "slug": "Göztepe-vs-Trabzonspor",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Trendyol Süper Lig",
-      "category": "Football",
-      "teamA": "Göztepe",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3054/image",
-      "teamB": "Trabzonspor",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3051/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "startTimeIST": "2026-11-30 21:30:00 IST",
-      "endTimeIST": "2026-11-30 23:50:00 IST",
-      "startTimeUTC": "2026/11/30 16:00:00 +0000",
-      "endTimeUTC": "2026/11/30 18:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-      },
-      {
-        "title": "beIN SPORTS EN - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-      },
-      {
-        "title": "beIN SPANISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-      }
-    ]
-  },
-  {
     "id": 6842,
     "title": "Lecce vs Atalanta",
     "slug": "Lecce-vs-Atalanta",
@@ -110,6 +70,34 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
         "key": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
+      }
+    ]
+  },
+  {
+    "id": 8370,
+    "title": "MKS Korona Kielce vs KS Cracovia",
+    "slug": "MKS-Korona-Kielce-vs-KS-Cracovia",
+    "cat": "Football",
+    "status": "live",
+    "event": {
+      "name": "Ekstraklasa",
+      "category": "Football",
+      "teamA": "MKS Korona Kielce",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/5065/image",
+      "teamB": "KS Cracovia",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4901/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/202/image/dark",
+      "startTimeIST": "2026-11-30 23:30:00 IST",
+      "endTimeIST": "2026-12-01 01:50:00 IST",
+      "startTimeUTC": "2026/11/30 18:00:00 +0000",
+      "endTimeUTC": "2026/11/30 20:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "BEIN SPORTS XTRA AQ",
+        "type": "hls",
+        "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8",
+        "key": null
       }
     ]
   },
@@ -1122,7 +1110,7 @@
     "dashStreams": []
   },
   {
-    "id": 8364,
+    "id": 8367,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1143,7 +1131,7 @@
     "dashStreams": []
   },
   {
-    "id": 8367,
+    "id": 8371,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1290,49 +1278,49 @@
     "dashStreams": []
   },
   {
-    "id": 8366,
-    "title": "Chelsea vs Crystal Palace",
-    "slug": "Chelsea-vs-Crystal-Palace",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Premier League",
-      "category": "Football",
-      "teamA": "Chelsea",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
-      "teamB": "Crystal Palace",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-03 01:00:00 IST",
-      "endTimeIST": "2026-12-03 03:20:00 IST",
-      "startTimeUTC": "2026/12/02 19:30:00 +0000",
-      "endTimeUTC": "2026/12/02 21:50:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 8368,
-    "title": "Chelsea vs Crystal Palace",
-    "slug": "Chelsea-vs-Crystal-Palace",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Premier League",
-      "category": "Football",
-      "teamA": "Chelsea",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
-      "teamB": "Crystal Palace",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-03 01:00:00 IST",
-      "endTimeIST": "2026-12-03 03:20:00 IST",
-      "startTimeUTC": "2026/12/02 19:30:00 +0000",
-      "endTimeUTC": "2026/12/02 21:50:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 8369,
+    "title": "Chelsea vs Crystal Palace",
+    "slug": "Chelsea-vs-Crystal-Palace",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "Premier League",
+      "category": "Football",
+      "teamA": "Chelsea",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
+      "teamB": "Crystal Palace",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "startTimeIST": "2026-12-03 01:00:00 IST",
+      "endTimeIST": "2026-12-03 03:20:00 IST",
+      "startTimeUTC": "2026/12/02 19:30:00 +0000",
+      "endTimeUTC": "2026/12/02 21:50:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 8372,
+    "title": "Chelsea vs Crystal Palace",
+    "slug": "Chelsea-vs-Crystal-Palace",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "Premier League",
+      "category": "Football",
+      "teamA": "Chelsea",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
+      "teamB": "Crystal Palace",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "startTimeIST": "2026-12-03 01:00:00 IST",
+      "endTimeIST": "2026-12-03 03:20:00 IST",
+      "startTimeUTC": "2026/12/02 19:30:00 +0000",
+      "endTimeUTC": "2026/12/02 21:50:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 8373,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
