@@ -1180,7 +1180,7 @@
     "dashStreams": []
   },
   {
-    "id": 8316,
+    "id": 8322,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1201,7 +1201,7 @@
     "dashStreams": []
   },
   {
-    "id": 8319,
+    "id": 8325,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1348,7 +1348,7 @@
     "dashStreams": []
   },
   {
-    "id": 8318,
+    "id": 8324,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1369,7 +1369,7 @@
     "dashStreams": []
   },
   {
-    "id": 8320,
+    "id": 8326,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1390,7 +1390,7 @@
     "dashStreams": []
   },
   {
-    "id": 8321,
+    "id": 8327,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1598,33 +1598,5 @@
       "endTimeUTC": "2026/12/02 22:50:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 6835,
-    "title": "Ireland U17 vs Côte d'Ivoire U17",
-    "slug": "Ireland-U17-vs-Côte-d'Ivoire-U17",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "U17 World Championship",
-      "category": "Football",
-      "teamA": "Ireland U17",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/22476/image",
-      "teamB": "Côte d'Ivoire U17",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/48857/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-      "startTimeIST": "2026-11-30 20:00:00 IST",
-      "endTimeIST": "2026-11-30 22:20:00 IST",
-      "startTimeUTC": "2026/11/30 14:30:00 +0000",
-      "endTimeUTC": "2026/11/30 16:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD STREAM",
-        "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8",
-        "key": null
-      }
-    ]
   }
 ]
