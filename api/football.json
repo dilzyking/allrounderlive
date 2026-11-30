@@ -120,7 +120,14 @@
       "startTimeUTC": "2026/11/30 19:30:00 +0000",
       "endTimeUTC": "2026/11/30 21:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "LALIGA HYPEMOTION ES - AQ",
+        "type": "dash",
+        "url": "https://cache4.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+      }
+    ]
   },
   {
     "id": 6931,
@@ -1110,7 +1117,7 @@
     "dashStreams": []
   },
   {
-    "id": 8426,
+    "id": 8432,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1131,7 +1138,7 @@
     "dashStreams": []
   },
   {
-    "id": 8429,
+    "id": 8435,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1278,7 +1285,7 @@
     "dashStreams": []
   },
   {
-    "id": 8428,
+    "id": 8434,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1299,7 +1306,7 @@
     "dashStreams": []
   },
   {
-    "id": 8430,
+    "id": 8436,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1320,7 +1327,7 @@
     "dashStreams": []
   },
   {
-    "id": 8431,
+    "id": 8437,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
