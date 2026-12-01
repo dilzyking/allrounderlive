@@ -1,5 +1,26 @@
 [
   {
+    "id": 6805,
+    "title": "South Africa vs Bangladesh",
+    "slug": "South-Africa-vs-Bangladesh",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "One Day International",
+      "category": "Cricket",
+      "teamA": "South Africa",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+      "teamB": "Bangladesh",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187744/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+      "startTimeIST": "2026-12-01 13:30:00 IST",
+      "endTimeIST": null,
+      "startTimeUTC": "2026/12/01 08:00:00 +0000",
+      "endTimeUTC": null
+    },
+    "dashStreams": []
+  },
+  {
     "id": 6830,
     "title": "Melbourne Renegades Women vs Brisbane Heat Women",
     "slug": "Melbourne-Renegades-Women-vs-Brisbane-Heat-Women",
@@ -16,27 +37,6 @@
       "startTimeIST": "2026-12-01 13:40:00 IST",
       "endTimeIST": null,
       "startTimeUTC": "2026/12/01 08:10:00 +0000",
-      "endTimeUTC": null
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 6805,
-    "title": "South Africa vs Bangladesh",
-    "slug": "South-Africa-vs-Bangladesh",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "One Day International",
-      "category": "Cricket",
-      "teamA": "South Africa",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-      "teamB": "Bangladesh",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187744/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-      "startTimeIST": "2026-12-01 17:00:00 IST",
-      "endTimeIST": null,
-      "startTimeUTC": "2026/12/01 11:30:00 +0000",
       "endTimeUTC": null
     },
     "dashStreams": []
