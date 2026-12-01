@@ -129,7 +129,14 @@
       "startTimeUTC": "2026/12/01 15:30:00 +0000",
       "endTimeUTC": "2026/12/01 17:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "FOX SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+        "key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
+      }
+    ]
   },
   {
     "id": 6880,
@@ -363,27 +370,6 @@
     "dashStreams": []
   },
   {
-    "id": 11766,
-    "title": "Barnsley vs Wycombe Wanderers",
-    "slug": "Barnsley-vs-Wycombe-Wanderers",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "League One",
-      "category": "Football",
-      "teamA": "Barnsley",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/23/image",
-      "teamB": "Wycombe Wanderers",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/62/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-      "startTimeIST": "2026-12-02 01:15:00 IST",
-      "endTimeIST": "2026-12-02 03:35:00 IST",
-      "startTimeUTC": "2026/12/01 19:45:00 +0000",
-      "endTimeUTC": "2026/12/01 22:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 11779,
     "title": "Barnsley vs Wycombe Wanderers",
     "slug": "Barnsley-vs-Wycombe-Wanderers",
@@ -405,7 +391,28 @@
     "dashStreams": []
   },
   {
-    "id": 11767,
+    "id": 11792,
+    "title": "Barnsley vs Wycombe Wanderers",
+    "slug": "Barnsley-vs-Wycombe-Wanderers",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "League One",
+      "category": "Football",
+      "teamA": "Barnsley",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/23/image",
+      "teamB": "Wycombe Wanderers",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/62/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+      "startTimeIST": "2026-12-02 01:15:00 IST",
+      "endTimeIST": "2026-12-02 03:35:00 IST",
+      "startTimeUTC": "2026/12/01 19:45:00 +0000",
+      "endTimeUTC": "2026/12/01 22:05:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 11780,
     "title": "Blackpool vs Luton Town",
     "slug": "Blackpool-vs-Luton-Town",
     "cat": "Football",
@@ -426,7 +433,7 @@
     "dashStreams": []
   },
   {
-    "id": 11780,
+    "id": 11793,
     "title": "Blackpool vs Luton Town",
     "slug": "Blackpool-vs-Luton-Town",
     "cat": "Football",
@@ -468,27 +475,6 @@
     "dashStreams": []
   },
   {
-    "id": 11768,
-    "title": "Bradford City vs Milton Keynes Dons",
-    "slug": "Bradford-City-vs-Milton-Keynes-Dons",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "League One",
-      "category": "Football",
-      "teamA": "Bradford City",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/22/image",
-      "teamB": "Milton Keynes Dons",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-      "startTimeIST": "2026-12-02 01:15:00 IST",
-      "endTimeIST": "2026-12-02 03:35:00 IST",
-      "startTimeUTC": "2026/12/01 19:45:00 +0000",
-      "endTimeUTC": "2026/12/01 22:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 11781,
     "title": "Bradford City vs Milton Keynes Dons",
     "slug": "Bradford-City-vs-Milton-Keynes-Dons",
@@ -510,18 +496,18 @@
     "dashStreams": []
   },
   {
-    "id": 11769,
-    "title": "Burton Albion vs Wigan Athletic",
-    "slug": "Burton-Albion-vs-Wigan-Athletic",
+    "id": 11794,
+    "title": "Bradford City vs Milton Keynes Dons",
+    "slug": "Bradford-City-vs-Milton-Keynes-Dons",
     "cat": "Football",
     "status": "upcoming",
     "event": {
       "name": "League One",
       "category": "Football",
-      "teamA": "Burton Albion",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/134/image",
-      "teamB": "Wigan Athletic",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/49/image",
+      "teamA": "Bradford City",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/22/image",
+      "teamB": "Milton Keynes Dons",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4/image",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
       "startTimeIST": "2026-12-02 01:15:00 IST",
       "endTimeIST": "2026-12-02 03:35:00 IST",
@@ -552,7 +538,28 @@
     "dashStreams": []
   },
   {
-    "id": 11770,
+    "id": 11795,
+    "title": "Burton Albion vs Wigan Athletic",
+    "slug": "Burton-Albion-vs-Wigan-Athletic",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "League One",
+      "category": "Football",
+      "teamA": "Burton Albion",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/134/image",
+      "teamB": "Wigan Athletic",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/49/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+      "startTimeIST": "2026-12-02 01:15:00 IST",
+      "endTimeIST": "2026-12-02 03:35:00 IST",
+      "startTimeUTC": "2026/12/01 19:45:00 +0000",
+      "endTimeUTC": "2026/12/01 22:05:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 11783,
     "title": "Cambridge United vs Leicester City",
     "slug": "Cambridge-United-vs-Leicester-City",
     "cat": "Football",
@@ -573,7 +580,7 @@
     "dashStreams": []
   },
   {
-    "id": 11783,
+    "id": 11796,
     "title": "Cambridge United vs Leicester City",
     "slug": "Cambridge-United-vs-Leicester-City",
     "cat": "Football",
@@ -615,27 +622,6 @@
     "dashStreams": []
   },
   {
-    "id": 11771,
-    "title": "Huddersfield Town vs Stevenage",
-    "slug": "Huddersfield-Town-vs-Stevenage",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "League One",
-      "category": "Football",
-      "teamA": "Huddersfield Town",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/59/image",
-      "teamB": "Stevenage",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/133/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-      "startTimeIST": "2026-12-02 01:15:00 IST",
-      "endTimeIST": "2026-12-02 03:35:00 IST",
-      "startTimeUTC": "2026/12/01 19:45:00 +0000",
-      "endTimeUTC": "2026/12/01 22:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 11784,
     "title": "Huddersfield Town vs Stevenage",
     "slug": "Huddersfield-Town-vs-Stevenage",
@@ -657,7 +643,28 @@
     "dashStreams": []
   },
   {
-    "id": 11772,
+    "id": 11797,
+    "title": "Huddersfield Town vs Stevenage",
+    "slug": "Huddersfield-Town-vs-Stevenage",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "League One",
+      "category": "Football",
+      "teamA": "Huddersfield Town",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/59/image",
+      "teamB": "Stevenage",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/133/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+      "startTimeIST": "2026-12-02 01:15:00 IST",
+      "endTimeIST": "2026-12-02 03:35:00 IST",
+      "startTimeUTC": "2026/12/01 19:45:00 +0000",
+      "endTimeUTC": "2026/12/01 22:05:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 11785,
     "title": "Mansfield Town vs Stockport County",
     "slug": "Mansfield-Town-vs-Stockport-County",
     "cat": "Football",
@@ -678,7 +685,7 @@
     "dashStreams": []
   },
   {
-    "id": 11785,
+    "id": 11798,
     "title": "Mansfield Town vs Stockport County",
     "slug": "Mansfield-Town-vs-Stockport-County",
     "cat": "Football",
@@ -720,27 +727,6 @@
     "dashStreams": []
   },
   {
-    "id": 11773,
-    "title": "Oxford United vs Sheffield Wednesday",
-    "slug": "Oxford-United-vs-Sheffield-Wednesday",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "League One",
-      "category": "Football",
-      "teamA": "Oxford United",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/95/image",
-      "teamB": "Sheffield Wednesday",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/12/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-      "startTimeIST": "2026-12-02 01:15:00 IST",
-      "endTimeIST": "2026-12-02 03:35:00 IST",
-      "startTimeUTC": "2026/12/01 19:45:00 +0000",
-      "endTimeUTC": "2026/12/01 22:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 11786,
     "title": "Oxford United vs Sheffield Wednesday",
     "slug": "Oxford-United-vs-Sheffield-Wednesday",
@@ -762,7 +748,28 @@
     "dashStreams": []
   },
   {
-    "id": 11774,
+    "id": 11799,
+    "title": "Oxford United vs Sheffield Wednesday",
+    "slug": "Oxford-United-vs-Sheffield-Wednesday",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "League One",
+      "category": "Football",
+      "teamA": "Oxford United",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/95/image",
+      "teamB": "Sheffield Wednesday",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/12/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+      "startTimeIST": "2026-12-02 01:15:00 IST",
+      "endTimeIST": "2026-12-02 03:35:00 IST",
+      "startTimeUTC": "2026/12/01 19:45:00 +0000",
+      "endTimeUTC": "2026/12/01 22:05:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 11787,
     "title": "Plymouth Argyle vs Bromley",
     "slug": "Plymouth-Argyle-vs-Bromley",
     "cat": "Football",
@@ -783,7 +790,7 @@
     "dashStreams": []
   },
   {
-    "id": 11787,
+    "id": 11800,
     "title": "Plymouth Argyle vs Bromley",
     "slug": "Plymouth-Argyle-vs-Bromley",
     "cat": "Football",
@@ -909,7 +916,7 @@
     "dashStreams": []
   },
   {
-    "id": 11775,
+    "id": 11788,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -930,7 +937,7 @@
     "dashStreams": []
   },
   {
-    "id": 11788,
+    "id": 11801,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -972,7 +979,7 @@
     "dashStreams": []
   },
   {
-    "id": 11776,
+    "id": 11789,
     "title": "Reading vs Doncaster Rovers",
     "slug": "Reading-vs-Doncaster-Rovers",
     "cat": "Football",
@@ -993,7 +1000,7 @@
     "dashStreams": []
   },
   {
-    "id": 11789,
+    "id": 11802,
     "title": "Reading vs Doncaster Rovers",
     "slug": "Reading-vs-Doncaster-Rovers",
     "cat": "Football",
@@ -1098,49 +1105,49 @@
     "dashStreams": []
   },
   {
-    "id": 11778,
-    "title": "Chelsea vs Crystal Palace",
-    "slug": "Chelsea-vs-Crystal-Palace",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Premier League",
-      "category": "Football",
-      "teamA": "Chelsea",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
-      "teamB": "Crystal Palace",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-03 01:00:00 IST",
-      "endTimeIST": "2026-12-03 03:20:00 IST",
-      "startTimeUTC": "2026/12/02 19:30:00 +0000",
-      "endTimeUTC": "2026/12/02 21:50:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 11790,
-    "title": "Chelsea vs Crystal Palace",
-    "slug": "Chelsea-vs-Crystal-Palace",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Premier League",
-      "category": "Football",
-      "teamA": "Chelsea",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
-      "teamB": "Crystal Palace",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-03 01:00:00 IST",
-      "endTimeIST": "2026-12-03 03:20:00 IST",
-      "startTimeUTC": "2026/12/02 19:30:00 +0000",
-      "endTimeUTC": "2026/12/02 21:50:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 11791,
+    "title": "Chelsea vs Crystal Palace",
+    "slug": "Chelsea-vs-Crystal-Palace",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "Premier League",
+      "category": "Football",
+      "teamA": "Chelsea",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
+      "teamB": "Crystal Palace",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "startTimeIST": "2026-12-03 01:00:00 IST",
+      "endTimeIST": "2026-12-03 03:20:00 IST",
+      "startTimeUTC": "2026/12/02 19:30:00 +0000",
+      "endTimeUTC": "2026/12/02 21:50:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 11803,
+    "title": "Chelsea vs Crystal Palace",
+    "slug": "Chelsea-vs-Crystal-Palace",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "Premier League",
+      "category": "Football",
+      "teamA": "Chelsea",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
+      "teamB": "Crystal Palace",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "startTimeIST": "2026-12-03 01:00:00 IST",
+      "endTimeIST": "2026-12-03 03:20:00 IST",
+      "startTimeUTC": "2026/12/02 19:30:00 +0000",
+      "endTimeUTC": "2026/12/02 21:50:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 11804,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
