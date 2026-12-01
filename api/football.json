@@ -371,7 +371,14 @@
       "startTimeUTC": "2026/12/01 20:00:00 +0000",
       "endTimeUTC": "2026/12/01 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 6905,
@@ -392,7 +399,14 @@
       "startTimeUTC": "2026/12/01 20:00:00 +0000",
       "endTimeUTC": "2026/12/01 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 6906,
@@ -453,7 +467,14 @@
       "startTimeUTC": "2026/12/01 20:00:00 +0000",
       "endTimeUTC": "2026/12/01 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PlayZ TV [FHD]",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel20.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 6908,
@@ -535,7 +556,14 @@
       "startTimeUTC": "2026/12/01 20:00:00 +0000",
       "endTimeUTC": "2026/12/01 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 12569,
@@ -643,7 +671,7 @@
     "dashStreams": []
   },
   {
-    "id": 13029,
+    "id": 13033,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -664,7 +692,7 @@
     "dashStreams": []
   },
   {
-    "id": 13030,
+    "id": 13034,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -685,7 +713,7 @@
     "dashStreams": []
   },
   {
-    "id": 13031,
+    "id": 13035,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
