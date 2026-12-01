@@ -18,7 +18,7 @@
   }
 
   const API =
-    'https://allrounderlive.com/api/cricket.json';
+    'https://allrounderlive.live/api/cricket.json';
 
   const REFRESH_INTERVAL = 60000;
   const SKELETON_COUNT = 6;
