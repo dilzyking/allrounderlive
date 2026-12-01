@@ -1,89 +1,5 @@
 [
   {
-    "id": 9271,
-    "title": "Kashiwa Reysol vs Công An Hà Nội",
-    "slug": "Kashiwa-Reysol-vs-Công-An-Hà-Nội",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "AFC Champions League Elite",
-      "category": "Football",
-      "teamA": "Kashiwa Reysol",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3140/image",
-      "teamB": "Công An Hà Nội",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/193616/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-      "startTimeIST": "2026-12-01 15:30:00 IST",
-      "endTimeIST": "2026-12-01 17:50:00 IST",
-      "startTimeUTC": "2026/12/01 10:00:00 +0000",
-      "endTimeUTC": "2026/12/01 12:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 9272,
-    "title": "Pohang Steelers vs Shanghai Port",
-    "slug": "Pohang-Steelers-vs-Shanghai-Port",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "AFC Champions League Elite",
-      "category": "Football",
-      "teamA": "Pohang Steelers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/7650/image",
-      "teamB": "Shanghai Port",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/41537/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-      "startTimeIST": "2026-12-01 15:30:00 IST",
-      "endTimeIST": "2026-12-01 17:50:00 IST",
-      "startTimeUTC": "2026/12/01 10:00:00 +0000",
-      "endTimeUTC": "2026/12/01 12:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 6866,
-    "title": "Vissel Kobe vs Newcastle Jets",
-    "slug": "Vissel-Kobe-vs-Newcastle-Jets",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "AFC Champions League Elite",
-      "category": "Football",
-      "teamA": "Vissel Kobe",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3146/image",
-      "teamB": "Newcastle Jets",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2934/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-      "startTimeIST": "2026-12-01 15:30:00 IST",
-      "endTimeIST": "2026-12-01 17:50:00 IST",
-      "startTimeUTC": "2026/12/01 10:00:00 +0000",
-      "endTimeUTC": "2026/12/01 12:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SPORTDIGITAL AQ",
-        "type": "hls",
-        "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 6867,
     "title": "Sabah FK vs İmişli FK",
     "slug": "Sabah-FK-vs-İmişli-FK",
@@ -109,7 +25,7 @@
     "title": "Beijing Guoan vs Ratchaburi",
     "slug": "Beijing-Guoan-vs-Ratchaburi",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "AFC Champions League Elite",
       "category": "Football",
@@ -130,7 +46,7 @@
     "title": "Buriram United vs Kyoto Sanga FC",
     "slug": "Buriram-United-vs-Kyoto-Sanga-FC",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "AFC Champions League Elite",
       "category": "Football",
@@ -151,7 +67,7 @@
     "title": "Johor Darul Ta'zim vs Daejeon Hana Citizen",
     "slug": "Johor-Darul-Ta'zim-vs-Daejeon-Hana-Citizen",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "AFC Champions League Elite",
       "category": "Football",
@@ -588,7 +504,7 @@
     "dashStreams": []
   },
   {
-    "id": 10880,
+    "id": 10906,
     "title": "Barnsley vs Wycombe Wanderers",
     "slug": "Barnsley-vs-Wycombe-Wanderers",
     "cat": "Football",
@@ -609,7 +525,7 @@
     "dashStreams": []
   },
   {
-    "id": 10893,
+    "id": 10919,
     "title": "Barnsley vs Wycombe Wanderers",
     "slug": "Barnsley-vs-Wycombe-Wanderers",
     "cat": "Football",
@@ -630,7 +546,7 @@
     "dashStreams": []
   },
   {
-    "id": 10881,
+    "id": 10907,
     "title": "Blackpool vs Luton Town",
     "slug": "Blackpool-vs-Luton-Town",
     "cat": "Football",
@@ -651,7 +567,7 @@
     "dashStreams": []
   },
   {
-    "id": 10894,
+    "id": 10920,
     "title": "Blackpool vs Luton Town",
     "slug": "Blackpool-vs-Luton-Town",
     "cat": "Football",
@@ -693,7 +609,7 @@
     "dashStreams": []
   },
   {
-    "id": 10882,
+    "id": 10908,
     "title": "Bradford City vs Milton Keynes Dons",
     "slug": "Bradford-City-vs-Milton-Keynes-Dons",
     "cat": "Football",
@@ -714,7 +630,7 @@
     "dashStreams": []
   },
   {
-    "id": 10895,
+    "id": 10921,
     "title": "Bradford City vs Milton Keynes Dons",
     "slug": "Bradford-City-vs-Milton-Keynes-Dons",
     "cat": "Football",
@@ -735,7 +651,7 @@
     "dashStreams": []
   },
   {
-    "id": 10883,
+    "id": 10909,
     "title": "Burton Albion vs Wigan Athletic",
     "slug": "Burton-Albion-vs-Wigan-Athletic",
     "cat": "Football",
@@ -756,7 +672,7 @@
     "dashStreams": []
   },
   {
-    "id": 10896,
+    "id": 10922,
     "title": "Burton Albion vs Wigan Athletic",
     "slug": "Burton-Albion-vs-Wigan-Athletic",
     "cat": "Football",
@@ -777,7 +693,7 @@
     "dashStreams": []
   },
   {
-    "id": 10884,
+    "id": 10910,
     "title": "Cambridge United vs Leicester City",
     "slug": "Cambridge-United-vs-Leicester-City",
     "cat": "Football",
@@ -798,7 +714,7 @@
     "dashStreams": []
   },
   {
-    "id": 10897,
+    "id": 10923,
     "title": "Cambridge United vs Leicester City",
     "slug": "Cambridge-United-vs-Leicester-City",
     "cat": "Football",
@@ -840,7 +756,7 @@
     "dashStreams": []
   },
   {
-    "id": 10885,
+    "id": 10911,
     "title": "Huddersfield Town vs Stevenage",
     "slug": "Huddersfield-Town-vs-Stevenage",
     "cat": "Football",
@@ -861,7 +777,7 @@
     "dashStreams": []
   },
   {
-    "id": 10898,
+    "id": 10924,
     "title": "Huddersfield Town vs Stevenage",
     "slug": "Huddersfield-Town-vs-Stevenage",
     "cat": "Football",
@@ -882,7 +798,7 @@
     "dashStreams": []
   },
   {
-    "id": 10886,
+    "id": 10912,
     "title": "Mansfield Town vs Stockport County",
     "slug": "Mansfield-Town-vs-Stockport-County",
     "cat": "Football",
@@ -903,7 +819,7 @@
     "dashStreams": []
   },
   {
-    "id": 10899,
+    "id": 10925,
     "title": "Mansfield Town vs Stockport County",
     "slug": "Mansfield-Town-vs-Stockport-County",
     "cat": "Football",
@@ -945,7 +861,7 @@
     "dashStreams": []
   },
   {
-    "id": 10887,
+    "id": 10913,
     "title": "Oxford United vs Sheffield Wednesday",
     "slug": "Oxford-United-vs-Sheffield-Wednesday",
     "cat": "Football",
@@ -966,7 +882,7 @@
     "dashStreams": []
   },
   {
-    "id": 10900,
+    "id": 10926,
     "title": "Oxford United vs Sheffield Wednesday",
     "slug": "Oxford-United-vs-Sheffield-Wednesday",
     "cat": "Football",
@@ -987,7 +903,7 @@
     "dashStreams": []
   },
   {
-    "id": 10888,
+    "id": 10914,
     "title": "Plymouth Argyle vs Bromley",
     "slug": "Plymouth-Argyle-vs-Bromley",
     "cat": "Football",
@@ -1008,7 +924,7 @@
     "dashStreams": []
   },
   {
-    "id": 10901,
+    "id": 10927,
     "title": "Plymouth Argyle vs Bromley",
     "slug": "Plymouth-Argyle-vs-Bromley",
     "cat": "Football",
@@ -1134,7 +1050,7 @@
     "dashStreams": []
   },
   {
-    "id": 10889,
+    "id": 10915,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1155,7 +1071,7 @@
     "dashStreams": []
   },
   {
-    "id": 10902,
+    "id": 10928,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1197,7 +1113,7 @@
     "dashStreams": []
   },
   {
-    "id": 10890,
+    "id": 10916,
     "title": "Reading vs Doncaster Rovers",
     "slug": "Reading-vs-Doncaster-Rovers",
     "cat": "Football",
@@ -1218,7 +1134,7 @@
     "dashStreams": []
   },
   {
-    "id": 10903,
+    "id": 10929,
     "title": "Reading vs Doncaster Rovers",
     "slug": "Reading-vs-Doncaster-Rovers",
     "cat": "Football",
@@ -1323,7 +1239,7 @@
     "dashStreams": []
   },
   {
-    "id": 10892,
+    "id": 10918,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1344,7 +1260,7 @@
     "dashStreams": []
   },
   {
-    "id": 10904,
+    "id": 10930,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1365,7 +1281,7 @@
     "dashStreams": []
   },
   {
-    "id": 10905,
+    "id": 10931,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
