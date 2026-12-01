@@ -1,33 +1,5 @@
 [
   {
-    "id": 6887,
-    "title": "Huesca vs Girona FC",
-    "slug": "Huesca-vs-Girona-FC",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Copa del Rey",
-      "category": "Football",
-      "teamA": "Huesca",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/24265/image",
-      "teamB": "Girona FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/24264/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-      "startTimeIST": "2026-12-02 00:00:00 IST",
-      "endTimeIST": "2026-12-02 02:20:00 IST",
-      "startTimeUTC": "2026/12/01 18:30:00 +0000",
-      "endTimeUTC": "2026/12/01 20:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD STREAM",
-        "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 6888,
     "title": "Albacete Balompié vs UD Las Palmas",
     "slug": "Albacete-Balompié-vs-UD-Las-Palmas",
@@ -671,7 +643,7 @@
     "dashStreams": []
   },
   {
-    "id": 13055,
+    "id": 13059,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -692,7 +664,7 @@
     "dashStreams": []
   },
   {
-    "id": 13056,
+    "id": 13060,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -713,7 +685,7 @@
     "dashStreams": []
   },
   {
-    "id": 13057,
+    "id": 13061,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -921,5 +893,33 @@
       "endTimeUTC": "2026/12/02 22:50:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 6887,
+    "title": "Huesca vs Girona FC",
+    "slug": "Huesca-vs-Girona-FC",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Copa del Rey",
+      "category": "Football",
+      "teamA": "Huesca",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/24265/image",
+      "teamB": "Girona FC",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/24264/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+      "startTimeIST": "2026-12-02 00:00:00 IST",
+      "endTimeIST": "2026-12-02 02:20:00 IST",
+      "startTimeUTC": "2026/12/01 18:30:00 +0000",
+      "endTimeUTC": "2026/12/01 20:50:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8",
+        "key": null
+      }
+    ]
   }
 ]
