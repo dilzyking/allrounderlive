@@ -1175,7 +1175,7 @@
     "dashStreams": []
   },
   {
-    "id": 13132,
+    "id": 13134,
     "title": "Bournemouth vs Brighton & Hove Albion",
     "slug": "Bournemouth-vs-Brighton-&-Hove-Albion",
     "cat": "Football",
@@ -1196,7 +1196,7 @@
     "dashStreams": []
   },
   {
-    "id": 13133,
+    "id": 13135,
     "title": "Bournemouth vs Brighton & Hove Albion",
     "slug": "Bournemouth-vs-Brighton-&-Hove-Albion",
     "cat": "Football",
@@ -1551,61 +1551,5 @@
       "endTimeUTC": "2026/12/03 04:20:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 6888,
-    "title": "Albacete Balompié vs UD Las Palmas",
-    "slug": "Albacete-Balompié-vs-UD-Las-Palmas",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Copa del Rey",
-      "category": "Football",
-      "teamA": "Albacete Balompié",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2848/image",
-      "teamB": "UD Las Palmas",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/6577/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-      "startTimeIST": "2026-12-02 00:30:00 IST",
-      "endTimeIST": "2026-12-02 02:50:00 IST",
-      "startTimeUTC": "2026/12/01 19:00:00 +0000",
-      "endTimeUTC": "2026/12/01 21:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PlayZ TV Live",
-        "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 6891,
-    "title": "SD Ponferradina vs FC Andorra",
-    "slug": "SD-Ponferradina-vs-FC-Andorra",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Copa del Rey",
-      "category": "Football",
-      "teamA": "SD Ponferradina",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/6195/image",
-      "teamB": "FC Andorra",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/324871/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-      "startTimeIST": "2026-12-02 00:30:00 IST",
-      "endTimeIST": "2026-12-02 02:50:00 IST",
-      "startTimeUTC": "2026/12/01 19:00:00 +0000",
-      "endTimeUTC": "2026/12/01 21:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PlayZ TV LIVE",
-        "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel9.m3u8",
-        "key": null
-      }
-    ]
   }
 ]
