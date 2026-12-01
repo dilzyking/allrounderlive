@@ -116,7 +116,7 @@
     "title": "Huesca vs Girona FC",
     "slug": "Huesca-vs-Girona-FC",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Copa del Rey",
       "category": "Football",
@@ -130,7 +130,14 @@
       "startTimeUTC": "2026/12/01 18:30:00 +0000",
       "endTimeUTC": "2026/12/01 20:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 6888,
@@ -196,7 +203,7 @@
     "dashStreams": []
   },
   {
-    "id": 12645,
+    "id": 12669,
     "title": "Barnsley vs Wycombe Wanderers",
     "slug": "Barnsley-vs-Wycombe-Wanderers",
     "cat": "Football",
@@ -217,7 +224,7 @@
     "dashStreams": []
   },
   {
-    "id": 12657,
+    "id": 12681,
     "title": "Barnsley vs Wycombe Wanderers",
     "slug": "Barnsley-vs-Wycombe-Wanderers",
     "cat": "Football",
@@ -238,7 +245,7 @@
     "dashStreams": []
   },
   {
-    "id": 12646,
+    "id": 12670,
     "title": "Blackpool vs Luton Town",
     "slug": "Blackpool-vs-Luton-Town",
     "cat": "Football",
@@ -259,7 +266,7 @@
     "dashStreams": []
   },
   {
-    "id": 12658,
+    "id": 12682,
     "title": "Blackpool vs Luton Town",
     "slug": "Blackpool-vs-Luton-Town",
     "cat": "Football",
@@ -301,7 +308,7 @@
     "dashStreams": []
   },
   {
-    "id": 12647,
+    "id": 12671,
     "title": "Bradford City vs Milton Keynes Dons",
     "slug": "Bradford-City-vs-Milton-Keynes-Dons",
     "cat": "Football",
@@ -322,7 +329,7 @@
     "dashStreams": []
   },
   {
-    "id": 12659,
+    "id": 12683,
     "title": "Bradford City vs Milton Keynes Dons",
     "slug": "Bradford-City-vs-Milton-Keynes-Dons",
     "cat": "Football",
@@ -343,7 +350,7 @@
     "dashStreams": []
   },
   {
-    "id": 12648,
+    "id": 12672,
     "title": "Burton Albion vs Wigan Athletic",
     "slug": "Burton-Albion-vs-Wigan-Athletic",
     "cat": "Football",
@@ -364,7 +371,7 @@
     "dashStreams": []
   },
   {
-    "id": 12660,
+    "id": 12684,
     "title": "Burton Albion vs Wigan Athletic",
     "slug": "Burton-Albion-vs-Wigan-Athletic",
     "cat": "Football",
@@ -385,7 +392,7 @@
     "dashStreams": []
   },
   {
-    "id": 12649,
+    "id": 12673,
     "title": "Cambridge United vs Leicester City",
     "slug": "Cambridge-United-vs-Leicester-City",
     "cat": "Football",
@@ -406,7 +413,7 @@
     "dashStreams": []
   },
   {
-    "id": 12661,
+    "id": 12685,
     "title": "Cambridge United vs Leicester City",
     "slug": "Cambridge-United-vs-Leicester-City",
     "cat": "Football",
@@ -448,7 +455,7 @@
     "dashStreams": []
   },
   {
-    "id": 12650,
+    "id": 12674,
     "title": "Huddersfield Town vs Stevenage",
     "slug": "Huddersfield-Town-vs-Stevenage",
     "cat": "Football",
@@ -469,7 +476,7 @@
     "dashStreams": []
   },
   {
-    "id": 12662,
+    "id": 12686,
     "title": "Huddersfield Town vs Stevenage",
     "slug": "Huddersfield-Town-vs-Stevenage",
     "cat": "Football",
@@ -490,7 +497,7 @@
     "dashStreams": []
   },
   {
-    "id": 12651,
+    "id": 12675,
     "title": "Mansfield Town vs Stockport County",
     "slug": "Mansfield-Town-vs-Stockport-County",
     "cat": "Football",
@@ -511,7 +518,7 @@
     "dashStreams": []
   },
   {
-    "id": 12663,
+    "id": 12687,
     "title": "Mansfield Town vs Stockport County",
     "slug": "Mansfield-Town-vs-Stockport-County",
     "cat": "Football",
@@ -553,7 +560,7 @@
     "dashStreams": []
   },
   {
-    "id": 12652,
+    "id": 12676,
     "title": "Oxford United vs Sheffield Wednesday",
     "slug": "Oxford-United-vs-Sheffield-Wednesday",
     "cat": "Football",
@@ -574,7 +581,7 @@
     "dashStreams": []
   },
   {
-    "id": 12664,
+    "id": 12688,
     "title": "Oxford United vs Sheffield Wednesday",
     "slug": "Oxford-United-vs-Sheffield-Wednesday",
     "cat": "Football",
@@ -595,7 +602,7 @@
     "dashStreams": []
   },
   {
-    "id": 12653,
+    "id": 12677,
     "title": "Plymouth Argyle vs Bromley",
     "slug": "Plymouth-Argyle-vs-Bromley",
     "cat": "Football",
@@ -616,7 +623,7 @@
     "dashStreams": []
   },
   {
-    "id": 12665,
+    "id": 12689,
     "title": "Plymouth Argyle vs Bromley",
     "slug": "Plymouth-Argyle-vs-Bromley",
     "cat": "Football",
@@ -742,7 +749,7 @@
     "dashStreams": []
   },
   {
-    "id": 12654,
+    "id": 12678,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -763,7 +770,7 @@
     "dashStreams": []
   },
   {
-    "id": 12666,
+    "id": 12690,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -910,7 +917,7 @@
     "dashStreams": []
   },
   {
-    "id": 12656,
+    "id": 12680,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -931,7 +938,7 @@
     "dashStreams": []
   },
   {
-    "id": 12667,
+    "id": 12691,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -952,7 +959,7 @@
     "dashStreams": []
   },
   {
-    "id": 12668,
+    "id": 12692,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
