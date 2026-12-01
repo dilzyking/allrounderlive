@@ -84,32 +84,11 @@
     ]
   },
   {
-    "id": 6881,
-    "title": "Al-Nassr vs Al-Kholood",
-    "slug": "Al-Nassr-vs-Al-Kholood",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "King's Cup",
-      "category": "Football",
-      "teamA": "Al-Nassr",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/23400/image",
-      "teamB": "Al-Kholood",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/269199/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/2058/image/dark",
-      "startTimeIST": "2026-12-01 22:30:00 IST",
-      "endTimeIST": "2026-12-02 00:50:00 IST",
-      "startTimeUTC": "2026/12/01 17:00:00 +0000",
-      "endTimeUTC": "2026/12/01 19:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 6883,
     "title": "Holstein Kiel vs 1. FC Köln",
     "slug": "Holstein-Kiel-vs-1.-FC-Köln",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "DFB Pokal",
       "category": "Football",
@@ -137,7 +116,7 @@
     "title": "VfB Stuttgart vs SG Dynamo Dresden",
     "slug": "VfB-Stuttgart-vs-SG-Dynamo-Dresden",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "DFB Pokal",
       "category": "Football",
@@ -287,7 +266,7 @@
     "dashStreams": []
   },
   {
-    "id": 12234,
+    "id": 12260,
     "title": "Barnsley vs Wycombe Wanderers",
     "slug": "Barnsley-vs-Wycombe-Wanderers",
     "cat": "Football",
@@ -308,7 +287,7 @@
     "dashStreams": []
   },
   {
-    "id": 12247,
+    "id": 12273,
     "title": "Barnsley vs Wycombe Wanderers",
     "slug": "Barnsley-vs-Wycombe-Wanderers",
     "cat": "Football",
@@ -329,7 +308,7 @@
     "dashStreams": []
   },
   {
-    "id": 12235,
+    "id": 12261,
     "title": "Blackpool vs Luton Town",
     "slug": "Blackpool-vs-Luton-Town",
     "cat": "Football",
@@ -350,7 +329,7 @@
     "dashStreams": []
   },
   {
-    "id": 12248,
+    "id": 12274,
     "title": "Blackpool vs Luton Town",
     "slug": "Blackpool-vs-Luton-Town",
     "cat": "Football",
@@ -392,7 +371,7 @@
     "dashStreams": []
   },
   {
-    "id": 12236,
+    "id": 12262,
     "title": "Bradford City vs Milton Keynes Dons",
     "slug": "Bradford-City-vs-Milton-Keynes-Dons",
     "cat": "Football",
@@ -413,7 +392,7 @@
     "dashStreams": []
   },
   {
-    "id": 12249,
+    "id": 12275,
     "title": "Bradford City vs Milton Keynes Dons",
     "slug": "Bradford-City-vs-Milton-Keynes-Dons",
     "cat": "Football",
@@ -434,7 +413,7 @@
     "dashStreams": []
   },
   {
-    "id": 12237,
+    "id": 12263,
     "title": "Burton Albion vs Wigan Athletic",
     "slug": "Burton-Albion-vs-Wigan-Athletic",
     "cat": "Football",
@@ -455,7 +434,7 @@
     "dashStreams": []
   },
   {
-    "id": 12250,
+    "id": 12276,
     "title": "Burton Albion vs Wigan Athletic",
     "slug": "Burton-Albion-vs-Wigan-Athletic",
     "cat": "Football",
@@ -476,7 +455,7 @@
     "dashStreams": []
   },
   {
-    "id": 12238,
+    "id": 12264,
     "title": "Cambridge United vs Leicester City",
     "slug": "Cambridge-United-vs-Leicester-City",
     "cat": "Football",
@@ -497,7 +476,7 @@
     "dashStreams": []
   },
   {
-    "id": 12251,
+    "id": 12277,
     "title": "Cambridge United vs Leicester City",
     "slug": "Cambridge-United-vs-Leicester-City",
     "cat": "Football",
@@ -539,7 +518,7 @@
     "dashStreams": []
   },
   {
-    "id": 12239,
+    "id": 12265,
     "title": "Huddersfield Town vs Stevenage",
     "slug": "Huddersfield-Town-vs-Stevenage",
     "cat": "Football",
@@ -560,7 +539,7 @@
     "dashStreams": []
   },
   {
-    "id": 12252,
+    "id": 12278,
     "title": "Huddersfield Town vs Stevenage",
     "slug": "Huddersfield-Town-vs-Stevenage",
     "cat": "Football",
@@ -581,7 +560,7 @@
     "dashStreams": []
   },
   {
-    "id": 12240,
+    "id": 12266,
     "title": "Mansfield Town vs Stockport County",
     "slug": "Mansfield-Town-vs-Stockport-County",
     "cat": "Football",
@@ -602,7 +581,7 @@
     "dashStreams": []
   },
   {
-    "id": 12253,
+    "id": 12279,
     "title": "Mansfield Town vs Stockport County",
     "slug": "Mansfield-Town-vs-Stockport-County",
     "cat": "Football",
@@ -644,7 +623,7 @@
     "dashStreams": []
   },
   {
-    "id": 12241,
+    "id": 12267,
     "title": "Oxford United vs Sheffield Wednesday",
     "slug": "Oxford-United-vs-Sheffield-Wednesday",
     "cat": "Football",
@@ -665,7 +644,7 @@
     "dashStreams": []
   },
   {
-    "id": 12254,
+    "id": 12280,
     "title": "Oxford United vs Sheffield Wednesday",
     "slug": "Oxford-United-vs-Sheffield-Wednesday",
     "cat": "Football",
@@ -686,7 +665,7 @@
     "dashStreams": []
   },
   {
-    "id": 12242,
+    "id": 12268,
     "title": "Plymouth Argyle vs Bromley",
     "slug": "Plymouth-Argyle-vs-Bromley",
     "cat": "Football",
@@ -707,7 +686,7 @@
     "dashStreams": []
   },
   {
-    "id": 12255,
+    "id": 12281,
     "title": "Plymouth Argyle vs Bromley",
     "slug": "Plymouth-Argyle-vs-Bromley",
     "cat": "Football",
@@ -833,7 +812,7 @@
     "dashStreams": []
   },
   {
-    "id": 12243,
+    "id": 12269,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -854,7 +833,7 @@
     "dashStreams": []
   },
   {
-    "id": 12256,
+    "id": 12282,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -896,7 +875,7 @@
     "dashStreams": []
   },
   {
-    "id": 12244,
+    "id": 12270,
     "title": "Reading vs Doncaster Rovers",
     "slug": "Reading-vs-Doncaster-Rovers",
     "cat": "Football",
@@ -917,7 +896,7 @@
     "dashStreams": []
   },
   {
-    "id": 12257,
+    "id": 12283,
     "title": "Reading vs Doncaster Rovers",
     "slug": "Reading-vs-Doncaster-Rovers",
     "cat": "Football",
@@ -1022,7 +1001,7 @@
     "dashStreams": []
   },
   {
-    "id": 12246,
+    "id": 12272,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1043,7 +1022,7 @@
     "dashStreams": []
   },
   {
-    "id": 12258,
+    "id": 12284,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1064,7 +1043,7 @@
     "dashStreams": []
   },
   {
-    "id": 12259,
+    "id": 12285,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
