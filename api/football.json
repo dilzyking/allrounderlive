@@ -1,89 +1,5 @@
 [
   {
-    "id": 9273,
-    "title": "Beijing Guoan vs Ratchaburi",
-    "slug": "Beijing-Guoan-vs-Ratchaburi",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "AFC Champions League Elite",
-      "category": "Football",
-      "teamA": "Beijing Guoan",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3376/image",
-      "teamB": "Ratchaburi",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/85743/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-      "startTimeIST": "2026-12-01 17:45:00 IST",
-      "endTimeIST": "2026-12-01 20:05:00 IST",
-      "startTimeUTC": "2026/12/01 12:15:00 +0000",
-      "endTimeUTC": "2026/12/01 14:35:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 6869,
-    "title": "Buriram United vs Kyoto Sanga FC",
-    "slug": "Buriram-United-vs-Kyoto-Sanga-FC",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "AFC Champions League Elite",
-      "category": "Football",
-      "teamA": "Buriram United",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34218/image",
-      "teamB": "Kyoto Sanga FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3149/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-      "startTimeIST": "2026-12-01 17:45:00 IST",
-      "endTimeIST": "2026-12-01 20:05:00 IST",
-      "startTimeUTC": "2026/12/01 12:15:00 +0000",
-      "endTimeUTC": "2026/12/01 14:35:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 9274,
-    "title": "Johor Darul Ta'zim vs Daejeon Hana Citizen",
-    "slug": "Johor-Darul-Ta'zim-vs-Daejeon-Hana-Citizen",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "AFC Champions League Elite",
-      "category": "Football",
-      "teamA": "Johor Darul Ta'zim",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3327/image",
-      "teamB": "Daejeon Hana Citizen",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/7645/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-      "startTimeIST": "2026-12-01 17:45:00 IST",
-      "endTimeIST": "2026-12-01 20:05:00 IST",
-      "startTimeUTC": "2026/12/01 12:15:00 +0000",
-      "endTimeUTC": "2026/12/01 14:35:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 9317,
     "title": "Australia U17 vs Senegal U17",
     "slug": "Australia-U17-vs-Senegal-U17",
@@ -531,7 +447,7 @@
     "dashStreams": []
   },
   {
-    "id": 11532,
+    "id": 11558,
     "title": "Barnsley vs Wycombe Wanderers",
     "slug": "Barnsley-vs-Wycombe-Wanderers",
     "cat": "Football",
@@ -552,7 +468,7 @@
     "dashStreams": []
   },
   {
-    "id": 11545,
+    "id": 11571,
     "title": "Barnsley vs Wycombe Wanderers",
     "slug": "Barnsley-vs-Wycombe-Wanderers",
     "cat": "Football",
@@ -573,7 +489,7 @@
     "dashStreams": []
   },
   {
-    "id": 11533,
+    "id": 11559,
     "title": "Blackpool vs Luton Town",
     "slug": "Blackpool-vs-Luton-Town",
     "cat": "Football",
@@ -594,7 +510,7 @@
     "dashStreams": []
   },
   {
-    "id": 11546,
+    "id": 11572,
     "title": "Blackpool vs Luton Town",
     "slug": "Blackpool-vs-Luton-Town",
     "cat": "Football",
@@ -636,7 +552,7 @@
     "dashStreams": []
   },
   {
-    "id": 11534,
+    "id": 11560,
     "title": "Bradford City vs Milton Keynes Dons",
     "slug": "Bradford-City-vs-Milton-Keynes-Dons",
     "cat": "Football",
@@ -657,7 +573,7 @@
     "dashStreams": []
   },
   {
-    "id": 11547,
+    "id": 11573,
     "title": "Bradford City vs Milton Keynes Dons",
     "slug": "Bradford-City-vs-Milton-Keynes-Dons",
     "cat": "Football",
@@ -678,7 +594,7 @@
     "dashStreams": []
   },
   {
-    "id": 11535,
+    "id": 11561,
     "title": "Burton Albion vs Wigan Athletic",
     "slug": "Burton-Albion-vs-Wigan-Athletic",
     "cat": "Football",
@@ -699,7 +615,7 @@
     "dashStreams": []
   },
   {
-    "id": 11548,
+    "id": 11574,
     "title": "Burton Albion vs Wigan Athletic",
     "slug": "Burton-Albion-vs-Wigan-Athletic",
     "cat": "Football",
@@ -720,7 +636,7 @@
     "dashStreams": []
   },
   {
-    "id": 11536,
+    "id": 11562,
     "title": "Cambridge United vs Leicester City",
     "slug": "Cambridge-United-vs-Leicester-City",
     "cat": "Football",
@@ -741,7 +657,7 @@
     "dashStreams": []
   },
   {
-    "id": 11549,
+    "id": 11575,
     "title": "Cambridge United vs Leicester City",
     "slug": "Cambridge-United-vs-Leicester-City",
     "cat": "Football",
@@ -783,7 +699,7 @@
     "dashStreams": []
   },
   {
-    "id": 11537,
+    "id": 11563,
     "title": "Huddersfield Town vs Stevenage",
     "slug": "Huddersfield-Town-vs-Stevenage",
     "cat": "Football",
@@ -804,7 +720,7 @@
     "dashStreams": []
   },
   {
-    "id": 11550,
+    "id": 11576,
     "title": "Huddersfield Town vs Stevenage",
     "slug": "Huddersfield-Town-vs-Stevenage",
     "cat": "Football",
@@ -825,7 +741,7 @@
     "dashStreams": []
   },
   {
-    "id": 11538,
+    "id": 11564,
     "title": "Mansfield Town vs Stockport County",
     "slug": "Mansfield-Town-vs-Stockport-County",
     "cat": "Football",
@@ -846,7 +762,7 @@
     "dashStreams": []
   },
   {
-    "id": 11551,
+    "id": 11577,
     "title": "Mansfield Town vs Stockport County",
     "slug": "Mansfield-Town-vs-Stockport-County",
     "cat": "Football",
@@ -888,7 +804,7 @@
     "dashStreams": []
   },
   {
-    "id": 11539,
+    "id": 11565,
     "title": "Oxford United vs Sheffield Wednesday",
     "slug": "Oxford-United-vs-Sheffield-Wednesday",
     "cat": "Football",
@@ -909,7 +825,7 @@
     "dashStreams": []
   },
   {
-    "id": 11552,
+    "id": 11578,
     "title": "Oxford United vs Sheffield Wednesday",
     "slug": "Oxford-United-vs-Sheffield-Wednesday",
     "cat": "Football",
@@ -930,7 +846,7 @@
     "dashStreams": []
   },
   {
-    "id": 11540,
+    "id": 11566,
     "title": "Plymouth Argyle vs Bromley",
     "slug": "Plymouth-Argyle-vs-Bromley",
     "cat": "Football",
@@ -951,7 +867,7 @@
     "dashStreams": []
   },
   {
-    "id": 11553,
+    "id": 11579,
     "title": "Plymouth Argyle vs Bromley",
     "slug": "Plymouth-Argyle-vs-Bromley",
     "cat": "Football",
@@ -1077,7 +993,7 @@
     "dashStreams": []
   },
   {
-    "id": 11541,
+    "id": 11567,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1098,7 +1014,7 @@
     "dashStreams": []
   },
   {
-    "id": 11554,
+    "id": 11580,
     "title": "Inter vs Genoa",
     "slug": "Inter-vs-Genoa",
     "cat": "Football",
@@ -1140,7 +1056,7 @@
     "dashStreams": []
   },
   {
-    "id": 11542,
+    "id": 11568,
     "title": "Reading vs Doncaster Rovers",
     "slug": "Reading-vs-Doncaster-Rovers",
     "cat": "Football",
@@ -1161,7 +1077,7 @@
     "dashStreams": []
   },
   {
-    "id": 11555,
+    "id": 11581,
     "title": "Reading vs Doncaster Rovers",
     "slug": "Reading-vs-Doncaster-Rovers",
     "cat": "Football",
@@ -1266,7 +1182,7 @@
     "dashStreams": []
   },
   {
-    "id": 11544,
+    "id": 11570,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1287,7 +1203,7 @@
     "dashStreams": []
   },
   {
-    "id": 11556,
+    "id": 11582,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1308,7 +1224,7 @@
     "dashStreams": []
   },
   {
-    "id": 11557,
+    "id": 11583,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
     "cat": "Football",
@@ -1516,5 +1432,89 @@
       "endTimeUTC": "2026/12/02 22:50:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 9273,
+    "title": "Beijing Guoan vs Ratchaburi",
+    "slug": "Beijing-Guoan-vs-Ratchaburi",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "AFC Champions League Elite",
+      "category": "Football",
+      "teamA": "Beijing Guoan",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3376/image",
+      "teamB": "Ratchaburi",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/85743/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+      "startTimeIST": "2026-12-01 17:45:00 IST",
+      "endTimeIST": "2026-12-01 20:05:00 IST",
+      "startTimeUTC": "2026/12/01 12:15:00 +0000",
+      "endTimeUTC": "2026/12/01 14:35:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 6869,
+    "title": "Buriram United vs Kyoto Sanga FC",
+    "slug": "Buriram-United-vs-Kyoto-Sanga-FC",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "AFC Champions League Elite",
+      "category": "Football",
+      "teamA": "Buriram United",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34218/image",
+      "teamB": "Kyoto Sanga FC",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3149/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+      "startTimeIST": "2026-12-01 17:45:00 IST",
+      "endTimeIST": "2026-12-01 20:05:00 IST",
+      "startTimeUTC": "2026/12/01 12:15:00 +0000",
+      "endTimeUTC": "2026/12/01 14:35:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 9274,
+    "title": "Johor Darul Ta'zim vs Daejeon Hana Citizen",
+    "slug": "Johor-Darul-Ta'zim-vs-Daejeon-Hana-Citizen",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "AFC Champions League Elite",
+      "category": "Football",
+      "teamA": "Johor Darul Ta'zim",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3327/image",
+      "teamB": "Daejeon Hana Citizen",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/7645/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+      "startTimeIST": "2026-12-01 17:45:00 IST",
+      "endTimeIST": "2026-12-01 20:05:00 IST",
+      "startTimeUTC": "2026/12/01 12:15:00 +0000",
+      "endTimeUTC": "2026/12/01 14:35:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?",
+        "key": null
+      }
+    ]
   }
 ]
