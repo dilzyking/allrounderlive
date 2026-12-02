@@ -1,89 +1,5 @@
 [
   {
-    "id": 9287,
-    "title": "FC Seoul vs Melbourne Victory",
-    "slug": "FC-Seoul-vs-Melbourne-Victory",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "AFC Champions League Two",
-      "category": "Football",
-      "teamA": "FC Seoul",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/7646/image",
-      "teamB": "Melbourne Victory",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/5970/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
-      "startTimeIST": "2026-12-02 15:30:00 IST",
-      "endTimeIST": "2026-12-02 17:50:00 IST",
-      "startTimeUTC": "2026/12/02 10:00:00 +0000",
-      "endTimeUTC": "2026/12/02 12:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SPORTDIGITAL FUSSBALL AQ",
-        "type": "hls",
-        "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 9288,
-    "title": "Jeonbuk Hyundai Motors vs Gamba Osaka",
-    "slug": "Jeonbuk-Hyundai-Motors-vs-Gamba-Osaka",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "AFC Champions League Elite",
-      "category": "Football",
-      "teamA": "Jeonbuk Hyundai Motors",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/6908/image",
-      "teamB": "Gamba Osaka",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3138/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-      "startTimeIST": "2026-12-02 15:30:00 IST",
-      "endTimeIST": "2026-12-02 17:50:00 IST",
-      "startTimeUTC": "2026/12/02 10:00:00 +0000",
-      "endTimeUTC": "2026/12/02 12:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 6915,
-    "title": "Thể Công - Viettel vs Persib Bandung",
-    "slug": "Thể-Công-Viettel-vs-Persib-Bandung",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "AFC Champions League Two",
-      "category": "Football",
-      "teamA": "Thể Công - Viettel",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/231270/image",
-      "teamB": "Persib Bandung",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/64289/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
-      "startTimeIST": "2026-12-02 15:30:00 IST",
-      "endTimeIST": "2026-12-02 17:50:00 IST",
-      "startTimeUTC": "2026/12/02 10:00:00 +0000",
-      "endTimeUTC": "2026/12/02 12:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 13291,
     "title": "Port FC vs Kashima Antlers",
     "slug": "Port-FC-vs-Kashima-Antlers",
@@ -721,7 +637,7 @@
     "dashStreams": []
   },
   {
-    "id": 13421,
+    "id": 13423,
     "title": "Bournemouth vs Brighton & Hove Albion",
     "slug": "Bournemouth-vs-Brighton-&-Hove-Albion",
     "cat": "Football",
@@ -742,7 +658,7 @@
     "dashStreams": []
   },
   {
-    "id": 13422,
+    "id": 13424,
     "title": "Bournemouth vs Brighton & Hove Albion",
     "slug": "Bournemouth-vs-Brighton-&-Hove-Albion",
     "cat": "Football",
