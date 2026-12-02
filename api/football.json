@@ -252,7 +252,7 @@
     "dashStreams": []
   },
   {
-    "id": 13656,
+    "id": 13666,
     "title": "Adelaide United vs BG Pathum United",
     "slug": "Adelaide-United-vs-BG-Pathum-United",
     "cat": "Football",
@@ -273,7 +273,7 @@
     "dashStreams": []
   },
   {
-    "id": 13657,
+    "id": 13669,
     "title": "Adelaide United vs BG Pathum United",
     "slug": "Adelaide-United-vs-BG-Pathum-United",
     "cat": "Football",
@@ -294,7 +294,7 @@
     "dashStreams": []
   },
   {
-    "id": 13658,
+    "id": 13667,
     "title": "Shanghai Shenhua vs Preah Khan Reach Svay Rieng FC",
     "slug": "Shanghai-Shenhua-vs-Preah-Khan-Reach-Svay-Rieng-FC",
     "cat": "Football",
@@ -315,7 +315,7 @@
     "dashStreams": []
   },
   {
-    "id": 13659,
+    "id": 13670,
     "title": "Shanghai Shenhua vs Preah Khan Reach Svay Rieng FC",
     "slug": "Shanghai-Shenhua-vs-Preah-Khan-Reach-Svay-Rieng-FC",
     "cat": "Football",
@@ -504,7 +504,7 @@
     "dashStreams": []
   },
   {
-    "id": 13664,
+    "id": 13668,
     "title": "Real Zaragoza vs Burgos Club de Fútbol",
     "slug": "Real-Zaragoza-vs-Burgos-Club-de-Fútbol",
     "cat": "Football",
@@ -525,7 +525,7 @@
     "dashStreams": []
   },
   {
-    "id": 13665,
+    "id": 13671,
     "title": "Real Zaragoza vs Burgos Club de Fútbol",
     "slug": "Real-Zaragoza-vs-Burgos-Club-de-Fútbol",
     "cat": "Football",
@@ -565,69 +565,5 @@
       "endTimeUTC": "2026/12/04 15:20:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 6923,
-    "title": "Como vs Cremonese",
-    "slug": "Como-vs-Cremonese",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Coppa Italia",
-      "category": "Football",
-      "teamA": "Como",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2704/image",
-      "teamB": "Cremonese",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2761/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
-      "startTimeIST": "2026-12-03 01:30:00 IST",
-      "endTimeIST": "2026-12-03 03:50:00 IST",
-      "startTimeUTC": "2026/12/02 20:00:00 +0000",
-      "endTimeUTC": "2026/12/02 22:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vjysvnfoyi/out/v1/32c3210b32ea458cb51341fcd356b527/cenc.mpd",
-        "key": "19a31d8a161639475f374e58b26778a4:9f7da000055b700355e1fcf8e59d32ba"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7oziqhty4n/out/v1/a42407f2125543ee985cdf77a4e5ae81/cenc.mpd",
-        "key": "f3c79265213b2c9519dd9acc92945c05:2abee7d662875d1470221d731d1c80ff"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4h76grugjl/out/v1/de058960bb97403fa0291d38b662be1f/cenc.mpd",
-        "key": "02813c85b23398f936551e1980b1ba08:0be131323ab9b1d620fbd2189c5cc852"
-      },
-      {
-        "title": "D Sports ES - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-        "key": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
-      },
-      {
-        "title": "CBS SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-      },
-      {
-        "title": "Sport CZ FHD",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      },
-      {
-        "title": "ITALIA1 SPORTS - AQ",
-        "type": "dash",
-        "url": "https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd",
-        "key": "00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587"
-      }
-    ]
   }
 ]
