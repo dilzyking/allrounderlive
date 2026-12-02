@@ -1,171 +1,5 @@
 [
   {
-    "id": 13083,
-    "title": "Chelsea vs Crystal Palace",
-    "slug": "Chelsea-vs-Crystal-Palace",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Premier League",
-      "category": "Football",
-      "teamA": "Chelsea",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
-      "teamB": "Crystal Palace",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-03 01:00:00 IST",
-      "endTimeIST": "2026-12-03 03:20:00 IST",
-      "startTimeUTC": "2026/12/02 19:30:00 +0000",
-      "endTimeUTC": "2026/12/02 21:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PEACOCK - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i3xjsv4yf9/out/v1/f80d66269b7949eb81e843155be6f64b/cenc.mpd",
-        "key": "859b81b00fee900837b9e357e125d5a2:5ad61da7fa942289343e52bc1b25af5c"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d9pjraagpr/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd",
-        "key": "c9d710c63c2d1aa8d74ad033cf738a40:a26a62f05bd472a1509518666892d0be"
-      },
-      {
-        "title": "SKY SPORT EPL - AQ",
-        "type": "hls",
-        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
-        "key": null
-      },
-      {
-        "title": "ARABIC HD",
-        "type": "hls",
-        "url": "https://a.korax90.co/my/555/index.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 6920,
-    "title": "Hull City vs Nottingham Forest",
-    "slug": "Hull-City-vs-Nottingham-Forest",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Premier League",
-      "category": "Football",
-      "teamA": "Hull City",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/96/image",
-      "teamB": "Nottingham Forest",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/14/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-03 01:00:00 IST",
-      "endTimeIST": "2026-12-03 03:20:00 IST",
-      "startTimeUTC": "2026/12/02 19:30:00 +0000",
-      "endTimeUTC": "2026/12/02 21:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PEACOCK - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dtlgyr6nbm/out/v1/b03dfa2aba7d4836b0c68334db524a5d/cenc.mpd",
-        "key": "05e6a1a49981d705b725fd27107f06af:20f01b852169aa801b79c277399f0493"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zligoyfhri/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
-        "key": "c43cc678593742b24d66468d609a83ba:17632c02d604bc390564aff4eb3e806b"
-      }
-    ]
-  },
-  {
-    "id": 6921,
-    "title": "Liverpool FC vs Sunderland",
-    "slug": "Liverpool-FC-vs-Sunderland",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Premier League",
-      "category": "Football",
-      "teamA": "Liverpool FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
-      "teamB": "Sunderland",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-03 01:00:00 IST",
-      "endTimeIST": "2026-12-03 03:20:00 IST",
-      "startTimeUTC": "2026/12/02 19:30:00 +0000",
-      "endTimeUTC": "2026/12/02 21:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/piqxil2msx/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd",
-        "key": "50fd949bc2c4da728257e2198a78d2ce:8ca9de2eab52e4d547b2a75e29165ee3"
-      },
-      {
-        "title": "SKY SPORT PL - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-        "key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
-      },
-      {
-        "title": "SKY SPORT PL S2 - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4009rq8keo/out/v1/d8649e65c27f491eb479eb5f8040bdc2/cenc.mpd",
-        "key": "73dbf4db53f3b3ab2ee5d31e8a52d188:b600d9fde1f441554a0f981dced9b1d1"
-      },
-      {
-        "title": "ARABIC HD",
-        "type": "hls",
-        "url": "https://a.korax90.co/my/444/index.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 6922,
-    "title": "Manchester City vs Leeds United",
-    "slug": "Manchester-City-vs-Leeds-United",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Premier League",
-      "category": "Football",
-      "teamA": "Manchester City",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
-      "teamB": "Leeds United",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/34/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-03 01:00:00 IST",
-      "endTimeIST": "2026-12-03 03:20:00 IST",
-      "startTimeUTC": "2026/12/02 19:30:00 +0000",
-      "endTimeUTC": "2026/12/02 21:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PEACOCK - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dtlgyr6nbm/out/v1/b03dfa2aba7d4836b0c68334db524a5d/cenc.mpd",
-        "key": "05e6a1a49981d705b725fd27107f06af:20f01b852169aa801b79c277399f0493"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
-        "key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
-      },
-      {
-        "title": "SKY SPORT PL - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5c52hx2xgb/out/v1/bfba4ade9a4e461abced445f84834e4a/cenc.mpd",
-        "key": "0f50911ca94963e80ce59a189d4b90aa:436e241be2a8fe317e45cc7a9a3115ab"
-      }
-    ]
-  },
-  {
     "id": 13095,
     "title": "Dundee FC vs Celtic",
     "slug": "Dundee-FC-vs-Celtic",
@@ -848,5 +682,171 @@
       "endTimeUTC": "2026/12/03 04:20:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 13083,
+    "title": "Chelsea vs Crystal Palace",
+    "slug": "Chelsea-vs-Crystal-Palace",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Premier League",
+      "category": "Football",
+      "teamA": "Chelsea",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
+      "teamB": "Crystal Palace",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "startTimeIST": "2026-12-03 01:00:00 IST",
+      "endTimeIST": "2026-12-03 03:20:00 IST",
+      "startTimeUTC": "2026/12/02 19:30:00 +0000",
+      "endTimeUTC": "2026/12/02 21:50:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "PEACOCK - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i3xjsv4yf9/out/v1/f80d66269b7949eb81e843155be6f64b/cenc.mpd",
+        "key": "859b81b00fee900837b9e357e125d5a2:5ad61da7fa942289343e52bc1b25af5c"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d9pjraagpr/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd",
+        "key": "c9d710c63c2d1aa8d74ad033cf738a40:a26a62f05bd472a1509518666892d0be"
+      },
+      {
+        "title": "SKY SPORT EPL - AQ",
+        "type": "hls",
+        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
+        "key": null
+      },
+      {
+        "title": "ARABIC HD",
+        "type": "hls",
+        "url": "https://a.korax90.co/my/555/index.m3u8",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 6920,
+    "title": "Hull City vs Nottingham Forest",
+    "slug": "Hull-City-vs-Nottingham-Forest",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Premier League",
+      "category": "Football",
+      "teamA": "Hull City",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/96/image",
+      "teamB": "Nottingham Forest",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/14/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "startTimeIST": "2026-12-03 01:00:00 IST",
+      "endTimeIST": "2026-12-03 03:20:00 IST",
+      "startTimeUTC": "2026/12/02 19:30:00 +0000",
+      "endTimeUTC": "2026/12/02 21:50:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "PEACOCK - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dtlgyr6nbm/out/v1/b03dfa2aba7d4836b0c68334db524a5d/cenc.mpd",
+        "key": "05e6a1a49981d705b725fd27107f06af:20f01b852169aa801b79c277399f0493"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zligoyfhri/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
+        "key": "c43cc678593742b24d66468d609a83ba:17632c02d604bc390564aff4eb3e806b"
+      }
+    ]
+  },
+  {
+    "id": 6921,
+    "title": "Liverpool FC vs Sunderland",
+    "slug": "Liverpool-FC-vs-Sunderland",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Premier League",
+      "category": "Football",
+      "teamA": "Liverpool FC",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
+      "teamB": "Sunderland",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "startTimeIST": "2026-12-03 01:00:00 IST",
+      "endTimeIST": "2026-12-03 03:20:00 IST",
+      "startTimeUTC": "2026/12/02 19:30:00 +0000",
+      "endTimeUTC": "2026/12/02 21:50:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/piqxil2msx/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd",
+        "key": "50fd949bc2c4da728257e2198a78d2ce:8ca9de2eab52e4d547b2a75e29165ee3"
+      },
+      {
+        "title": "SKY SPORT PL - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
+        "key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
+      },
+      {
+        "title": "SKY SPORT PL S2 - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4009rq8keo/out/v1/d8649e65c27f491eb479eb5f8040bdc2/cenc.mpd",
+        "key": "73dbf4db53f3b3ab2ee5d31e8a52d188:b600d9fde1f441554a0f981dced9b1d1"
+      },
+      {
+        "title": "ARABIC HD",
+        "type": "hls",
+        "url": "https://a.korax90.co/my/444/index.m3u8",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 6922,
+    "title": "Manchester City vs Leeds United",
+    "slug": "Manchester-City-vs-Leeds-United",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Premier League",
+      "category": "Football",
+      "teamA": "Manchester City",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
+      "teamB": "Leeds United",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/34/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "startTimeIST": "2026-12-03 01:00:00 IST",
+      "endTimeIST": "2026-12-03 03:20:00 IST",
+      "startTimeUTC": "2026/12/02 19:30:00 +0000",
+      "endTimeUTC": "2026/12/02 21:50:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "PEACOCK - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dtlgyr6nbm/out/v1/b03dfa2aba7d4836b0c68334db524a5d/cenc.mpd",
+        "key": "05e6a1a49981d705b725fd27107f06af:20f01b852169aa801b79c277399f0493"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+        "key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
+      },
+      {
+        "title": "SKY SPORT PL - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5c52hx2xgb/out/v1/bfba4ade9a4e461abced445f84834e4a/cenc.mpd",
+        "key": "0f50911ca94963e80ce59a189d4b90aa:436e241be2a8fe317e45cc7a9a3115ab"
+      }
+    ]
   }
 ]
