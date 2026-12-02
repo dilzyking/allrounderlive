@@ -1,61 +1,5 @@
 [
   {
-    "id": 13086,
-    "title": "AD Ceuta vs Cádiz",
-    "slug": "AD-Ceuta-vs-Cádiz",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Copa del Rey",
-      "category": "Football",
-      "teamA": "AD Ceuta",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2869/image",
-      "teamB": "Cádiz",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4488/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-      "startTimeIST": "2026-12-02 23:00:00 IST",
-      "endTimeIST": "2026-12-03 01:20:00 IST",
-      "startTimeUTC": "2026/12/02 17:30:00 +0000",
-      "endTimeUTC": "2026/12/02 19:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD STREAM",
-        "type": "hls",
-        "url": "https://live1.quickscoreboardz.com/live/channel4/playlist.m3u8?wsSecret=a29972f747a22ba58ae36f210f4da3bf&wsABSTime=1796274816",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 13087,
-    "title": "Club Portugalete vs Deportivo de A Coruña",
-    "slug": "Club-Portugalete-vs-Deportivo-de-A-Coruña",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Copa del Rey",
-      "category": "Football",
-      "teamA": "Club Portugalete",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/25403/image",
-      "teamB": "Deportivo de A Coruña",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2832/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-      "startTimeIST": "2026-12-02 23:30:00 IST",
-      "endTimeIST": "2026-12-03 01:50:00 IST",
-      "startTimeUTC": "2026/12/02 18:00:00 +0000",
-      "endTimeUTC": "2026/12/02 20:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD STREAM",
-        "type": "hls",
-        "url": "https://live1.quickscoreboardz.com/live/channel6/playlist.m3u8?wsSecret=0ed59325bdea393fc0b73e48bf4f3de3&wsABSTime=1796277514",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 6916,
     "title": "Real Sociedad vs Real Madrid",
     "slug": "Real-Sociedad-vs-Real-Madrid",
@@ -109,34 +53,6 @@
         "title": "ARABIC SD",
         "type": "hls",
         "url": "https://a.korax90.co/my/111/index.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 13088,
-    "title": "UE Sant Andreu vs Eibar",
-    "slug": "UE-Sant-Andreu-vs-Eibar",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Copa del Rey",
-      "category": "Football",
-      "teamA": "UE Sant Andreu",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/24363/image",
-      "teamB": "Eibar",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2839/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-      "startTimeIST": "2026-12-02 23:30:00 IST",
-      "endTimeIST": "2026-12-03 01:50:00 IST",
-      "startTimeUTC": "2026/12/02 18:00:00 +0000",
-      "endTimeUTC": "2026/12/02 20:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD STREAM",
-        "type": "hls",
-        "url": "https://live1.quickscoreboardz.com/live/channel10/playlist.m3u8?wsSecret=2cc0c75e312c2cc387a987abc9ca7110&wsABSTime=1796277591",
         "key": null
       }
     ]
@@ -349,7 +265,14 @@
       "startTimeUTC": "2026/12/02 19:30:00 +0000",
       "endTimeUTC": "2026/12/02 21:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zligoyfhri/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
+        "key": "c43cc678593742b24d66468d609a83ba:17632c02d604bc390564aff4eb3e806b"
+      }
+    ]
   },
   {
     "id": 6921,
@@ -398,7 +321,14 @@
       "startTimeUTC": "2026/12/02 19:30:00 +0000",
       "endTimeUTC": "2026/12/02 21:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+        "key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
+      }
+    ]
   },
   {
     "id": 13095,
@@ -713,7 +643,7 @@
     "dashStreams": []
   },
   {
-    "id": 13593,
+    "id": 13595,
     "title": "Bournemouth vs Brighton & Hove Albion",
     "slug": "Bournemouth-vs-Brighton-&-Hove-Albion",
     "cat": "Football",
@@ -734,7 +664,7 @@
     "dashStreams": []
   },
   {
-    "id": 13594,
+    "id": 13596,
     "title": "Bournemouth vs Brighton & Hove Albion",
     "slug": "Bournemouth-vs-Brighton-&-Hove-Albion",
     "cat": "Football",
