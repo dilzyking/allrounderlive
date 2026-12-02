@@ -1,131 +1,5 @@
 [
   {
-    "id": 13095,
-    "title": "Dundee FC vs Celtic",
-    "slug": "Dundee-FC-vs-Celtic",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Scottish Premiership",
-      "category": "Football",
-      "teamA": "Dundee FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2357/image",
-      "teamB": "Celtic",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2352/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-      "startTimeIST": "2026-12-03 01:15:00 IST",
-      "endTimeIST": "2026-12-03 03:35:00 IST",
-      "startTimeUTC": "2026/12/02 19:45:00 +0000",
-      "endTimeUTC": "2026/12/02 22:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PREMIER SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-        "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-      },
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      },
-      {
-        "title": "Sportdigital FUSSBALL",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-        "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-      }
-    ]
-  },
-  {
-    "id": 13096,
-    "title": "Eintracht Frankfurt vs Borussia Dortmund",
-    "slug": "Eintracht-Frankfurt-vs-Borussia-Dortmund",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "DFB Pokal",
-      "category": "Football",
-      "teamA": "Eintracht Frankfurt",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2674/image",
-      "teamB": "Borussia Dortmund",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2673/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
-      "startTimeIST": "2026-12-03 01:15:00 IST",
-      "endTimeIST": "2026-12-03 03:35:00 IST",
-      "startTimeUTC": "2026/12/02 19:45:00 +0000",
-      "endTimeUTC": "2026/12/02 22:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kgxqdqaola/out/v1/fce35246164d4f3392f5524f456bc334/cenc.mpd",
-        "key": "36112e34a5cbfa043c763a68c2d40188:5d1cb9f5747034c1cf17431daac94def"
-      },
-      {
-        "title": "SKY TOP EVENT - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-        "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-      },
-      {
-        "title": "D Sports ES - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
-        "key": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f"
-      },
-      {
-        "title": "NOVA SPORT",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      }
-    ]
-  },
-  {
-    "id": 13102,
-    "title": "VfL Bochum 1848 vs FC Augsburg",
-    "slug": "VfL-Bochum-1848-vs-FC-Augsburg",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "DFB Pokal",
-      "category": "Football",
-      "teamA": "VfL Bochum 1848",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2542/image",
-      "teamB": "FC Augsburg",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2600/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
-      "startTimeIST": "2026-12-03 01:15:00 IST",
-      "endTimeIST": "2026-12-03 03:35:00 IST",
-      "startTimeUTC": "2026/12/02 19:45:00 +0000",
-      "endTimeUTC": "2026/12/02 22:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rvpkqbpbwd/out/v1/aa1653dcdc03446b965832c09138e623/cenc.mpd",
-        "key": "902dece291f76a51f04d42ccd8d87c32:fac12bc12a859589401910cc3b34da5e"
-      },
-      {
-        "title": "SKY SPORT DE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cw4kg1gqw2/out/v1/7ec24cb2634144aaa22effbb607185ce/cenc.mpd",
-        "key": "4e8c01592238b43681b0ae4b5c4c7a79:10513eeee4ec1ee0f904207ec81c5f33"
-      },
-      {
-        "title": "NOVA SPORTS - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      }
-    ]
-  },
-  {
     "id": 6923,
     "title": "Como vs Cremonese",
     "slug": "Como-vs-Cremonese",
@@ -846,6 +720,132 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5c52hx2xgb/out/v1/bfba4ade9a4e461abced445f84834e4a/cenc.mpd",
         "key": "0f50911ca94963e80ce59a189d4b90aa:436e241be2a8fe317e45cc7a9a3115ab"
+      }
+    ]
+  },
+  {
+    "id": 13095,
+    "title": "Dundee FC vs Celtic",
+    "slug": "Dundee-FC-vs-Celtic",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Scottish Premiership",
+      "category": "Football",
+      "teamA": "Dundee FC",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2357/image",
+      "teamB": "Celtic",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2352/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
+      "startTimeIST": "2026-12-03 01:15:00 IST",
+      "endTimeIST": "2026-12-03 03:35:00 IST",
+      "startTimeUTC": "2026/12/02 19:45:00 +0000",
+      "endTimeUTC": "2026/12/02 22:05:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "PREMIER SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+        "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+      },
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      },
+      {
+        "title": "Sportdigital FUSSBALL",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+        "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+      }
+    ]
+  },
+  {
+    "id": 13096,
+    "title": "Eintracht Frankfurt vs Borussia Dortmund",
+    "slug": "Eintracht-Frankfurt-vs-Borussia-Dortmund",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "DFB Pokal",
+      "category": "Football",
+      "teamA": "Eintracht Frankfurt",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2674/image",
+      "teamB": "Borussia Dortmund",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2673/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
+      "startTimeIST": "2026-12-03 01:15:00 IST",
+      "endTimeIST": "2026-12-03 03:35:00 IST",
+      "startTimeUTC": "2026/12/02 19:45:00 +0000",
+      "endTimeUTC": "2026/12/02 22:05:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kgxqdqaola/out/v1/fce35246164d4f3392f5524f456bc334/cenc.mpd",
+        "key": "36112e34a5cbfa043c763a68c2d40188:5d1cb9f5747034c1cf17431daac94def"
+      },
+      {
+        "title": "SKY TOP EVENT - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+        "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+      },
+      {
+        "title": "D Sports ES - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
+        "key": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f"
+      },
+      {
+        "title": "NOVA SPORT",
+        "type": "dash",
+        "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      }
+    ]
+  },
+  {
+    "id": 13102,
+    "title": "VfL Bochum 1848 vs FC Augsburg",
+    "slug": "VfL-Bochum-1848-vs-FC-Augsburg",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "DFB Pokal",
+      "category": "Football",
+      "teamA": "VfL Bochum 1848",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2542/image",
+      "teamB": "FC Augsburg",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2600/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
+      "startTimeIST": "2026-12-03 01:15:00 IST",
+      "endTimeIST": "2026-12-03 03:35:00 IST",
+      "startTimeUTC": "2026/12/02 19:45:00 +0000",
+      "endTimeUTC": "2026/12/02 22:05:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rvpkqbpbwd/out/v1/aa1653dcdc03446b965832c09138e623/cenc.mpd",
+        "key": "902dece291f76a51f04d42ccd8d87c32:fac12bc12a859589401910cc3b34da5e"
+      },
+      {
+        "title": "SKY SPORT DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cw4kg1gqw2/out/v1/7ec24cb2634144aaa22effbb607185ce/cenc.mpd",
+        "key": "4e8c01592238b43681b0ae4b5c4c7a79:10513eeee4ec1ee0f904207ec81c5f33"
+      },
+      {
+        "title": "NOVA SPORTS - AQ",
+        "type": "dash",
+        "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
       }
     ]
   }
