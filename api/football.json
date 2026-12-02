@@ -58,167 +58,6 @@
     ]
   },
   {
-    "id": 13089,
-    "title": "Almería vs Granada",
-    "slug": "Almería-vs-Granada",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Copa del Rey",
-      "category": "Football",
-      "teamA": "Almería",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2858/image",
-      "teamB": "Granada",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/33779/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-      "startTimeIST": "2026-12-03 00:30:00 IST",
-      "endTimeIST": "2026-12-03 02:50:00 IST",
-      "startTimeUTC": "2026/12/02 19:00:00 +0000",
-      "endTimeUTC": "2026/12/02 21:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD STREAM",
-        "type": "hls",
-        "url": "https://live1.quickscoreboardz.com/live/channel18/playlist.m3u8?wsSecret=743caf6425b2f9f553b92d9a28d0fb00&wsABSTime=1796280246",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 13090,
-    "title": "CD Eldense vs CD Tenerife",
-    "slug": "CD-Eldense-vs-CD-Tenerife",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Copa del Rey",
-      "category": "Football",
-      "teamA": "CD Eldense",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/47321/image",
-      "teamB": "CD Tenerife",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2822/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-      "startTimeIST": "2026-12-03 00:30:00 IST",
-      "endTimeIST": "2026-12-03 02:50:00 IST",
-      "startTimeUTC": "2026/12/02 19:00:00 +0000",
-      "endTimeUTC": "2026/12/02 21:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD STREAM",
-        "type": "hls",
-        "url": "https://live1.quickscoreboardz.com/live/channel19/playlist.m3u8?wsSecret=b5f324a9dd4764d0b4f51c5846f64f37&wsABSTime=1796280248",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 13091,
-    "title": "CE Sabadell vs Sporting Gijón",
-    "slug": "CE-Sabadell-vs-Sporting-Gijón",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Copa del Rey",
-      "category": "Football",
-      "teamA": "CE Sabadell",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/24335/image",
-      "teamB": "Sporting Gijón",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2852/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-      "startTimeIST": "2026-12-03 00:30:00 IST",
-      "endTimeIST": "2026-12-03 02:50:00 IST",
-      "startTimeUTC": "2026/12/02 19:00:00 +0000",
-      "endTimeUTC": "2026/12/02 21:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD STREAM",
-        "type": "hls",
-        "url": "https://live1.quickscoreboardz.com/live/channel15/playlist.m3u8?wsSecret=f4f8af4fddf4c868e475b71ff9bb055b&wsABSTime=1796280239",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 13092,
-    "title": "Cultural Leonesa vs CD Castellón",
-    "slug": "Cultural-Leonesa-vs-CD-Castellón",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Copa del Rey",
-      "category": "Football",
-      "teamA": "Cultural Leonesa",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2868/image",
-      "teamB": "CD Castellón",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/5067/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-      "startTimeIST": "2026-12-03 00:30:00 IST",
-      "endTimeIST": "2026-12-03 02:50:00 IST",
-      "startTimeUTC": "2026/12/02 19:00:00 +0000",
-      "endTimeUTC": "2026/12/02 21:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD STREAM",
-        "type": "hls",
-        "url": "https://live1.quickscoreboardz.com/live/channel20/playlist.m3u8?wsSecret=b3690f250b3906a4a86325bc85475f85&wsABSTime=1796280250",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 13093,
-    "title": "Mirandés vs Leganés",
-    "slug": "Mirandés-vs-Leganés",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Copa del Rey",
-      "category": "Football",
-      "teamA": "Mirandés",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/35092/image",
-      "teamB": "Leganés",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2845/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-      "startTimeIST": "2026-12-03 00:30:00 IST",
-      "endTimeIST": "2026-12-03 02:50:00 IST",
-      "startTimeUTC": "2026/12/02 19:00:00 +0000",
-      "endTimeUTC": "2026/12/02 21:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD STREAM",
-        "type": "hls",
-        "url": "https://live1.quickscoreboardz.com/live/channel17/playlist.m3u8?wsSecret=18ef4da88ca794f5325c20afdbcc15ce&wsABSTime=1796280243",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 13094,
-    "title": "Zamora CF vs Real Valladolid",
-    "slug": "Zamora-CF-vs-Real-Valladolid",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Copa del Rey",
-      "category": "Football",
-      "teamA": "Zamora CF",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/24379/image",
-      "teamB": "Real Valladolid",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2831/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-      "startTimeIST": "2026-12-03 00:30:00 IST",
-      "endTimeIST": "2026-12-03 02:50:00 IST",
-      "startTimeUTC": "2026/12/02 19:00:00 +0000",
-      "endTimeUTC": "2026/12/02 21:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 13083,
     "title": "Chelsea vs Crystal Palace",
     "slug": "Chelsea-vs-Crystal-Palace",
@@ -399,111 +238,6 @@
     ]
   },
   {
-    "id": 13097,
-    "title": "Falkirk FC vs Motherwell",
-    "slug": "Falkirk-FC-vs-Motherwell",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Scottish Premiership",
-      "category": "Football",
-      "teamA": "Falkirk FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2363/image",
-      "teamB": "Motherwell",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2346/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-      "startTimeIST": "2026-12-03 01:15:00 IST",
-      "endTimeIST": "2026-12-03 03:35:00 IST",
-      "startTimeUTC": "2026/12/02 19:45:00 +0000",
-      "endTimeUTC": "2026/12/02 22:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 13098,
-    "title": "Heart of Midlothian vs Aberdeen",
-    "slug": "Heart-of-Midlothian-vs-Aberdeen",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Scottish Premiership",
-      "category": "Football",
-      "teamA": "Heart of Midlothian",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2353/image",
-      "teamB": "Aberdeen",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2355/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-      "startTimeIST": "2026-12-03 01:15:00 IST",
-      "endTimeIST": "2026-12-03 03:35:00 IST",
-      "startTimeUTC": "2026/12/02 19:45:00 +0000",
-      "endTimeUTC": "2026/12/02 22:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 13099,
-    "title": "Kilmarnock vs Hibernian",
-    "slug": "Kilmarnock-vs-Hibernian",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Scottish Premiership",
-      "category": "Football",
-      "teamA": "Kilmarnock",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2347/image",
-      "teamB": "Hibernian",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2354/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-      "startTimeIST": "2026-12-03 01:15:00 IST",
-      "endTimeIST": "2026-12-03 03:35:00 IST",
-      "startTimeUTC": "2026/12/02 19:45:00 +0000",
-      "endTimeUTC": "2026/12/02 22:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 13100,
-    "title": "Rangers vs Dundee United",
-    "slug": "Rangers-vs-Dundee-United",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Scottish Premiership",
-      "category": "Football",
-      "teamA": "Rangers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2351/image",
-      "teamB": "Dundee United",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2349/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-      "startTimeIST": "2026-12-03 01:15:00 IST",
-      "endTimeIST": "2026-12-03 03:35:00 IST",
-      "startTimeUTC": "2026/12/02 19:45:00 +0000",
-      "endTimeUTC": "2026/12/02 22:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 13101,
-    "title": "St. Johnstone vs St. Mirren",
-    "slug": "St.-Johnstone-vs-St.-Mirren",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Scottish Premiership",
-      "category": "Football",
-      "teamA": "St. Johnstone",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2348/image",
-      "teamB": "St. Mirren",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2359/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-      "startTimeIST": "2026-12-03 01:15:00 IST",
-      "endTimeIST": "2026-12-03 03:35:00 IST",
-      "startTimeUTC": "2026/12/02 19:45:00 +0000",
-      "endTimeUTC": "2026/12/02 22:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 13102,
     "title": "VfL Bochum 1848 vs FC Augsburg",
     "slug": "VfL-Bochum-1848-vs-FC-Augsburg",
@@ -605,48 +339,6 @@
     ]
   },
   {
-    "id": 13104,
-    "title": "Rayo Majadahonda vs Mallorca",
-    "slug": "Rayo-Majadahonda-vs-Mallorca",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Copa del Rey",
-      "category": "Football",
-      "teamA": "Rayo Majadahonda",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/202074/image",
-      "teamB": "Mallorca",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2826/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-      "startTimeIST": "2026-12-03 01:30:00 IST",
-      "endTimeIST": "2026-12-03 03:50:00 IST",
-      "startTimeUTC": "2026/12/02 20:00:00 +0000",
-      "endTimeUTC": "2026/12/02 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 13105,
-    "title": "Sestao River vs Villarreal",
-    "slug": "Sestao-River-vs-Villarreal",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Copa del Rey",
-      "category": "Football",
-      "teamA": "Sestao River",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/24364/image",
-      "teamB": "Villarreal",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2819/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-      "startTimeIST": "2026-12-03 01:30:00 IST",
-      "endTimeIST": "2026-12-03 03:50:00 IST",
-      "startTimeUTC": "2026/12/02 20:00:00 +0000",
-      "endTimeUTC": "2026/12/02 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 6924,
     "title": "Aston Villa vs Everton",
     "slug": "Aston-Villa-vs-Everton",
@@ -668,7 +360,7 @@
     "dashStreams": []
   },
   {
-    "id": 13607,
+    "id": 13608,
     "title": "Bournemouth vs Brighton & Hove Albion",
     "slug": "Bournemouth-vs-Brighton-&-Hove-Albion",
     "cat": "Football",
@@ -689,7 +381,7 @@
     "dashStreams": []
   },
   {
-    "id": 13608,
+    "id": 13609,
     "title": "Bournemouth vs Brighton & Hove Albion",
     "slug": "Bournemouth-vs-Brighton-&-Hove-Albion",
     "cat": "Football",
