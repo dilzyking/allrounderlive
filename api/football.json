@@ -264,7 +264,14 @@
       "startTimeUTC": "2026/12/02 19:00:00 +0000",
       "endTimeUTC": "2026/12/02 21:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live1.quickscoreboardz.com/live/channel18/playlist.m3u8?wsSecret=743caf6425b2f9f553b92d9a28d0fb00&wsABSTime=1796280246",
+        "key": null
+      }
+    ]
   },
   {
     "id": 13090,
@@ -285,7 +292,14 @@
       "startTimeUTC": "2026/12/02 19:00:00 +0000",
       "endTimeUTC": "2026/12/02 21:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live1.quickscoreboardz.com/live/channel19/playlist.m3u8?wsSecret=b5f324a9dd4764d0b4f51c5846f64f37&wsABSTime=1796280248",
+        "key": null
+      }
+    ]
   },
   {
     "id": 13091,
@@ -327,7 +341,14 @@
       "startTimeUTC": "2026/12/02 19:00:00 +0000",
       "endTimeUTC": "2026/12/02 21:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live1.quickscoreboardz.com/live/channel20/playlist.m3u8?wsSecret=b3690f250b3906a4a86325bc85475f85&wsABSTime=1796280250",
+        "key": null
+      }
+    ]
   },
   {
     "id": 13093,
@@ -729,7 +750,7 @@
     "dashStreams": []
   },
   {
-    "id": 13572,
+    "id": 13579,
     "title": "Bournemouth vs Brighton & Hove Albion",
     "slug": "Bournemouth-vs-Brighton-&-Hove-Albion",
     "cat": "Football",
@@ -750,7 +771,7 @@
     "dashStreams": []
   },
   {
-    "id": 13573,
+    "id": 13580,
     "title": "Bournemouth vs Brighton & Hove Albion",
     "slug": "Bournemouth-vs-Brighton-&-Hove-Albion",
     "cat": "Football",
