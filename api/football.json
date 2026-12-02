@@ -335,7 +335,7 @@
     "title": "Dundee FC vs Celtic",
     "slug": "Dundee-FC-vs-Celtic",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Scottish Premiership",
       "category": "Football",
@@ -369,7 +369,7 @@
     "title": "Eintracht Frankfurt vs Borussia Dortmund",
     "slug": "Eintracht-Frankfurt-vs-Borussia-Dortmund",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "DFB Pokal",
       "category": "Football",
@@ -403,7 +403,7 @@
     "title": "Falkirk FC vs Motherwell",
     "slug": "Falkirk-FC-vs-Motherwell",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Scottish Premiership",
       "category": "Football",
@@ -424,7 +424,7 @@
     "title": "Heart of Midlothian vs Aberdeen",
     "slug": "Heart-of-Midlothian-vs-Aberdeen",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Scottish Premiership",
       "category": "Football",
@@ -445,7 +445,7 @@
     "title": "Kilmarnock vs Hibernian",
     "slug": "Kilmarnock-vs-Hibernian",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Scottish Premiership",
       "category": "Football",
@@ -466,7 +466,7 @@
     "title": "Rangers vs Dundee United",
     "slug": "Rangers-vs-Dundee-United",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Scottish Premiership",
       "category": "Football",
@@ -487,7 +487,7 @@
     "title": "St. Johnstone vs St. Mirren",
     "slug": "St.-Johnstone-vs-St.-Mirren",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Scottish Premiership",
       "category": "Football",
@@ -508,7 +508,7 @@
     "title": "VfL Bochum 1848 vs FC Augsburg",
     "slug": "VfL-Bochum-1848-vs-FC-Augsburg",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "DFB Pokal",
       "category": "Football",
@@ -668,7 +668,7 @@
     "dashStreams": []
   },
   {
-    "id": 13601,
+    "id": 13603,
     "title": "Bournemouth vs Brighton & Hove Albion",
     "slug": "Bournemouth-vs-Brighton-&-Hove-Albion",
     "cat": "Football",
@@ -689,7 +689,7 @@
     "dashStreams": []
   },
   {
-    "id": 13602,
+    "id": 13604,
     "title": "Bournemouth vs Brighton & Hove Albion",
     "slug": "Bournemouth-vs-Brighton-&-Hove-Albion",
     "cat": "Football",
@@ -749,7 +749,20 @@
       "startTimeUTC": "2026/12/02 20:15:00 +0000",
       "endTimeUTC": "2026/12/02 22:35:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "SKY SPORT PL - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
+        "key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
+      },
+      {
+        "title": "SKY SPORTS PL HD",
+        "type": "hls",
+        "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
+        "key": null
+      }
+    ]
   },
   {
     "id": 6928,
