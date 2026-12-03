@@ -46,7 +46,26 @@
       "startTimeUTC": "2026/12/03 17:30:00 +0000",
       "endTimeUTC": "2026/12/03 19:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "FOX DEPORTES - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+        "key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
+      },
+      {
+        "title": "FOX SOCCER PLUS HD",
+        "type": "dash",
+        "url": "https://hoast-plm.shop/playztv/links.php?id=foxsoccer.mpd",
+        "key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
+      },
+      {
+        "title": "FANCODE [IND]",
+        "type": "hls",
+        "url": "https://in-mc-vod.fancode.com/mumbai/4250976_english_hls_0d57e2e5886697_1ta-di_h264/index.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 14323,
