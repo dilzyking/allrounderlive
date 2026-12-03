@@ -1,68 +1,5 @@
 [
   {
-    "id": 14316,
-    "title": "Adelaide United vs BG Pathum United",
-    "slug": "Adelaide-United-vs-BG-Pathum-United",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "AFC Champions League Two",
-      "category": "Football",
-      "teamA": "Adelaide United",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2946/image",
-      "teamB": "BG Pathum United",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/35607/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
-      "startTimeIST": "2026-12-03 15:30:00 IST",
-      "endTimeIST": "2026-12-03 17:50:00 IST",
-      "startTimeUTC": "2026/12/03 10:00:00 +0000",
-      "endTimeUTC": "2026/12/03 12:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14319,
-    "title": "Shanghai Shenhua vs Preah Khan Reach Svay Rieng FC",
-    "slug": "Shanghai-Shenhua-vs-Preah-Khan-Reach-Svay-Rieng-FC",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "AFC Champions League Two",
-      "category": "Football",
-      "teamA": "Shanghai Shenhua",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3373/image",
-      "teamB": "Preah Khan Reach Svay Rieng FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/153474/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
-      "startTimeIST": "2026-12-03 15:30:00 IST",
-      "endTimeIST": "2026-12-03 17:50:00 IST",
-      "startTimeUTC": "2026/12/03 10:00:00 +0000",
-      "endTimeUTC": "2026/12/03 12:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14321,
-    "title": "Shanghai Shenhua vs Preah Khan Reach Svay Rieng FC",
-    "slug": "Shanghai-Shenhua-vs-Preah-Khan-Reach-Svay-Rieng-FC",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "AFC Champions League Two",
-      "category": "Football",
-      "teamA": "Shanghai Shenhua",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3373/image",
-      "teamB": "Preah Khan Reach Svay Rieng FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/153474/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
-      "startTimeIST": "2026-12-03 15:30:00 IST",
-      "endTimeIST": "2026-12-03 17:50:00 IST",
-      "startTimeUTC": "2026/12/03 10:00:00 +0000",
-      "endTimeUTC": "2026/12/03 12:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 13651,
     "title": "Italy U17 vs Belgium U17",
     "slug": "Italy-U17-vs-Belgium-U17",
@@ -168,7 +105,7 @@
     "dashStreams": []
   },
   {
-    "id": 13661,
+    "id": 14323,
     "title": "CD Atlético Paso vs Sevilla",
     "slug": "CD-Atlético-Paso-vs-Sevilla",
     "cat": "Football",
@@ -180,6 +117,27 @@
       "teamAFlag": "https://img.sofascore.com/api/v1/team/327180/image",
       "teamB": "Sevilla",
       "teamBFlag": "https://img.sofascore.com/api/v1/team/2833/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+      "startTimeIST": "2026-12-03 23:30:00 IST",
+      "endTimeIST": "2026-12-04 01:50:00 IST",
+      "startTimeUTC": "2026/12/03 18:00:00 +0000",
+      "endTimeUTC": "2026/12/03 20:20:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 14324,
+    "title": "Real Ávila CF vs Getafe",
+    "slug": "Real-Ávila-CF-vs-Getafe",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "Copa del Rey",
+      "category": "Football",
+      "teamA": "Real Ávila CF",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/77859/image",
+      "teamB": "Getafe",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2859/image",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
       "startTimeIST": "2026-12-03 23:30:00 IST",
       "endTimeIST": "2026-12-04 01:50:00 IST",
@@ -210,7 +168,7 @@
     "dashStreams": []
   },
   {
-    "id": 13663,
+    "id": 14325,
     "title": "CD Coria vs Málaga CF",
     "slug": "CD-Coria-vs-Málaga-CF",
     "cat": "Football",
@@ -231,18 +189,18 @@
     "dashStreams": []
   },
   {
-    "id": 14320,
-    "title": "Real Zaragoza vs Burgos Club de Fútbol",
-    "slug": "Real-Zaragoza-vs-Burgos-Club-de-Fútbol",
+    "id": 14326,
+    "title": "Real Jaén vs Valencia",
+    "slug": "Real-Jaén-vs-Valencia",
     "cat": "Football",
     "status": "upcoming",
     "event": {
       "name": "Copa del Rey",
       "category": "Football",
-      "teamA": "Real Zaragoza",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2815/image",
-      "teamB": "Burgos Club de Fútbol",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2854/image",
+      "teamA": "Real Jaén",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2841/image",
+      "teamB": "Valencia",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2828/image",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
       "startTimeIST": "2026-12-04 01:30:00 IST",
       "endTimeIST": "2026-12-04 03:50:00 IST",
@@ -265,6 +223,48 @@
       "teamB": "Burgos Club de Fútbol",
       "teamBFlag": "https://img.sofascore.com/api/v1/team/2854/image",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+      "startTimeIST": "2026-12-04 01:30:00 IST",
+      "endTimeIST": "2026-12-04 03:50:00 IST",
+      "startTimeUTC": "2026/12/03 20:00:00 +0000",
+      "endTimeUTC": "2026/12/03 22:20:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 14327,
+    "title": "SD Amorebieta vs Osasuna",
+    "slug": "SD-Amorebieta-vs-Osasuna",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "Copa del Rey",
+      "category": "Football",
+      "teamA": "SD Amorebieta",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/54103/image",
+      "teamB": "Osasuna",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2820/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+      "startTimeIST": "2026-12-04 01:30:00 IST",
+      "endTimeIST": "2026-12-04 03:50:00 IST",
+      "startTimeUTC": "2026/12/03 20:00:00 +0000",
+      "endTimeUTC": "2026/12/03 22:20:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 14328,
+    "title": "Tottenham Hotspur vs Fulham",
+    "slug": "Tottenham-Hotspur-vs-Fulham",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "Premier League",
+      "category": "Football",
+      "teamA": "Tottenham Hotspur",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/33/image",
+      "teamB": "Fulham",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
       "startTimeIST": "2026-12-04 01:30:00 IST",
       "endTimeIST": "2026-12-04 03:50:00 IST",
       "startTimeUTC": "2026/12/03 20:00:00 +0000",
