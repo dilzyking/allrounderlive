@@ -60,9 +60,21 @@
         "key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
       },
       {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+        "key": null
+      },
+      {
         "title": "FANCODE [IND]",
         "type": "hls",
         "url": "https://in-mc-vod.fancode.com/mumbai/4250976_english_hls_0d57e2e5886697_1ta-di_h264/index.m3u8",
+        "key": null
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
         "key": null
       }
     ]
@@ -72,7 +84,7 @@
     "title": "CD Atlético Paso vs Sevilla",
     "slug": "CD-Atlético-Paso-vs-Sevilla",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Copa del Rey",
       "category": "Football",
@@ -86,14 +98,21 @@
       "startTimeUTC": "2026/12/03 18:00:00 +0000",
       "endTimeUTC": "2026/12/03 20:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "SHAHID AR AQ",
+        "type": "dash",
+        "url": "https://shahid-sports-1-enc.edgenextcdn.net/out/v1/0169cfa282614ebe97ef0201da87bb04/index.mpd",
+        "key": "ab081a704aad41829b1123b09b6ecafd:dd51609092fff15e68b91debf5d591f9"
+      }
+    ]
   },
   {
     "id": 14324,
     "title": "Real Ávila CF vs Getafe",
     "slug": "Real-Ávila-CF-vs-Getafe",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Copa del Rey",
       "category": "Football",
@@ -107,7 +126,14 @@
       "startTimeUTC": "2026/12/03 18:00:00 +0000",
       "endTimeUTC": "2026/12/03 20:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "SHAHID AR AQ",
+        "type": "dash",
+        "url": "https://shahid-sports-2-enc.edgenextcdn.net/out/v1/589aa6b16ce942388695b5b214f4ae93/index.mpd",
+        "key": "50a7f3afc00a40b38face4db639d0e4c:ad7000691326064706281a700b7d6714"
+      }
+    ]
   },
   {
     "id": 13662,
