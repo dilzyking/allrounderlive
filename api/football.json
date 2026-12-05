@@ -1,45 +1,5 @@
 [
   {
-    "id": 14518,
-    "title": "Manchester United vs Coventry City",
-    "slug": "Manchester-United-vs-Coventry-City",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Manchester United",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/35/image",
-      "teamB": "Coventry City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/11/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-05 22:05:24 IST",
-      "endTimeIST": "2026-12-06 00:30:36 IST",
-      "startTimeUTC": "2026/12/05 16:35:24 +0000",
-      "endTimeUTC": "2026/12/05 19:00:36 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PEACOCK - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/imrqqctlqg/out/v1/a98ed68176e84953a0b557ad1da293a8/cenc.mpd",
-        "key": "821d9f67965b36b2cdd155b93a437aa5:dd691eaa2303c32645f49233fec00fdc"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gdnzqqqr7f/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
-        "key": "c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab"
-      },
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://live01-cn-ali.kdptepw.cn/live/57112606_tsc.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 14530,
     "title": "Frosinone vs Inter",
     "slug": "Frosinone-vs-Inter",
