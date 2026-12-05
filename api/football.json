@@ -1,33 +1,5 @@
 [
   {
-    "id": 14537,
-    "title": "AZ Alkmaar vs PSV Eindhoven",
-    "slug": "AZ-Alkmaar-vs-PSV-Eindhoven",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "AZ Alkmaar",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2950/image",
-      "teamB": "PSV Eindhoven",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2952/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "startTimeIST": "2026-12-06 00:30:00 IST",
-      "endTimeIST": "2026-12-06 02:50:00 IST",
-      "startTimeUTC": "2026/12/05 19:00:00 +0000",
-      "endTimeUTC": "2026/12/05 21:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SportDigital FussBall",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-        "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-      }
-    ]
-  },
-  {
     "id": 14538,
     "title": "Hannover 96 vs Hertha BSC",
     "slug": "Hannover-96-vs-Hertha-BSC",
@@ -1223,5 +1195,33 @@
       "endTimeUTC": "2026/12/06 22:50:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 14537,
+    "title": "AZ Alkmaar vs PSV Eindhoven",
+    "slug": "AZ-Alkmaar-vs-PSV-Eindhoven",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "AZ Alkmaar",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2950/image",
+      "teamB": "PSV Eindhoven",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2952/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+      "startTimeIST": "2026-12-06 00:30:00 IST",
+      "endTimeIST": "2026-12-06 02:50:00 IST",
+      "startTimeUTC": "2026/12/05 19:00:00 +0000",
+      "endTimeUTC": "2026/12/05 21:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "SportDigital FussBall",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+        "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+      }
+    ]
   }
 ]
