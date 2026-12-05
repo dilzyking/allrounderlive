@@ -1,33 +1,5 @@
 [
   {
-    "id": 14536,
-    "title": "Santa Clara vs FC Porto",
-    "slug": "Santa-Clara-vs-FC-Porto",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Santa Clara",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3011/image",
-      "teamB": "FC Porto",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3002/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "startTimeIST": "2026-12-05 23:30:00 IST",
-      "endTimeIST": "2026-12-06 01:50:00 IST",
-      "startTimeUTC": "2026/12/05 18:00:00 +0000",
-      "endTimeUTC": "2026/12/05 20:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
-        "key": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
-      }
-    ]
-  },
-  {
     "id": 14537,
     "title": "AZ Alkmaar vs PSV Eindhoven",
     "slug": "AZ-Alkmaar-vs-PSV-Eindhoven",
@@ -300,7 +272,7 @@
     "title": "Brentford vs Manchester City",
     "slug": "Brentford-vs-Manchester-City",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -340,7 +312,7 @@
     "title": "CD Tenerife vs CD Eldense",
     "slug": "CD-Tenerife-vs-CD-Eldense",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -368,7 +340,7 @@
     "title": "FC Barcelona vs Celta Vigo",
     "slug": "FC-Barcelona-vs-Celta-Vigo",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -414,7 +386,7 @@
     "title": "Fortuna Sittard vs PEC Zwolle",
     "slug": "Fortuna-Sittard-vs-PEC-Zwolle",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
