@@ -1,217 +1,5 @@
 [
   {
-    "id": 14539,
-    "title": "AS Monaco vs Angers",
-    "slug": "AS-Monaco-vs-Angers",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "AS Monaco",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1653/image",
-      "teamB": "Angers",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1684/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTimeIST": "2026-12-06 01:15:00 IST",
-      "endTimeIST": "2026-12-06 03:35:00 IST",
-      "startTimeUTC": "2026/12/05 19:45:00 +0000",
-      "endTimeUTC": "2026/12/05 22:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2cqmllz8rx/out/v1/3c5fb83d72144e7db617aad5a9d76443/cenc.mpd",
-        "key": "79f86ef49c525b5f0e2029a1f5286bb2:88c1da7a4cc5ebecee72929715a15e53"
-      },
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-      },
-      {
-        "title": "beIN SPANISH - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-      },
-      {
-        "title": "beIN SPORTS HD",
-        "type": "hls",
-        "url": "https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=jJ8GHzeJIzYZUoWBKmzdFw&e=2094509894&scheme=https",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 14540,
-    "title": "Paris FC vs Le Mans",
-    "slug": "Paris-FC-vs-Le-Mans",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Paris FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/6070/image",
-      "teamB": "Le Mans",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1672/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTimeIST": "2026-12-06 01:15:00 IST",
-      "endTimeIST": "2026-12-06 03:35:00 IST",
-      "startTimeUTC": "2026/12/05 19:45:00 +0000",
-      "endTimeUTC": "2026/12/05 22:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bg5xk7hwsz/out/v1/d8538d222e1e4731b347073bc5d964ff/cenc.mpd",
-        "key": "ad21a62014f8cbafbc6c2ccb59cd83d9:eaaa0a4fee12abd0529fe6721a374ff4"
-      },
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnypecepsc/out/v1/0cb42f7039694b3199d1cd2cba7a5ddb/cenc.mpd",
-        "key": "6fb0ddc7e384e78dea1868457c21fc7d:88f26e97ed7f41070644f8519fd4d2ae"
-      }
-    ]
-  },
-  {
-    "id": 14541,
-    "title": "RC Lens vs Le Havre",
-    "slug": "RC-Lens-vs-Le-Havre",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "RC Lens",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1648/image",
-      "teamB": "Le Havre",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1662/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTimeIST": "2026-12-06 01:15:00 IST",
-      "endTimeIST": "2026-12-06 03:35:00 IST",
-      "startTimeUTC": "2026/12/05 19:45:00 +0000",
-      "endTimeUTC": "2026/12/05 22:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c01kahdu2z/out/v1/c410858258a94b4f965bfa67e449f831/cenc.mpd",
-        "key": "87ba923b22d611cad4d9be604cc0b565:f2d9b3c687bbe78401ef670b6ac9a70b"
-      }
-    ]
-  },
-  {
-    "id": 14542,
-    "title": "RC Strasbourg vs Lorient",
-    "slug": "RC-Strasbourg-vs-Lorient",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "RC Strasbourg",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1659/image",
-      "teamB": "Lorient",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1656/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTimeIST": "2026-12-06 01:15:00 IST",
-      "endTimeIST": "2026-12-06 03:35:00 IST",
-      "startTimeUTC": "2026/12/05 19:45:00 +0000",
-      "endTimeUTC": "2026/12/05 22:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mgpenbaejr/out/v1/ea4fb77611cc445f8ba29dbfb26d5477/cenc.mpd",
-        "key": "a8d601afbeb623579e5bba5449933436:77a1e314c568943ab9cd224bca834bba"
-      },
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7zamkc8bhn/out/v1/1e839937685d4413bae144dfd4b6b5f9/cenc.mpd",
-        "key": "c08edc47241ec2004bf83ce045293d29:e7e8be0f22b8d0f00cc190ec4dc91758"
-      },
-      {
-        "title": "beIN XTRA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtkswns2yn/out/v1/9c348c1bc962495a9420f01ac0964a86/cenc.mpd",
-        "key": "fa5e8db5359fc7d1f15207d5de2a3ac4:78a6c0a41972dfdba2145ae0ad4bd681"
-      }
-    ]
-  },
-  {
-    "id": 14543,
-    "title": "SSC Napoli vs Lecce",
-    "slug": "SSC-Napoli-vs-Lecce",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "SSC Napoli",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2714/image",
-      "teamB": "Lecce",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2689/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "startTimeIST": "2026-12-06 01:15:00 IST",
-      "endTimeIST": "2026-12-06 03:35:00 IST",
-      "startTimeUTC": "2026/12/05 19:45:00 +0000",
-      "endTimeUTC": "2026/12/05 22:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9qdvceln9b/out/v1/c58f18c34a4c46409228db088f647067/cenc.mpd",
-        "key": "d4571f400722726d82fe2f3634cfe9f6:66b804a0f975b20d9893cb91dd504de1"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d2iff4btni/out/v1/4db17019b5834c86a13daa2efe99de23/cenc.mpd",
-        "key": "c6d3fbc5afc340ec7684e70410910ca7:60757571ddbd6b17d25e95aeeeba189d"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mlecyzjzhg/out/v1/312cb5388cd94f7c9c257e86819368e0/cenc.mpd",
-        "key": "1161f7f984635aacc68fe1c40f2b0844:96c94354554d3787746c2fb58dea4175"
-      },
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-        "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      },
-      {
-        "title": "PEACOCK - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c3oteb4t1b/out/v1/a60e8865e3cc42e3bda1c09a990a2bdb/cenc.mpd",
-        "key": "ab3423fa65f4015e9ba5c4050b8b7eff:6f6764d1360329a9ce928c9300f3db51"
-      },
-      {
-        "title": "SPORT 1 CZ - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      }
-    ]
-  },
-  {
     "id": 14544,
     "title": "Brentford vs Manchester City",
     "slug": "Brentford-vs-Manchester-City",
@@ -1193,6 +981,218 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecaigwgyua/out/v1/2ee814e65dda404693ce51fb41bd53a8/cenc.mpd",
         "key": "6143636ed31683e00c86c4e1db64fcbf:bf6b251177b6b056366150d2ee8e40ad"
+      }
+    ]
+  },
+  {
+    "id": 14539,
+    "title": "AS Monaco vs Angers",
+    "slug": "AS-Monaco-vs-Angers",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "AS Monaco",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/1653/image",
+      "teamB": "Angers",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/1684/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "startTimeIST": "2026-12-06 01:15:00 IST",
+      "endTimeIST": "2026-12-06 03:35:00 IST",
+      "startTimeUTC": "2026/12/05 19:45:00 +0000",
+      "endTimeUTC": "2026/12/05 22:05:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2cqmllz8rx/out/v1/3c5fb83d72144e7db617aad5a9d76443/cenc.mpd",
+        "key": "79f86ef49c525b5f0e2029a1f5286bb2:88c1da7a4cc5ebecee72929715a15e53"
+      },
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+      },
+      {
+        "title": "beIN SPANISH - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+      },
+      {
+        "title": "beIN SPORTS HD",
+        "type": "hls",
+        "url": "https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=jJ8GHzeJIzYZUoWBKmzdFw&e=2094509894&scheme=https",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 14540,
+    "title": "Paris FC vs Le Mans",
+    "slug": "Paris-FC-vs-Le-Mans",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Paris FC",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/6070/image",
+      "teamB": "Le Mans",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/1672/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "startTimeIST": "2026-12-06 01:15:00 IST",
+      "endTimeIST": "2026-12-06 03:35:00 IST",
+      "startTimeUTC": "2026/12/05 19:45:00 +0000",
+      "endTimeUTC": "2026/12/05 22:05:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bg5xk7hwsz/out/v1/d8538d222e1e4731b347073bc5d964ff/cenc.mpd",
+        "key": "ad21a62014f8cbafbc6c2ccb59cd83d9:eaaa0a4fee12abd0529fe6721a374ff4"
+      },
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnypecepsc/out/v1/0cb42f7039694b3199d1cd2cba7a5ddb/cenc.mpd",
+        "key": "6fb0ddc7e384e78dea1868457c21fc7d:88f26e97ed7f41070644f8519fd4d2ae"
+      }
+    ]
+  },
+  {
+    "id": 14541,
+    "title": "RC Lens vs Le Havre",
+    "slug": "RC-Lens-vs-Le-Havre",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "RC Lens",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/1648/image",
+      "teamB": "Le Havre",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/1662/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "startTimeIST": "2026-12-06 01:15:00 IST",
+      "endTimeIST": "2026-12-06 03:35:00 IST",
+      "startTimeUTC": "2026/12/05 19:45:00 +0000",
+      "endTimeUTC": "2026/12/05 22:05:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c01kahdu2z/out/v1/c410858258a94b4f965bfa67e449f831/cenc.mpd",
+        "key": "87ba923b22d611cad4d9be604cc0b565:f2d9b3c687bbe78401ef670b6ac9a70b"
+      }
+    ]
+  },
+  {
+    "id": 14542,
+    "title": "RC Strasbourg vs Lorient",
+    "slug": "RC-Strasbourg-vs-Lorient",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "RC Strasbourg",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/1659/image",
+      "teamB": "Lorient",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/1656/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "startTimeIST": "2026-12-06 01:15:00 IST",
+      "endTimeIST": "2026-12-06 03:35:00 IST",
+      "startTimeUTC": "2026/12/05 19:45:00 +0000",
+      "endTimeUTC": "2026/12/05 22:05:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mgpenbaejr/out/v1/ea4fb77611cc445f8ba29dbfb26d5477/cenc.mpd",
+        "key": "a8d601afbeb623579e5bba5449933436:77a1e314c568943ab9cd224bca834bba"
+      },
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7zamkc8bhn/out/v1/1e839937685d4413bae144dfd4b6b5f9/cenc.mpd",
+        "key": "c08edc47241ec2004bf83ce045293d29:e7e8be0f22b8d0f00cc190ec4dc91758"
+      },
+      {
+        "title": "beIN XTRA - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtkswns2yn/out/v1/9c348c1bc962495a9420f01ac0964a86/cenc.mpd",
+        "key": "fa5e8db5359fc7d1f15207d5de2a3ac4:78a6c0a41972dfdba2145ae0ad4bd681"
+      }
+    ]
+  },
+  {
+    "id": 14543,
+    "title": "SSC Napoli vs Lecce",
+    "slug": "SSC-Napoli-vs-Lecce",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "SSC Napoli",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2714/image",
+      "teamB": "Lecce",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2689/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "startTimeIST": "2026-12-06 01:15:00 IST",
+      "endTimeIST": "2026-12-06 03:35:00 IST",
+      "startTimeUTC": "2026/12/05 19:45:00 +0000",
+      "endTimeUTC": "2026/12/05 22:05:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9qdvceln9b/out/v1/c58f18c34a4c46409228db088f647067/cenc.mpd",
+        "key": "d4571f400722726d82fe2f3634cfe9f6:66b804a0f975b20d9893cb91dd504de1"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d2iff4btni/out/v1/4db17019b5834c86a13daa2efe99de23/cenc.mpd",
+        "key": "c6d3fbc5afc340ec7684e70410910ca7:60757571ddbd6b17d25e95aeeeba189d"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mlecyzjzhg/out/v1/312cb5388cd94f7c9c257e86819368e0/cenc.mpd",
+        "key": "1161f7f984635aacc68fe1c40f2b0844:96c94354554d3787746c2fb58dea4175"
+      },
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+        "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+      },
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      },
+      {
+        "title": "PEACOCK - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c3oteb4t1b/out/v1/a60e8865e3cc42e3bda1c09a990a2bdb/cenc.mpd",
+        "key": "ab3423fa65f4015e9ba5c4050b8b7eff:6f6764d1360329a9ce928c9300f3db51"
+      },
+      {
+        "title": "SPORT 1 CZ - AQ",
+        "type": "dash",
+        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
       }
     ]
   }
