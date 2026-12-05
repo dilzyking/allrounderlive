@@ -1,272 +1,5 @@
 [
   {
-    "id": 14505,
-    "title": "Monza vs Como",
-    "slug": "Monza-vs-Como",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Monza",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2729/image",
-      "teamB": "Como",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2704/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "startTimeIST": "2026-12-05 19:30:00 IST",
-      "endTimeIST": "2026-12-05 21:50:00 IST",
-      "startTimeUTC": "2026/12/05 14:00:00 +0000",
-      "endTimeUTC": "2026/12/05 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jwst3yl5gd/out/v1/f2b1d7559e564c2bbe593ba4450c504b/cenc.mpd",
-        "key": "68c9d08c4ade9de629d13f765778c894:339b52980d071ffc033e2ed1c664a17d"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
-        "key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      },
-      {
-        "title": "DAZN ITALIA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sktbyrcfub/out/v1/5a7cb1e2686f48ca9968377bf3edac98/cenc.mpd",
-        "key": "c5c048f00c2967b7d2bdc12ef0441993:8ae5201f07f9a6c83571fc32d674cc8a"
-      },
-      {
-        "title": "SPORT 1 CZ - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      }
-    ]
-  },
-  {
-    "id": 14506,
-    "title": "1. FC Union Berlin vs Hamburger SV",
-    "slug": "1.-FC-Union-Berlin-vs-Hamburger-SV",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "1. FC Union Berlin",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2547/image",
-      "teamB": "Hamburger SV",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2676/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTimeIST": "2026-12-05 20:00:00 IST",
-      "endTimeIST": "2026-12-05 22:20:00 IST",
-      "startTimeUTC": "2026/12/05 14:30:00 +0000",
-      "endTimeUTC": "2026/12/05 16:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tcytfo0rha/out/v1/251c364741054258a7fb90cc7f7f322e/cenc.mpd",
-        "key": "74be7394259e9ab795790353c23b80a0:77cfe0140f954613725ea67ce583f316"
-      },
-      {
-        "title": "PEACOCK - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ftw30cx1pz/out/v1/dbe269ed2f664a3caa5092ce4266ab3c/cenc.mpd",
-        "key": "3dd8623f74d78fe739233797027f7c57:af9fe5bae5eb31bebdd824697d2db38a"
-      },
-      {
-        "title": "SKY SPORT DE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uvs2xhdiej/out/v1/433bf6d117f7498bbec46459d95e4856/cenc.mpd",
-        "key": "eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da"
-      }
-    ]
-  },
-  {
-    "id": 14507,
-    "title": "Bayer 04 Leverkusen vs Borussia M'gladbach",
-    "slug": "Bayer-04-Leverkusen-vs-Borussia-M'gladbach",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Bayer 04 Leverkusen",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2681/image",
-      "teamB": "Borussia M'gladbach",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2527/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTimeIST": "2026-12-05 20:00:00 IST",
-      "endTimeIST": "2026-12-05 22:20:00 IST",
-      "startTimeUTC": "2026/12/05 14:30:00 +0000",
-      "endTimeUTC": "2026/12/05 16:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vt6hqxo7q8/out/v1/99c686b6d5f541d88d3ae11aaf245ff2/cenc.mpd",
-        "key": "7323c8bf49efe20e972bf54a0592fdce:fbcff82e23e12d72df471e9768b04881"
-      },
-      {
-        "title": "SKY SPORT DE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-        "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-      }
-    ]
-  },
-  {
-    "id": 14508,
-    "title": "FC Augsburg vs 1. FC Köln",
-    "slug": "FC-Augsburg-vs-1.-FC-Köln",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "FC Augsburg",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2600/image",
-      "teamB": "1. FC Köln",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2671/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTimeIST": "2026-12-05 20:00:00 IST",
-      "endTimeIST": "2026-12-05 22:20:00 IST",
-      "startTimeUTC": "2026/12/05 14:30:00 +0000",
-      "endTimeUTC": "2026/12/05 16:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/np2p3pgfad/out/v1/e3c8a4d71c1a44a09513f1b82effaed1/cenc.mpd",
-        "key": "40366c13cc360c049957ba328791b193:12ebcab5fb3816bf67a9c8d36ccf728a"
-      },
-      {
-        "title": "PEACOCK - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0irv60rhzl/out/v1/71414232bd474a809cfc4609a5465b0f/cenc.mpd",
-        "key": "b14bb569b83fdc39870827eda9a031c4:6320567c45942f7328cfc7bcff5eb01b"
-      },
-      {
-        "title": "SKY SPORT DE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd",
-        "key": "f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f"
-      }
-    ]
-  },
-  {
-    "id": 14509,
-    "title": "RB Leipzig vs 1. FSV Mainz 05",
-    "slug": "RB-Leipzig-vs-1.-FSV-Mainz-05",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "RB Leipzig",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/36360/image",
-      "teamB": "1. FSV Mainz 05",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2556/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTimeIST": "2026-12-05 20:00:00 IST",
-      "endTimeIST": "2026-12-05 22:20:00 IST",
-      "startTimeUTC": "2026/12/05 14:30:00 +0000",
-      "endTimeUTC": "2026/12/05 16:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtqpfnhwgm/out/v1/1c4788811ddb4e44a7ed0983d74d6e8a/cenc.mpd",
-        "key": "80d78fc967d76eed42b993ce417f83c1:c2481349157e44efb54d3cf409855a4b"
-      },
-      {
-        "title": "PEACOCK - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w7t5cub6o9/out/v1/3220eb45bdb34b1e907d32677b5f5412/cenc.mpd",
-        "key": "17320ded9e99c85e4a2db3754effc6c9:9c985ae7e2e99b77b148ca6c26fb3e31"
-      },
-      {
-        "title": "SKY SPORT DE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd",
-        "key": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e"
-      }
-    ]
-  },
-  {
-    "id": 14510,
-    "title": "SC Freiburg vs TSG Hoffenheim",
-    "slug": "SC-Freiburg-vs-TSG-Hoffenheim",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "SC Freiburg",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2538/image",
-      "teamB": "TSG Hoffenheim",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2569/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTimeIST": "2026-12-05 20:00:00 IST",
-      "endTimeIST": "2026-12-05 22:20:00 IST",
-      "startTimeUTC": "2026/12/05 14:30:00 +0000",
-      "endTimeUTC": "2026/12/05 16:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttwokh61j9/out/v1/fe4d484461d0423cbe6218f01613620f/cenc.mpd",
-        "key": "d3163dd3cdab3068fc321e84785352e0:0a9fa03c5f7556428c3c8c3ed980d063"
-      },
-      {
-        "title": "PEACOCK - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/olorglirkp/out/v1/ad21dcce029840caaf361265e6f7fa09/cenc.mpd",
-        "key": "1ae99d0e99c9624e5061ab0ed45c5fab:c3feef37aedddcb88c3656dbfe6e6fb6"
-      },
-      {
-        "title": "SKY SPORT DE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd",
-        "key": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966"
-      }
-    ]
-  },
-  {
-    "id": 14512,
-    "title": "Al-Riyadh vs Al-Hazem",
-    "slug": "Al-Riyadh-vs-Al-Hazem",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Al-Riyadh",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/168088/image",
-      "teamB": "Al-Hazem",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/168086/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTimeIST": "2026-12-05 20:10:00 IST",
-      "endTimeIST": "2026-12-05 22:30:00 IST",
-      "startTimeUTC": "2026/12/05 14:40:00 +0000",
-      "endTimeUTC": "2026/12/05 17:00:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 14513,
     "title": "Aston Villa vs Crystal Palace",
     "slug": "Aston-Villa-vs-Crystal-Palace",
@@ -286,6 +19,12 @@
       "endTimeUTC": "2026/12/05 17:20:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "PEACOCK - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bznbkvomgj/out/v1/dab1d67aecaa4bdea44b718335b48817/cenc.mpd",
+        "key": "3919ff2f1a673a9cc3714e0e0bb50068:fe183174f70369e8b94ffc08693e0cb0"
+      },
       {
         "title": "FUBO SPORTS - AQ",
         "type": "dash",
@@ -321,38 +60,10 @@
         "key": "116f74dc6f728b3d34f5a4da44b16a27:f7bc9541f7405fa3d17dde7d4d6233fb"
       },
       {
-        "title": "NOVA SPORTS - AQ",
+        "title": "SKY SPORT PL - AQ",
         "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      }
-    ]
-  },
-  {
-    "id": 14515,
-    "title": "Cardiff City vs Lincoln City",
-    "slug": "Cardiff-City-vs-Lincoln-City",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Cardiff City",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/61/image",
-      "teamB": "Lincoln City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/92/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-05 20:30:00 IST",
-      "endTimeIST": "2026-12-05 22:50:00 IST",
-      "startTimeUTC": "2026/12/05 15:00:00 +0000",
-      "endTimeUTC": "2026/12/05 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oln41tn1gj/out/v1/1247ce6ac92b4ee3be02e7082954348a/cenc.mpd",
+        "key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
       }
     ]
   },
@@ -377,10 +88,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/buvsjfuyeh/out/v1/226bd489b70d469ba4a2104347fd6388/cenc.mpd",
+        "key": "7602085b5c5439d2c2d8bdd474c28bd3:2d0fbe33ea2dfa9c1c20e78449332920"
       }
     ]
   },
@@ -405,38 +116,16 @@
     },
     "dashStreams": [
       {
+        "title": "PEACOCK - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fv8rw7yfhu/out/v1/6de5f75438094ec6b897ae2351579d67/cenc.mpd",
+        "key": "648a3ad1e04592f45593c69540a2f8bb:2ff0e48be60b83f0c4204040deb9f6ff"
+      },
+      {
         "title": "FUBO SPORTS - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vppkquhod6/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd",
         "key": "fa4d3daad027f8afc742d66c85679e62:317faff3722c84ea756ce22f0fb4b01b"
-      }
-    ]
-  },
-  {
-    "id": 14518,
-    "title": "Manchester United vs Coventry City",
-    "slug": "Manchester-United-vs-Coventry-City",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Manchester United",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/35/image",
-      "teamB": "Coventry City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/11/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-05 20:30:00 IST",
-      "endTimeIST": "2026-12-05 22:50:00 IST",
-      "startTimeUTC": "2026/12/05 15:00:00 +0000",
-      "endTimeUTC": "2026/12/05 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
       }
     ]
   },
@@ -461,10 +150,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1oui4okdov/out/v1/314a74451a4f4043bdf588804f83d783/cenc.mpd",
+        "key": "0ebbbfd813d415410c026bdaffd36129:23a1457b65a3279c6a9d83f00fd76756"
       }
     ]
   },
@@ -487,14 +176,7 @@
       "startTimeUTC": "2026/12/05 15:00:00 +0000",
       "endTimeUTC": "2026/12/05 17:20:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 14521,
@@ -516,6 +198,12 @@
       "endTimeUTC": "2026/12/05 17:20:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0w7mforw9l/out/v1/c8d919bfe13243fa926d1111df2fd8c7/cenc.mpd",
+        "key": "6405bc128fc03ebd29bb4f64fc3ecb13:d98aa4da78a8ca637f9729c58e8d9f5a"
+      },
       {
         "title": "beIN ENGLISH - AQ",
         "type": "dash",
@@ -545,10 +233,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hsunalrl53/out/v1/4aae6eb34447496494d8332dad74ad5f/cenc.mpd",
+        "key": "d76be8e0de1ccd27f163e628abb34b07:aa1ecea2702489b8c59d3e6e4a091295"
       }
     ]
   },
@@ -557,7 +245,7 @@
     "title": "CE Sabadell vs Eibar",
     "slug": "CE-Sabadell-vs-Eibar",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -585,7 +273,7 @@
     "title": "Rayo Vallecano vs Levante UD",
     "slug": "Rayo-Vallecano-vs-Levante-UD",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -601,6 +289,12 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b8kewgnsj0/out/v1/45b2d5dac7894765baaa2ceaa872a010/cenc.mpd",
+        "key": "03883a99174f7f407d48cc9464929721:9df2eb15ad5efdfd846323d4eb7d3528"
+      },
+      {
         "title": "beIN ENGLISH - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
@@ -613,7 +307,7 @@
     "title": "CD Nacional vs Benfica",
     "slug": "CD-Nacional-vs-Benfica",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -629,16 +323,16 @@
     },
     "dashStreams": [
       {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qliqgf2krl/out/v1/ac20b8713f634afdab61a6d93b0821d3/cenc.mpd",
+        "key": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
+      },
+      {
         "title": "D SPORTS - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
         "key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
       }
     ]
   },
@@ -647,7 +341,7 @@
     "title": "Willem II Tilburg vs Feyenoord",
     "slug": "Willem-II-Tilburg-vs-Feyenoord",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -667,12 +361,6 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
         "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-      },
-      {
-        "title": "NOVA SPORTS - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
       }
     ]
   },
@@ -681,7 +369,7 @@
     "title": "Başakşehir FK vs Fenerbahçe",
     "slug": "Başakşehir-FK-vs-Fenerbahçe",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -695,14 +383,21 @@
       "startTimeUTC": "2026/12/05 16:00:00 +0000",
       "endTimeUTC": "2026/12/05 18:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+      }
+    ]
   },
   {
     "id": 14529,
     "title": "LOSC Lille vs AJ Auxerre",
     "slug": "LOSC-Lille-vs-AJ-Auxerre",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -716,7 +411,48 @@
       "startTimeUTC": "2026/12/05 16:15:00 +0000",
       "endTimeUTC": "2026/12/05 18:35:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+      }
+    ]
+  },
+  {
+    "id": 14518,
+    "title": "Manchester United vs Coventry City",
+    "slug": "Manchester-United-vs-Coventry-City",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Manchester United",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/35/image",
+      "teamB": "Coventry City",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/11/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "startTimeIST": "2026-12-05 22:05:24 IST",
+      "endTimeIST": "2026-12-06 00:30:36 IST",
+      "startTimeUTC": "2026/12/05 16:35:24 +0000",
+      "endTimeUTC": "2026/12/05 19:00:36 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "PEACOCK - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/imrqqctlqg/out/v1/a98ed68176e84953a0b557ad1da293a8/cenc.mpd",
+        "key": "821d9f67965b36b2cdd155b93a437aa5:dd691eaa2303c32645f49233fec00fdc"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gdnzqqqr7f/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
+        "key": "c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab"
+      }
+    ]
   },
   {
     "id": 14530,
@@ -737,7 +473,20 @@
       "startTimeUTC": "2026/12/05 17:00:00 +0000",
       "endTimeUTC": "2026/12/05 19:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      },
+      {
+        "title": "SPORT 1 CZ - AQ",
+        "type": "dash",
+        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      }
+    ]
   },
   {
     "id": 14531,
