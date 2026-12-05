@@ -175,7 +175,14 @@
       "startTimeUTC": "2026/12/05 19:45:00 +0000",
       "endTimeUTC": "2026/12/05 22:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bg5xk7hwsz/out/v1/d8538d222e1e4731b347073bc5d964ff/cenc.mpd",
+        "key": "ad21a62014f8cbafbc6c2ccb59cd83d9:eaaa0a4fee12abd0529fe6721a374ff4"
+      }
+    ]
   },
   {
     "id": 14541,
@@ -196,7 +203,14 @@
       "startTimeUTC": "2026/12/05 19:45:00 +0000",
       "endTimeUTC": "2026/12/05 22:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c01kahdu2z/out/v1/c410858258a94b4f965bfa67e449f831/cenc.mpd",
+        "key": "87ba923b22d611cad4d9be604cc0b565:f2d9b3c687bbe78401ef670b6ac9a70b"
+      }
+    ]
   },
   {
     "id": 14542,
