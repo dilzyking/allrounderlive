@@ -1,39 +1,5 @@
 [
   {
-    "id": 14529,
-    "title": "LOSC Lille vs AJ Auxerre",
-    "slug": "LOSC-Lille-vs-AJ-Auxerre",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "LOSC Lille",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1643/image",
-      "teamB": "AJ Auxerre",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1646/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTimeIST": "2026-12-05 21:45:00 IST",
-      "endTimeIST": "2026-12-06 00:05:00 IST",
-      "startTimeUTC": "2026/12/05 16:15:00 +0000",
-      "endTimeUTC": "2026/12/05 18:35:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/90i3ekxfdk/out/v1/c5bfe28767de4782bc896205c2c272ad/cenc.mpd",
-        "key": "eeb1c14748b60aa7ffac61e2ffb3b02c:f0981decfd1716e294d298cdd82ad2cb"
-      },
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-      }
-    ]
-  },
-  {
     "id": 14518,
     "title": "Manchester United vs Coventry City",
     "slug": "Manchester-United-vs-Coventry-City",
