@@ -1,246 +1,5 @@
 [
   {
-    "id": 14513,
-    "title": "Aston Villa vs Crystal Palace",
-    "slug": "Aston-Villa-vs-Crystal-Palace",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Aston Villa",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/40/image",
-      "teamB": "Crystal Palace",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-05 20:30:00 IST",
-      "endTimeIST": "2026-12-05 22:50:00 IST",
-      "startTimeUTC": "2026/12/05 15:00:00 +0000",
-      "endTimeUTC": "2026/12/05 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PEACOCK - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bznbkvomgj/out/v1/dab1d67aecaa4bdea44b718335b48817/cenc.mpd",
-        "key": "3919ff2f1a673a9cc3714e0e0bb50068:fe183174f70369e8b94ffc08693e0cb0"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/urhcy6qnmg/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd",
-        "key": "86fd4845e85db0a784fce592a8a1c5f8:1c58af7e8283677e6259ec25cb69e8c3"
-      }
-    ]
-  },
-  {
-    "id": 14514,
-    "title": "Bournemouth vs Hull City",
-    "slug": "Bournemouth-vs-Hull-City",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Bournemouth",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/60/image",
-      "teamB": "Hull City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/96/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-05 20:30:00 IST",
-      "endTimeIST": "2026-12-05 22:50:00 IST",
-      "startTimeUTC": "2026/12/05 15:00:00 +0000",
-      "endTimeUTC": "2026/12/05 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ruacvqhznf/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd",
-        "key": "116f74dc6f728b3d34f5a4da44b16a27:f7bc9541f7405fa3d17dde7d4d6233fb"
-      },
-      {
-        "title": "SKY SPORT PL - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oln41tn1gj/out/v1/1247ce6ac92b4ee3be02e7082954348a/cenc.mpd",
-        "key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
-      }
-    ]
-  },
-  {
-    "id": 14516,
-    "title": "Charlton Athletic vs Birmingham City",
-    "slug": "Charlton-Athletic-vs-Birmingham-City",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Charlton Athletic",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/47/image",
-      "teamB": "Birmingham City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/9/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-05 20:30:00 IST",
-      "endTimeIST": "2026-12-05 22:50:00 IST",
-      "startTimeUTC": "2026/12/05 15:00:00 +0000",
-      "endTimeUTC": "2026/12/05 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/buvsjfuyeh/out/v1/226bd489b70d469ba4a2104347fd6388/cenc.mpd",
-        "key": "7602085b5c5439d2c2d8bdd474c28bd3:2d0fbe33ea2dfa9c1c20e78449332920"
-      }
-    ]
-  },
-  {
-    "id": 14517,
-    "title": "Leeds United vs Ipswich Town",
-    "slug": "Leeds-United-vs-Ipswich-Town",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Leeds United",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34/image",
-      "teamB": "Ipswich Town",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/32/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-05 20:30:00 IST",
-      "endTimeIST": "2026-12-05 22:50:00 IST",
-      "startTimeUTC": "2026/12/05 15:00:00 +0000",
-      "endTimeUTC": "2026/12/05 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PEACOCK - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fv8rw7yfhu/out/v1/6de5f75438094ec6b897ae2351579d67/cenc.mpd",
-        "key": "648a3ad1e04592f45593c69540a2f8bb:2ff0e48be60b83f0c4204040deb9f6ff"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vppkquhod6/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd",
-        "key": "fa4d3daad027f8afc742d66c85679e62:317faff3722c84ea756ce22f0fb4b01b"
-      }
-    ]
-  },
-  {
-    "id": 14519,
-    "title": "Norwich City vs Wrexham",
-    "slug": "Norwich-City-vs-Wrexham",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Norwich City",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/263/image",
-      "teamB": "Wrexham",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/64/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-05 20:30:00 IST",
-      "endTimeIST": "2026-12-05 22:50:00 IST",
-      "startTimeUTC": "2026/12/05 15:00:00 +0000",
-      "endTimeUTC": "2026/12/05 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1oui4okdov/out/v1/314a74451a4f4043bdf588804f83d783/cenc.mpd",
-        "key": "0ebbbfd813d415410c026bdaffd36129:23a1457b65a3279c6a9d83f00fd76756"
-      }
-    ]
-  },
-  {
-    "id": 14520,
-    "title": "Portsmouth vs West Bromwich Albion",
-    "slug": "Portsmouth-vs-West-Bromwich-Albion",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Portsmouth",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2/image",
-      "teamB": "West Bromwich Albion",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/8/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-05 20:30:00 IST",
-      "endTimeIST": "2026-12-05 22:50:00 IST",
-      "startTimeUTC": "2026/12/05 15:00:00 +0000",
-      "endTimeUTC": "2026/12/05 17:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14521,
-    "title": "Stoke City vs Queens Park Rangers",
-    "slug": "Stoke-City-vs-Queens-Park-Rangers",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Stoke City",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/29/image",
-      "teamB": "Queens Park Rangers",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-05 20:30:00 IST",
-      "endTimeIST": "2026-12-05 22:50:00 IST",
-      "startTimeUTC": "2026/12/05 15:00:00 +0000",
-      "endTimeUTC": "2026/12/05 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0w7mforw9l/out/v1/c8d919bfe13243fa926d1111df2fd8c7/cenc.mpd",
-        "key": "6405bc128fc03ebd29bb4f64fc3ecb13:d98aa4da78a8ca637f9729c58e8d9f5a"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-        "key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
-      }
-    ]
-  },
-  {
-    "id": 14522,
-    "title": "Wolverhampton vs Southampton",
-    "slug": "Wolverhampton-vs-Southampton",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Wolverhampton",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3/image",
-      "teamB": "Southampton",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/45/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-05 20:30:00 IST",
-      "endTimeIST": "2026-12-05 22:50:00 IST",
-      "startTimeUTC": "2026/12/05 15:00:00 +0000",
-      "endTimeUTC": "2026/12/05 17:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hsunalrl53/out/v1/4aae6eb34447496494d8332dad74ad5f/cenc.mpd",
-        "key": "d76be8e0de1ccd27f163e628abb34b07:aa1ecea2702489b8c59d3e6e4a091295"
-      }
-    ]
-  },
-  {
     "id": 14523,
     "title": "CE Sabadell vs Eibar",
     "slug": "CE-Sabadell-vs-Eibar",
@@ -413,6 +172,12 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/90i3ekxfdk/out/v1/c5bfe28767de4782bc896205c2c272ad/cenc.mpd",
+        "key": "eeb1c14748b60aa7ffac61e2ffb3b02c:f0981decfd1716e294d298cdd82ad2cb"
+      },
+      {
         "title": "beIN SPORTS - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
@@ -451,6 +216,12 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gdnzqqqr7f/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
         "key": "c7593e2a78e379030973d6199724c6bf:32e4ccddcf01812668eca075f7cc2aab"
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live01-cn-ali.kdptepw.cn/live/57112606_tsc.m3u8",
+        "key": null
       }
     ]
   },
@@ -459,7 +230,7 @@
     "title": "Frosinone vs Inter",
     "slug": "Frosinone-vs-Inter",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -475,10 +246,34 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d33rymgffs/out/v1/7b2771da8a0c4f05b36e0f2e3b4cebf8/cenc.mpd",
+        "key": "88c1a3572ae99aed554c973765a48093:b4deef2494b80020b15af5ac9bf71ddd"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fwrkejdaud/out/v1/cb228103be1e473d94c37fa2f0b31c7b/cenc.mpd",
+        "key": "fa2249af1fd039a123b390952a867a91:b6da2e1d3cd4ba40833bc670da395a66"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+        "key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
+      },
+      {
         "title": "beIN ENGLISH - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
         "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      },
+      {
+        "title": "PEACOCK - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z3omrl5r1g/out/v1/aae7d65944a0463cb9b91f30361f79ef/cenc.mpd",
+        "key": "3b9033c7792d2f71473298c59aea7772:64467c90aca00599a7bbf31ec0f8f745"
       },
       {
         "title": "SPORT 1 CZ - AQ",
@@ -507,7 +302,14 @@
       "startTimeUTC": "2026/12/05 17:30:00 +0000",
       "endTimeUTC": "2026/12/05 19:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "SKY TOP EVENT - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+        "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+      }
+    ]
   },
   {
     "id": 14532,
@@ -528,7 +330,14 @@
       "startTimeUTC": "2026/12/05 17:30:00 +0000",
       "endTimeUTC": "2026/12/05 19:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "LaLiga Hypermotion",
+        "type": "dash",
+        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+      }
+    ]
   },
   {
     "id": 14533,
@@ -549,7 +358,20 @@
       "startTimeUTC": "2026/12/05 17:30:00 +0000",
       "endTimeUTC": "2026/12/05 19:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "SKY SPORT PL - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yd0huk04ob/out/v1/bc2ed690e3134c4c82a7c51b7174b5ae/cenc.mpd",
+        "key": "09d34ac8d64803c1f8b1bddada99d638:752ab3efc7eb3601c8d3c6b5a89ffa39"
+      },
+      {
+        "title": "SKY SPORTS EPL",
+        "type": "hls",
+        "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
+        "key": null
+      }
+    ]
   },
   {
     "id": 14534,
@@ -570,7 +392,14 @@
       "startTimeUTC": "2026/12/05 17:30:00 +0000",
       "endTimeUTC": "2026/12/05 19:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+      }
+    ]
   },
   {
     "id": 14535,
