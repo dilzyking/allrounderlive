@@ -1,153 +1,5 @@
 [
   {
-    "id": 14531,
-    "title": "Eintracht Frankfurt vs SV Werder Bremen",
-    "slug": "Eintracht-Frankfurt-vs-SV-Werder-Bremen",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Eintracht Frankfurt",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2674/image",
-      "teamB": "SV Werder Bremen",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2534/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTimeIST": "2026-12-05 23:00:00 IST",
-      "endTimeIST": "2026-12-06 01:20:00 IST",
-      "startTimeUTC": "2026/12/05 17:30:00 +0000",
-      "endTimeUTC": "2026/12/05 19:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/st6ab2wext/out/v1/9f3250f71df44c5d9f6c25a570a4bf0a/cenc.mpd",
-        "key": "20e1ebc18705b9d153f5140af1369f84:e571256e853c6ba8c6523660dfd8f3a7"
-      },
-      {
-        "title": "SKY TOP EVENT - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-        "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-      },
-      {
-        "title": "PEACOCK - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wqg8g6jcgw/out/v1/fc628e39e05e48e7b3f5731f0a92693c/cenc.mpd",
-        "key": "6a886a4d0dfdc79b45473ae44c04cfda:f266a4e379dfae9bab14dbb5fbbf51ff"
-      }
-    ]
-  },
-  {
-    "id": 14532,
-    "title": "FC Andorra vs Real Oviedo",
-    "slug": "FC-Andorra-vs-Real-Oviedo",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "FC Andorra",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/324871/image",
-      "teamB": "Real Oviedo",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2851/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "startTimeIST": "2026-12-05 23:00:00 IST",
-      "endTimeIST": "2026-12-06 01:20:00 IST",
-      "startTimeUTC": "2026/12/05 17:30:00 +0000",
-      "endTimeUTC": "2026/12/05 19:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "LaLiga Hypermotion",
-        "type": "dash",
-        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-      }
-    ]
-  },
-  {
-    "id": 14533,
-    "title": "Nottingham Forest vs Brighton & Hove Albion",
-    "slug": "Nottingham-Forest-vs-Brighton-&-Hove-Albion",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Nottingham Forest",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/14/image",
-      "teamB": "Brighton & Hove Albion",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/30/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-05 23:00:00 IST",
-      "endTimeIST": "2026-12-06 01:20:00 IST",
-      "startTimeUTC": "2026/12/05 17:30:00 +0000",
-      "endTimeUTC": "2026/12/05 19:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/omjljd4lqh/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
-        "key": "ce4084f660b18c2cd8fb2465843a0ef0:0db3bcba1c39453c732fa2c82261a906"
-      },
-      {
-        "title": "SKY SPORT PL - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-        "key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
-      },
-      {
-        "title": "SKY SPORTS EPL",
-        "type": "hls",
-        "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 14534,
-    "title": "Villarreal vs Real Sociedad",
-    "slug": "Villarreal-vs-Real-Sociedad",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Villarreal",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2819/image",
-      "teamB": "Real Sociedad",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2824/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "startTimeIST": "2026-12-05 23:00:00 IST",
-      "endTimeIST": "2026-12-06 01:20:00 IST",
-      "startTimeUTC": "2026/12/05 17:30:00 +0000",
-      "endTimeUTC": "2026/12/05 19:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yxokkf99nw/out/v1/be5678b32e2b470196740ea9926e6cc2/cenc.mpd",
-        "key": "726dd7c33bc958cf5c959549327b9cec:ca9988ad7db4078ab7df8871ff8a5440"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-      },
-      {
-        "title": "FANCODE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-        "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-      }
-    ]
-  },
-  {
     "id": 14535,
     "title": "Sparta Rotterdam vs NEC Nijmegen",
     "slug": "Sparta-Rotterdam-vs-NEC-Nijmegen",
@@ -187,7 +39,14 @@
       "startTimeUTC": "2026/12/05 18:00:00 +0000",
       "endTimeUTC": "2026/12/05 20:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
+        "key": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
+      }
+    ]
   },
   {
     "id": 14537,
@@ -228,7 +87,7 @@
     "title": "Hannover 96 vs Hertha BSC",
     "slug": "Hannover-96-vs-Hertha-BSC",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -426,7 +285,20 @@
       "startTimeUTC": "2026/12/05 20:00:00 +0000",
       "endTimeUTC": "2026/12/05 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "SKY SPORT PL - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yd0huk04ob/out/v1/bc2ed690e3134c4c82a7c51b7174b5ae/cenc.mpd",
+        "key": "09d34ac8d64803c1f8b1bddada99d638:752ab3efc7eb3601c8d3c6b5a89ffa39"
+      },
+      {
+        "title": "SKY SPORTS EPL",
+        "type": "hls",
+        "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
+        "key": null
+      }
+    ]
   },
   {
     "id": 14545,
@@ -447,7 +319,14 @@
       "startTimeUTC": "2026/12/05 20:00:00 +0000",
       "endTimeUTC": "2026/12/05 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "LaLiga Hypermotion",
+        "type": "dash",
+        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+      }
+    ]
   },
   {
     "id": 14546,
@@ -468,7 +347,26 @@
       "startTimeUTC": "2026/12/05 20:00:00 +0000",
       "endTimeUTC": "2026/12/05 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+      },
+      {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+      },
+      {
+        "title": "CazéTV BR - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?",
+        "key": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4"
+      }
+    ]
   },
   {
     "id": 14547,
