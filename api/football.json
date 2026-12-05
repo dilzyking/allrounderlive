@@ -25,7 +25,7 @@
     "title": "1. FC Kaiserslautern vs SpVgg Greuther Fürth",
     "slug": "1.-FC-Kaiserslautern-vs-SpVgg-Greuther-Fürth",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -53,7 +53,7 @@
     "title": "1. FC Nürnberg vs VfL Bochum 1848",
     "slug": "1.-FC-Nürnberg-vs-VfL-Bochum-1848",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -81,7 +81,7 @@
     "title": "Karlsruher SC vs Holstein Kiel",
     "slug": "Karlsruher-SC-vs-Holstein-Kiel",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -144,7 +144,14 @@
       "startTimeUTC": "2026/12/05 12:30:00 +0000",
       "endTimeUTC": "2026/12/05 14:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+        "key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
+      }
+    ]
   },
   {
     "id": 14498,
@@ -165,7 +172,14 @@
       "startTimeUTC": "2026/12/05 12:30:00 +0000",
       "endTimeUTC": "2026/12/05 14:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 14499,
@@ -186,7 +200,26 @@
       "startTimeUTC": "2026/12/05 12:30:00 +0000",
       "endTimeUTC": "2026/12/05 14:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+      },
+      {
+        "title": "SKY SPORT PL - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yd0huk04ob/out/v1/bc2ed690e3134c4c82a7c51b7174b5ae/cenc.mpd",
+        "key": "09d34ac8d64803c1f8b1bddada99d638:752ab3efc7eb3601c8d3c6b5a89ffa39"
+      },
+      {
+        "title": "SKY SPORTS EPL",
+        "type": "hls",
+        "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
+        "key": null
+      }
+    ]
   },
   {
     "id": 14500,
@@ -207,7 +240,14 @@
       "startTimeUTC": "2026/12/05 12:30:00 +0000",
       "endTimeUTC": "2026/12/05 14:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 14501,
@@ -228,7 +268,14 @@
       "startTimeUTC": "2026/12/05 12:30:00 +0000",
       "endTimeUTC": "2026/12/05 14:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 14502,
