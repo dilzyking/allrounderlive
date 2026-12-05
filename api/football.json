@@ -299,14 +299,7 @@
       "startTimeUTC": "2026/12/05 13:00:00 +0000",
       "endTimeUTC": "2026/12/05 15:20:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 14503,
@@ -328,6 +321,12 @@
       "endTimeUTC": "2026/12/05 15:20:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gsmu73qbzm/out/v1/13d0eb90ee814abea59ca0cf58ead923/cenc.mpd",
+        "key": "c7585ce6f875a280fdbf422ba91e7f7d:71d223ca0c1137654b656afab94757fd"
+      },
       {
         "title": "beIN ENGLISH - AQ",
         "type": "dash",
