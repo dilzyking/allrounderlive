@@ -221,7 +221,7 @@
     "title": "Stade Rennais vs Stade Brestois",
     "slug": "Stade-Rennais-vs-Stade-Brestois",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -236,6 +236,12 @@
       "endTimeUTC": "2026/12/06 18:35:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7ljiksbcdj/out/v1/c1260fe4cb034016aba75db097da6a39/cenc.mpd",
+        "key": "678a395890862bd519ca8cc10df7795e:37756f469cc3f1f9af888ed1055f5eca"
+      },
       {
         "title": "LIGUE1+ - AQ",
         "type": "dash",
