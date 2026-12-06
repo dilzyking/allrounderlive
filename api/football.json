@@ -1,91 +1,5 @@
 [
   {
-    "id": 14590,
-    "title": "Atlético Madrid vs Real Betis",
-    "slug": "Atlético-Madrid-vs-Real-Betis",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Atlético Madrid",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2836/image",
-      "teamB": "Real Betis",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2816/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "startTimeIST": "2026-12-07 01:30:00 IST",
-      "endTimeIST": "2026-12-07 03:50:00 IST",
-      "startTimeUTC": "2026/12/06 20:00:00 +0000",
-      "endTimeUTC": "2026/12/06 22:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r4tho541y6/out/v1/4f5711d329424dfa85b0193eda234fa3/cenc.mpd",
-        "key": "88d9e2b756abcdfaf74665d55ae3cb7c:03a0e43ee8b4db91f226e750ddf5b1dc"
-      },
-      {
-        "title": "PREMIER SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-        "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-      },
-      {
-        "title": "FANCODE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-        "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-      },
-      {
-        "title": "ESPN DEPORTES - AQ",
-        "type": "dash",
-        "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-        "key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-      },
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://live01-cn-ali.kdptepw.cn/live/05460957_tsc.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 14591,
-    "title": "Girona FC vs Real Valladolid",
-    "slug": "Girona-FC-vs-Real-Valladolid",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Girona FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/24264/image",
-      "teamB": "Real Valladolid",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2831/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "startTimeIST": "2026-12-07 01:30:00 IST",
-      "endTimeIST": "2026-12-07 03:50:00 IST",
-      "startTimeUTC": "2026/12/06 20:00:00 +0000",
-      "endTimeUTC": "2026/12/06 22:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "dash",
-        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-      }
-    ]
-  },
-  {
     "id": 14592,
     "title": "Famalicão vs Académico Viseu FC",
     "slug": "Famalicão-vs-Académico-Viseu-FC",
@@ -591,6 +505,92 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
         "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+      }
+    ]
+  },
+  {
+    "id": 14590,
+    "title": "Atlético Madrid vs Real Betis",
+    "slug": "Atlético-Madrid-vs-Real-Betis",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Atlético Madrid",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2836/image",
+      "teamB": "Real Betis",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2816/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "startTimeIST": "2026-12-07 01:30:00 IST",
+      "endTimeIST": "2026-12-07 03:50:00 IST",
+      "startTimeUTC": "2026/12/06 20:00:00 +0000",
+      "endTimeUTC": "2026/12/06 22:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r4tho541y6/out/v1/4f5711d329424dfa85b0193eda234fa3/cenc.mpd",
+        "key": "88d9e2b756abcdfaf74665d55ae3cb7c:03a0e43ee8b4db91f226e750ddf5b1dc"
+      },
+      {
+        "title": "PREMIER SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+        "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+      },
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+      },
+      {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+        "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+      },
+      {
+        "title": "ESPN DEPORTES - AQ",
+        "type": "dash",
+        "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+        "key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live01-cn-ali.kdptepw.cn/live/05460957_tsc.m3u8",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 14591,
+    "title": "Girona FC vs Real Valladolid",
+    "slug": "Girona-FC-vs-Real-Valladolid",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Girona FC",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/24264/image",
+      "teamB": "Real Valladolid",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2831/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "startTimeIST": "2026-12-07 01:30:00 IST",
+      "endTimeIST": "2026-12-07 03:50:00 IST",
+      "startTimeUTC": "2026/12/06 20:00:00 +0000",
+      "endTimeUTC": "2026/12/06 22:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "dash",
+        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
       }
     ]
   }
