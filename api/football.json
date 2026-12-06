@@ -1,89 +1,5 @@
 [
   {
-    "id": 14560,
-    "title": "Darmstadt 98 vs Eintracht Braunschweig",
-    "slug": "Darmstadt-98-vs-Eintracht-Braunschweig",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Darmstadt 98",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2576/image",
-      "teamB": "Eintracht Braunschweig",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2557/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "startTimeIST": "2026-12-06 18:00:00 IST",
-      "endTimeIST": "2026-12-06 20:20:00 IST",
-      "startTimeUTC": "2026/12/06 12:30:00 +0000",
-      "endTimeUTC": "2026/12/06 14:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SKY BUNDESLIGA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd",
-        "key": "f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f"
-      }
-    ]
-  },
-  {
-    "id": 14561,
-    "title": "FC St. Pauli vs 1. FC Heidenheim",
-    "slug": "FC-St.-Pauli-vs-1.-FC-Heidenheim",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "FC St. Pauli",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2526/image",
-      "teamB": "1. FC Heidenheim",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/5885/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "startTimeIST": "2026-12-06 18:00:00 IST",
-      "endTimeIST": "2026-12-06 20:20:00 IST",
-      "startTimeUTC": "2026/12/06 12:30:00 +0000",
-      "endTimeUTC": "2026/12/06 14:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SKY BUNDESLIGA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd",
-        "key": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e"
-      }
-    ]
-  },
-  {
-    "id": 14562,
-    "title": "VfL Wolfsburg vs 1. FC Magdeburg",
-    "slug": "VfL-Wolfsburg-vs-1.-FC-Magdeburg",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "VfL Wolfsburg",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2524/image",
-      "teamB": "1. FC Magdeburg",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2591/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "startTimeIST": "2026-12-06 18:00:00 IST",
-      "endTimeIST": "2026-12-06 20:20:00 IST",
-      "startTimeUTC": "2026/12/06 12:30:00 +0000",
-      "endTimeUTC": "2026/12/06 14:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SKY BUNDESLIGA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd",
-        "key": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966"
-      }
-    ]
-  },
-  {
     "id": 14563,
     "title": "Beşiktaş JK vs Samsunspor",
     "slug": "Beşiktaş-JK-vs-Samsunspor",
@@ -396,7 +312,7 @@
     "title": "FC Schalke 04 vs Borussia Dortmund",
     "slug": "FC-Schalke-04-vs-Borussia-Dortmund",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
