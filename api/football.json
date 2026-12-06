@@ -1,63 +1,5 @@
 [
   {
-    "id": 14558,
-    "title": "Genoa vs Torino",
-    "slug": "Genoa-vs-Torino",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Genoa",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2713/image",
-      "teamB": "Torino",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2696/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "startTimeIST": "2026-12-06 17:00:00 IST",
-      "endTimeIST": "2026-12-06 19:20:00 IST",
-      "startTimeUTC": "2026/12/06 11:30:00 +0000",
-      "endTimeUTC": "2026/12/06 13:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wauudnkgdx/out/v1/2a7646b0c5d34739b4eb22f99d2f3bae/cenc.mpd",
-        "key": "118da6b28302b24615bbadf868bc6228:9ddc76b13b9c29e0a9448d825de957f0"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0vsaega2q3/out/v1/be07786e99bf4ed08e5a21767adf5bb1/cenc.mpd",
-        "key": "7509fbf865626eeed468f02b005c5fc9:94e23931fb0a76aa8cc26f835ae9ddba"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
-        "key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      },
-      {
-        "title": "DAZN ITALIA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f1lyky0mbd/out/v1/ea07434f3607479fa7ffbea60c642497/cenc.mpd",
-        "key": "9d3a11e0dc1c1f0ae63b96146afd75fb:04437097902ce6f1460f6338d39e5968"
-      },
-      {
-        "title": "SPORT 1 CZ - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      }
-    ]
-  },
-  {
     "id": 14559,
     "title": "Burnley vs Preston North End",
     "slug": "Burnley-vs-Preston-North-End",
@@ -226,27 +168,6 @@
     ]
   },
   {
-    "id": 14565,
-    "title": "Gençlerbirliği vs Eyüpspor",
-    "slug": "Gençlerbirliği-vs-Eyüpspor",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Gençlerbirliği",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/7802/image",
-      "teamB": "Eyüpspor",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/7040/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "startTimeIST": "2026-12-06 18:30:00 IST",
-      "endTimeIST": "2026-12-06 20:50:00 IST",
-      "startTimeUTC": "2026/12/06 13:00:00 +0000",
-      "endTimeUTC": "2026/12/06 15:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 14566,
     "title": "Osasuna vs Elche",
     "slug": "Osasuna-vs-Elche",
@@ -325,27 +246,6 @@
         "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
       }
     ]
-  },
-  {
-    "id": 14568,
-    "title": "Go Ahead Eagles vs FC Twente",
-    "slug": "Go-Ahead-Eagles-vs-FC-Twente",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Go Ahead Eagles",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2979/image",
-      "teamB": "FC Twente",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2955/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "startTimeIST": "2026-12-06 19:00:00 IST",
-      "endTimeIST": "2026-12-06 21:20:00 IST",
-      "startTimeUTC": "2026/12/06 13:30:00 +0000",
-      "endTimeUTC": "2026/12/06 15:50:00 +0000"
-    },
-    "dashStreams": []
   },
   {
     "id": 14569,
