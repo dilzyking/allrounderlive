@@ -1,45 +1,5 @@
 [
   {
-    "id": 14580,
-    "title": "Stade Rennais vs Stade Brestois",
-    "slug": "Stade-Rennais-vs-Stade-Brestois",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Stade Rennais",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1658/image",
-      "teamB": "Stade Brestois",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1715/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTimeIST": "2026-12-06 21:45:00 IST",
-      "endTimeIST": "2026-12-07 00:05:00 IST",
-      "startTimeUTC": "2026/12/06 16:15:00 +0000",
-      "endTimeUTC": "2026/12/06 18:35:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7ljiksbcdj/out/v1/c1260fe4cb034016aba75db097da6a39/cenc.mpd",
-        "key": "678a395890862bd519ca8cc10df7795e:37756f469cc3f1f9af888ed1055f5eca"
-      },
-      {
-        "title": "LIGUE1+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
-        "key": "7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2"
-      },
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-      }
-    ]
-  },
-  {
     "id": 14581,
     "title": "SV 07 Elversberg vs VfB Stuttgart",
     "slug": "SV-07-Elversberg-vs-VfB-Stuttgart",
