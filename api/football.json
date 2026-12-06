@@ -39,14 +39,7 @@
       "startTimeUTC": "2026/12/06 11:15:00 +0000",
       "endTimeUTC": "2026/12/06 13:35:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "LOW SERVER",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 14558,
