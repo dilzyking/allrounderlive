@@ -4,7 +4,7 @@
     "title": "AC Milan vs Parma",
     "slug": "AC-Milan-vs-Parma",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -20,6 +20,24 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tovfcesysk/out/v1/1e7e3ef955454375915779ec58efb576/cenc.mpd",
+        "key": "ad16f6a2acd943d1c0d70594d25ab1f3:65728b488a561f79dace611d83067f61"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zi0zgzscgv/out/v1/94b5b2ac45fb45c386b57e0b0564a132/cenc.mpd",
+        "key": "a1ef4ebbfa97942ddb1371ec9b1b969b:b6c549ec7b3ad6710c0f9c2e16e6f22d"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/olcm1rgap9/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd",
+        "key": "76ac56528d9c61a91d1d91ce2ffba95d:13c791258374e7ecfe7f4eddc2e59c66"
+      },
+      {
         "title": "TNT SPORTS - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
@@ -30,6 +48,12 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
         "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      },
+      {
+        "title": "PEACOCK - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ppwmdxsnxi/out/v1/ef863de7e55f46bc850ab8b416425e6c/cenc.mpd",
+        "key": "16f50738c46fc3c5d83ddc1c94b97ffb:900f08c7a28c0b2ce464f15185fb2a4c"
       },
       {
         "title": "SPORT 1 CZ - AQ",
@@ -44,7 +68,7 @@
     "title": "Olympique de Marseille vs OGC Nice",
     "slug": "Olympique-de-Marseille-vs-OGC-Nice",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -59,6 +83,12 @@
       "endTimeUTC": "2026/12/06 22:05:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gmumgt81gy/out/v1/3396a16c0a1a415ab369287a88770d14/cenc.mpd",
+        "key": "b19a999f4b9c9ddf139ba2a678f1296e:128d9be27e52290661c6229582736cbe"
+      },
       {
         "title": "LIGUE1+ - AQ",
         "type": "dash",
