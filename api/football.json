@@ -304,67 +304,11 @@
     ]
   },
   {
-    "id": 14576,
-    "title": "CF Estrela Amadora vs Gil Vicente",
-    "slug": "CF-Estrela-Amadora-vs-Gil-Vicente",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "CF Estrela Amadora",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3035/image",
-      "teamB": "Gil Vicente",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3010/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "startTimeIST": "2026-12-06 21:00:00 IST",
-      "endTimeIST": "2026-12-06 23:20:00 IST",
-      "startTimeUTC": "2026/12/06 15:30:00 +0000",
-      "endTimeUTC": "2026/12/06 17:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 14577,
-    "title": "Rio Ave vs Casa Pia",
-    "slug": "Rio-Ave-vs-Casa-Pia",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Rio Ave",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3036/image",
-      "teamB": "Casa Pia",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/36365/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "startTimeIST": "2026-12-06 21:00:00 IST",
-      "endTimeIST": "2026-12-06 23:20:00 IST",
-      "startTimeUTC": "2026/12/06 15:30:00 +0000",
-      "endTimeUTC": "2026/12/06 17:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 14578,
     "title": "ADO Den Haag vs Excelsior",
     "slug": "ADO-Den-Haag-vs-Excelsior",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -399,7 +343,20 @@
       "startTimeUTC": "2026/12/06 16:00:00 +0000",
       "endTimeUTC": "2026/12/06 18:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
+        "key": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
+      },
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+      }
+    ]
   },
   {
     "id": 14580,
@@ -420,7 +377,20 @@
       "startTimeUTC": "2026/12/06 16:15:00 +0000",
       "endTimeUTC": "2026/12/06 18:35:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "LIGUE1+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
+        "key": "7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2"
+      },
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+      }
+    ]
   },
   {
     "id": 14581,
