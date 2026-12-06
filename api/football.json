@@ -412,6 +412,12 @@
     },
     "dashStreams": [
       {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+        "key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
+      },
+      {
         "title": "PEACOCK - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1ljpjxtw0q/out/v1/50e2abae5a8c4d4f9a6e7fddb9b8b8c3/cenc.mpd",
@@ -422,12 +428,6 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ary4z7iwqw/out/v1/6bab0c8538214aef91186ad6fee447b2/cenc.mpd",
         "key": "3d804916f908680548154fc8c9a251ee:0877c5c64bec6414555130c1b4845415"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-        "key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
       }
     ]
   },
