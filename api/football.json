@@ -112,7 +112,7 @@
     "title": "Al-Qadsiah vs Al Shamal SC",
     "slug": "Al-Qadsiah-vs-Al-Shamal-SC",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -128,9 +128,15 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
+        "title": "TAPMAD - AQ",
         "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
+        "key": null
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel12.m3u8?",
         "key": null
       }
     ]
@@ -140,7 +146,7 @@
     "title": "Al Wasl vs Al-Ittihad",
     "slug": "Al-Wasl-vs-Al-Ittihad",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -156,9 +162,15 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
+        "title": "TAPMAD - AQ",
         "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8",
+        "key": null
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?",
         "key": null
       }
     ]
@@ -168,7 +180,7 @@
     "title": "Spain U17 vs Argentina U17",
     "slug": "Spain-U17-vs-Argentina-U17",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -200,6 +212,12 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
         "key": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f"
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?",
+        "key": null
       }
     ]
   },
