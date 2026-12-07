@@ -1,51 +1,5 @@
 [
   {
-    "id": 14605,
-    "title": "Japan U17 vs France U17",
-    "slug": "Japan-U17-vs-France-U17",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Japan U17",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/22618/image",
-      "teamB": "France U17",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/22474/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-      "startTimeIST": "2026-12-07 18:30:00 IST",
-      "endTimeIST": "2026-12-07 20:50:00 IST",
-      "startTimeUTC": "2026/12/07 13:00:00 +0000",
-      "endTimeUTC": "2026/12/07 15:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "TSN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-        "key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
-      },
-      {
-        "title": "D SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-        "key": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
-      },
-      {
-        "title": "FOX SOCCER+ HD",
-        "type": "dash",
-        "url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
-        "key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
-      },
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 14606,
     "title": "Abha vs Al-Kholood",
     "slug": "Abha-vs-Al-Kholood",
@@ -152,7 +106,7 @@
     "title": "Mali U17 vs Senegal U17",
     "slug": "Mali-U17-vs-Senegal-U17",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
