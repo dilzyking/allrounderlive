@@ -1,33 +1,5 @@
 [
   {
-    "id": 14614,
-    "title": "Kasımpaşa vs Göztepe",
-    "slug": "Kasımpaşa-vs-Göztepe",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Kasımpaşa",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/6063/image",
-      "teamB": "Göztepe",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3054/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "startTimeIST": "2026-12-07 22:30:00 IST",
-      "endTimeIST": "2026-12-08 00:50:00 IST",
-      "startTimeUTC": "2026/12/07 17:00:00 +0000",
-      "endTimeUTC": "2026/12/07 19:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel4.m3u8?",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 14615,
     "title": "Córdoba vs UD Las Palmas",
     "slug": "Córdoba-vs-UD-Las-Palmas",
@@ -929,5 +901,33 @@
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 14614,
+    "title": "Kasımpaşa vs Göztepe",
+    "slug": "Kasımpaşa-vs-Göztepe",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Kasımpaşa",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/6063/image",
+      "teamB": "Göztepe",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3054/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+      "startTimeIST": "2026-12-07 22:30:00 IST",
+      "endTimeIST": "2026-12-08 00:50:00 IST",
+      "startTimeUTC": "2026/12/07 17:00:00 +0000",
+      "endTimeUTC": "2026/12/07 19:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel4.m3u8?",
+        "key": null
+      }
+    ]
   }
 ]
