@@ -20,10 +20,22 @@
     },
     "dashStreams": [
       {
+        "title": "TSN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+        "key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
+      },
+      {
         "title": "D SPORTS - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
         "key": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?",
+        "key": null
       }
     ]
   },
@@ -48,9 +60,9 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
+        "title": "HD SERVER",
         "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?",
         "key": null
       }
     ]
@@ -76,9 +88,9 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
+        "title": "HD SERVER",
         "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel4.m3u8?",
         "key": null
       }
     ]
