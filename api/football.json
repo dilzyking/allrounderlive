@@ -519,39 +519,5 @@
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 14645,
-    "title": "Al-Ahli vs Shabab Al-Ahli Dubai",
-    "slug": "Al-Ahli-vs-Shabab-Al-Ahli-Dubai",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Al-Ahli",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-      "teamB": "Shabab Al-Ahli Dubai",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/264111/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-      "startTimeIST": "2026-12-08 23:45:00 IST",
-      "endTimeIST": "2026-12-09 02:05:00 IST",
-      "startTimeUTC": "2026/12/08 18:15:00 +0000",
-      "endTimeUTC": "2026/12/08 20:35:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8",
-        "key": null
-      },
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel20.m3u8?",
-        "key": null
-      }
-    ]
   }
 ]
