@@ -20,15 +20,33 @@
     },
     "dashStreams": [
       {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
+        "key": null
+      },
+      {
         "title": "CRICFy LIVE",
         "type": "hls",
-        "url": "https://hdl4.hzzdkj.cn/live/30205969.m3u8",
+        "url": "https://live.vivo155.com/live/hd-en-1-4621436.m3u8?txSecret=076b50f4778b6c50dc7b58b52a9c5f58&txTime=6B183D6D",
         "key": null
       },
       {
         "title": "HD SERVER",
         "type": "hls",
         "url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?",
+        "key": null
+      },
+      {
+        "title": "CRICFy FAST",
+        "type": "hls",
+        "url": "https://hdl4.hzzdkj.cn/live/30205969.m3u8",
         "key": null
       }
     ]
@@ -53,6 +71,12 @@
       "endTimeUTC": "2026/12/08 18:20:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
+        "key": null
+      },
       {
         "title": "CRICFy LIVE",
         "type": "hls",
@@ -81,6 +105,12 @@
       "endTimeUTC": "2026/12/08 18:20:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8",
+        "key": null
+      },
       {
         "title": "CRICFy LIVE",
         "type": "hls",
