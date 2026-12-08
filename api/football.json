@@ -154,9 +154,15 @@
     },
     "dashStreams": [
       {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8",
+        "key": null
+      },
+      {
         "title": "CRICFy LIVE",
         "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel20.m3u8?",
         "key": null
       }
     ]
