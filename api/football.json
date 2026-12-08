@@ -4,7 +4,7 @@
     "title": "Al-Gharafa vs Al-Nassr",
     "slug": "Al-Gharafa-vs-Al-Nassr",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -22,6 +22,12 @@
       {
         "title": "CRICFy LIVE",
         "type": "hls",
+        "url": "https://hdl4.hzzdkj.cn/live/30205969.m3u8",
+        "key": null
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
         "url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?",
         "key": null
       }
@@ -32,7 +38,7 @@
     "title": "Al-Hussein Irbid vs Al Seeb SC",
     "slug": "Al-Hussein-Irbid-vs-Al-Seeb-SC",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -50,7 +56,7 @@
       {
         "title": "CRICFy LIVE",
         "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?",
         "key": null
       }
     ]
@@ -60,7 +66,7 @@
     "title": "Al-Shorta vs East Bengal FC",
     "slug": "Al-Shorta-vs-East-Bengal-FC",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
