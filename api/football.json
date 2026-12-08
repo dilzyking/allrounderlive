@@ -34,27 +34,6 @@
     ]
   },
   {
-    "id": 14646,
-    "title": "Blackburn Rovers vs Norwich City",
-    "slug": "Blackburn-Rovers-vs-Norwich-City",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Blackburn Rovers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/46/image",
-      "teamB": "Norwich City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/263/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-09 01:15:00 IST",
-      "endTimeIST": "2026-12-09 03:35:00 IST",
-      "startTimeUTC": "2026/12/08 19:45:00 +0000",
-      "endTimeUTC": "2026/12/08 22:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 14647,
     "title": "Millwall vs Sheffield United",
     "slug": "Millwall-vs-Sheffield-United",
@@ -97,48 +76,6 @@
     "dashStreams": []
   },
   {
-    "id": 14649,
-    "title": "Swansea City vs Bolton Wanderers",
-    "slug": "Swansea-City-vs-Bolton-Wanderers",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Swansea City",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/74/image",
-      "teamB": "Bolton Wanderers",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/5/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-09 01:15:00 IST",
-      "endTimeIST": "2026-12-09 03:35:00 IST",
-      "startTimeUTC": "2026/12/08 19:45:00 +0000",
-      "endTimeUTC": "2026/12/08 22:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14650,
-    "title": "West Bromwich Albion vs Cardiff City",
-    "slug": "West-Bromwich-Albion-vs-Cardiff-City",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "West Bromwich Albion",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
-      "teamB": "Cardiff City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-09 01:15:00 IST",
-      "endTimeIST": "2026-12-09 03:35:00 IST",
-      "startTimeUTC": "2026/12/08 19:45:00 +0000",
-      "endTimeUTC": "2026/12/08 22:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 14651,
     "title": "Wrexham vs Charlton Athletic",
     "slug": "Wrexham-vs-Charlton-Athletic",
@@ -164,7 +101,7 @@
     "title": "AEK Athens vs Galatasaray",
     "slug": "AEK-Athens-vs-Galatasaray",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -192,7 +129,7 @@
     "title": "AS Roma vs Sporting CP",
     "slug": "AS-Roma-vs-Sporting-CP",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -220,7 +157,7 @@
     "title": "Aston Villa vs Paris Saint-Germain",
     "slug": "Aston-Villa-vs-Paris-Saint-Germain",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -254,7 +191,7 @@
     "title": "Birmingham City vs Watford",
     "slug": "Birmingham-City-vs-Watford",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -275,7 +212,7 @@
     "title": "FC Barcelona vs Manchester City",
     "slug": "FC-Barcelona-vs-Manchester-City",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -303,7 +240,7 @@
     "title": "FC Bayern München vs SK Slavia Praha",
     "slug": "FC-Bayern-München-vs-SK-Slavia-Praha",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -337,7 +274,7 @@
     "title": "Manchester United vs RB Leipzig",
     "slug": "Manchester-United-vs-RB-Leipzig",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -371,7 +308,7 @@
     "title": "SSC Napoli vs Club Brugge KV",
     "slug": "SSC-Napoli-vs-Club-Brugge-KV",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -405,7 +342,7 @@
     "title": "West Ham United vs Middlesbrough",
     "slug": "West-Ham-United-vs-Middlesbrough",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
