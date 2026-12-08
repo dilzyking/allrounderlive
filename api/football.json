@@ -60,7 +60,20 @@
       "startTimeUTC": "2026/12/08 19:45:00 +0000",
       "endTimeUTC": "2026/12/08 22:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2rankxslmq/out/v1/1085efb6842242c6b8d788506e729f5a/cenc.mpd",
+        "key": "29034ef3e830aa15fc2ea4f745827fbf:45dc3a02e6f731aa672fa37605910b3b"
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live1.quickscoreboardz.com/live/channel3/playlist.m3u8?wsSecret=bfc01d75947a1a5f7c462b472742af6b&wsABSTime=1796797150",
+        "key": null
+      }
+    ]
   },
   {
     "id": 14626,
@@ -87,6 +100,18 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/catqnkma2g/out/v1/5e1635b6920d480587a732749dc2d5af/cenc.mpd",
         "key": "d4eb980cf988e3076116e7ed60451606:aaf7ffa1f6880bccf701f4ad8c35365a"
+      },
+      {
+        "title": "DAZN DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/o3f3umcizx/out/v1/3afb4cdf0ab3403abf79903ece08ad3f/cenc.mpd",
+        "key": "800d4d4078d3170c4e49b3629f60bb2c:065f4412e6a93797b65494536dcbd889"
+      },
+      {
+        "title": "SonyLiv",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2018457/Footlive0812/ENG/master.m3u8",
+        "key": null
       }
     ]
   },
@@ -115,6 +140,18 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2dpztxu41a/out/v1/dd8bf3de162b49d9a223311038ac888a/cenc.mpd",
         "key": "8c89029c7bdf27d5fcb54fc2245017e3:93d6952efbbbe09c24040a6fe2ddec8b"
+      },
+      {
+        "title": "DAZN DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdkqtdm0xz/out/v1/f81b5d2bed6f4e34a88e8997cc64a841/cenc.mpd",
+        "key": "a528b9e4fc87ece33b927e0c6725a315:eef9a76314d81d46783d6cd231b68a60"
+      },
+      {
+        "title": "SonyLiv",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120305/footlive0812/ENG/master.m3u8",
+        "key": null
       }
     ]
   },
@@ -149,6 +186,24 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
         "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+      },
+      {
+        "title": "DAZN DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eaalqwzavi/out/v1/37a55a1c4bab42879a70ae14a253fc6c/cenc.mpd",
+        "key": "3b5c8eb29ed911c1283ce4b7460e2f8a:b7e8fe03e27c547fb7ab20886425429d"
+      },
+      {
+        "title": "SonyLiv",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094589/Footlive0812/ENG/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://hdl4.hzzdkj.cn/live/46858357.m3u8",
+        "key": null
       }
     ]
   },
@@ -194,10 +249,64 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xcrw1txlod/out/v1/894996399d624e939cc923e162848e51/cenc.mpd",
+        "key": "dce4a7ff89426ac381484cee47d2ac42:981659f41fbf0c606d76c8a336d99f74"
+      },
+      {
         "title": "PARAMOUNT+ - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ithc3fpv3d/out/v1/e743da44eb8c4a2f9748a86f1a2e36d5/cenc.mpd",
         "key": "50940476b5f7f79abd26136265bcbe77:e211fb6c1ed269e8740b4ea93b8d2cbb"
+      },
+      {
+        "title": "VIX SPANISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ziihltgork/out/v1/dd4c2935bbd1458e96fea050cffb6de3/cenc.mpd",
+        "key": "0b39583542a0f4a1a83768664b323307:84f805944d77cc9c599725657c99db3f"
+      },
+      {
+        "title": "DAZN DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vfiiarboyn/out/v1/4bdf98f41b064defb23944d37fae6ea6/cenc.mpd",
+        "key": "223eefca593ea75194f8467cf5422a43:092a1bb381d725a59111b390ce9644bc"
+      },
+      {
+        "title": "SonyLiv - ENG",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/Footlive0812/ENG/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "SonyLiv - HIN",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094588/Footlive0812/HIN/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "SonyLiv - TAM",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/Footlive0812/TAM/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "SonyLiv - TEL",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/Footlive0812/TEL/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "SonyLiv - KAN",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2005444/Footlive0812/KAN/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://hdl4.hzzdkj.cn/live/64564285.m3u8",
+        "key": null
       }
     ]
   },
@@ -266,6 +375,24 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
         "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+      },
+      {
+        "title": "DAZN DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9irgirudgl/out/v1/d616f3bb3c4f44cd84bd9a032f10a989/cenc.mpd",
+        "key": "fc3b73199ebefd9274e504164ad74f25:5d67d165e8e315035ade51dbc4ad372e"
+      },
+      {
+        "title": "SonyLiv",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094587/Footlive0812/ENG/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://hdl4.hzzdkj.cn/live/34188809.m3u8",
+        "key": null
       }
     ]
   },
@@ -296,10 +423,22 @@
         "key": "813f7e9dcb1db493862e7ca640911004:7e5513acabc6ab987e6d004ff019b4c2"
       },
       {
+        "title": "DAZN DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/evyiynnkpu/out/v1/b7a38f1f3d054e7a917072b76c3e61af/cenc.mpd",
+        "key": "ac98bf65ab13c63ea3e30f77145d6076:0b03a318b2177469786bca2df6c56095"
+      },
+      {
         "title": "CBS SPORTS - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
         "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+      },
+      {
+        "title": "SonyLiv",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120304/Footlive0812/ENG/master.m3u8",
+        "key": null
       }
     ]
   },
