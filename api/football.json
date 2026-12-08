@@ -1,81 +1,5 @@
 [
   {
-    "id": 14647,
-    "title": "Millwall vs Sheffield United",
-    "slug": "Millwall-vs-Sheffield-United",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Millwall",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/25/image",
-      "teamB": "Sheffield United",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-09 01:15:00 IST",
-      "endTimeIST": "2026-12-09 03:35:00 IST",
-      "startTimeUTC": "2026/12/08 19:45:00 +0000",
-      "endTimeUTC": "2026/12/08 22:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14648,
-    "title": "Queens Park Rangers vs Wolverhampton",
-    "slug": "Queens-Park-Rangers-vs-Wolverhampton",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Queens Park Rangers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1/image",
-      "teamB": "Wolverhampton",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-09 01:15:00 IST",
-      "endTimeIST": "2026-12-09 03:35:00 IST",
-      "startTimeUTC": "2026/12/08 19:45:00 +0000",
-      "endTimeUTC": "2026/12/08 22:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14651,
-    "title": "Wrexham vs Charlton Athletic",
-    "slug": "Wrexham-vs-Charlton-Athletic",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Wrexham",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
-      "teamB": "Charlton Athletic",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/47/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-09 01:15:00 IST",
-      "endTimeIST": "2026-12-09 03:35:00 IST",
-      "startTimeUTC": "2026/12/08 19:45:00 +0000",
-      "endTimeUTC": "2026/12/08 22:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2rankxslmq/out/v1/1085efb6842242c6b8d788506e729f5a/cenc.mpd",
-        "key": "29034ef3e830aa15fc2ea4f745827fbf:45dc3a02e6f731aa672fa37605910b3b"
-      },
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://live1.quickscoreboardz.com/live/channel3/playlist.m3u8?wsSecret=bfc01d75947a1a5f7c462b472742af6b&wsABSTime=1796797150",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 14626,
     "title": "AEK Athens vs Galatasaray",
     "slug": "AEK-Athens-vs-Galatasaray",
@@ -658,5 +582,81 @@
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 14647,
+    "title": "Millwall vs Sheffield United",
+    "slug": "Millwall-vs-Sheffield-United",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Millwall",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/25/image",
+      "teamB": "Sheffield United",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "startTimeIST": "2026-12-09 01:15:00 IST",
+      "endTimeIST": "2026-12-09 03:35:00 IST",
+      "startTimeUTC": "2026/12/08 19:45:00 +0000",
+      "endTimeUTC": "2026/12/08 22:05:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 14648,
+    "title": "Queens Park Rangers vs Wolverhampton",
+    "slug": "Queens-Park-Rangers-vs-Wolverhampton",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Queens Park Rangers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/1/image",
+      "teamB": "Wolverhampton",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "startTimeIST": "2026-12-09 01:15:00 IST",
+      "endTimeIST": "2026-12-09 03:35:00 IST",
+      "startTimeUTC": "2026/12/08 19:45:00 +0000",
+      "endTimeUTC": "2026/12/08 22:05:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 14651,
+    "title": "Wrexham vs Charlton Athletic",
+    "slug": "Wrexham-vs-Charlton-Athletic",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Wrexham",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
+      "teamB": "Charlton Athletic",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/47/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+      "startTimeIST": "2026-12-09 01:15:00 IST",
+      "endTimeIST": "2026-12-09 03:35:00 IST",
+      "startTimeUTC": "2026/12/08 19:45:00 +0000",
+      "endTimeUTC": "2026/12/08 22:05:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2rankxslmq/out/v1/1085efb6842242c6b8d788506e729f5a/cenc.mpd",
+        "key": "29034ef3e830aa15fc2ea4f745827fbf:45dc3a02e6f731aa672fa37605910b3b"
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live1.quickscoreboardz.com/live/channel3/playlist.m3u8?wsSecret=bfc01d75947a1a5f7c462b472742af6b&wsABSTime=1796797150",
+        "key": null
+      }
+    ]
   }
 ]
