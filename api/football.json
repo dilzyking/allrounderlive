@@ -1312,45 +1312,5 @@
       "endTimeUTC": "2026/12/10 22:20:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 14662,
-    "title": "Palmeiras vs CD Toluca",
-    "slug": "Palmeiras-vs-CD-Toluca",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Palmeiras",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1963/image",
-      "teamB": "CD Toluca",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1931/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",
-      "startTimeIST": "2026-12-09 22:30:00 IST",
-      "endTimeIST": "2026-12-10 00:50:00 IST",
-      "startTimeUTC": "2026/12/09 17:00:00 +0000",
-      "endTimeUTC": "2026/12/09 19:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      },
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-      },
-      {
-        "title": "SporTV BR - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
-        "key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
-      }
-    ]
   }
 ]
