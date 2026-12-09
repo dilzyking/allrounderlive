@@ -1,145 +1,5 @@
 [
   {
-    "id": 14633,
-    "title": "Real Betis vs Como",
-    "slug": "Real-Betis-vs-Como",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Real Betis",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2816/image",
-      "teamB": "Como",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2704/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-      "startTimeIST": "2026-12-09 23:15:00 IST",
-      "endTimeIST": "2026-12-10 01:35:00 IST",
-      "startTimeUTC": "2026/12/09 17:45:00 +0000",
-      "endTimeUTC": "2026/12/09 20:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uexjybocb5/out/v1/2cbe59f196924ee8939f5b857744eaf6/cenc.mpd",
-        "key": "9d23e236b5c33c239badeb3b56916839:f6ce1911e4f053ddf4a6d4a19a37c7a0"
-      },
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0krk3fs9im/out/v1/9f1768c3e1454748aa67d9215cea4e8b/cenc.mpd",
-        "key": "4909c0dcddcdcbce8ed26cf2cc6187e2:b8b6033767fc70aa652fcfb4ce2a1792"
-      },
-      {
-        "title": "SonyLiv Prime - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dxxlsk9med/out/v1/423b78f5b5064a23865a4b01299f08cf/cenc.mpd",
-        "key": "64ab1f35e3c82d1832c64606c99d1cbe:7098750516c1f25e87ac8bc2d3eb5145"
-      },
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-        "key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
-      },
-      {
-        "title": "DAZN DE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cpvnshq2lm/out/v1/e5b2d54a91b3443ea4a067371ab3e3cf/cenc.mpd",
-        "key": "9df4871bec3a566eb4f4b4acb24c1703:eab88c3cf9c721d0e434cb94c3d53148"
-      },
-      {
-        "title": "CBS SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-      },
-      {
-        "title": "SonyLiv",
-        "type": "hls",
-        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2043696/Footlive0912/ENG/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
-        "key": null
-      },
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://hdl4.hzzdkj.cn/live/64551271.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 14634,
-    "title": "ŠK Slovan Bratislava vs Shakhtar Donetsk",
-    "slug": "ŠK-Slovan-Bratislava-vs-Shakhtar-Donetsk",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "ŠK Slovan Bratislava",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2404/image",
-      "teamB": "Shakhtar Donetsk",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3313/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-      "startTimeIST": "2026-12-09 23:15:00 IST",
-      "endTimeIST": "2026-12-10 01:35:00 IST",
-      "startTimeUTC": "2026/12/09 17:45:00 +0000",
-      "endTimeUTC": "2026/12/09 20:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kju1vrw3td/out/v1/a1fa0086a1044d6b8ab5759c78754ee7/cenc.mpd",
-        "key": "6b06b5a8d1f64fa6d6f940722a3d7d84:e2e971f4fd42967352ffafc7ff21c01f"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zjh0l7e7vf/out/v1/8b1793148a624164983647ca7c85c65d/cenc.mpd",
-        "key": "0ed3178a51b84fa1e7c0e9e93eacf55b:2ea4c7496e84466d0cd4492d4b19dbad"
-      },
-      {
-        "title": "SonyLiv Prime - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8nbl6o5nji/out/v1/95a5d5e8af4040d78bab2b54fac02c8d/cenc.mpd",
-        "key": "c45a757a21c86c608bcc01d40e1cfd07:8a1d22be171c5f839474887b17efdc3c"
-      },
-      {
-        "title": "DAZN DE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tf0n0ibbkb/out/v1/35f59bba82e5432db6f051642c35c5bf/cenc.mpd",
-        "key": "5a48b16b043e4406b963687dc597bae2:4c1bd716dd70a213d4ee26c46e45f286"
-      },
-      {
-        "title": "SonyLiv",
-        "type": "hls",
-        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037141/Footlive0912/ENG/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
-        "key": null
-      },
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://hdl4.hzzdkj.cn/live/73222189.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 14663,
     "title": "Rayo Vallecano vs Athletic Club",
     "slug": "Rayo-Vallecano-vs-Athletic-Club",
@@ -158,26 +18,7 @@
       "startTimeUTC": "2026/12/09 19:00:00 +0000",
       "endTimeUTC": "2026/12/09 21:20:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/geb8coqfis/out/v1/0afb326568604f3daedc3877e95ddc20/cenc.mpd",
-        "key": "da28e2750350ce45770581a0b43fd57c:4525ec17dad0f06e44740209187c2511"
-      },
-      {
-        "title": "PREMIER SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-        "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-      },
-      {
-        "title": "FANCODE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 14664,
@@ -247,7 +88,7 @@
     "title": "Arsenal vs Real Madrid",
     "slug": "Arsenal-vs-Real-Madrid",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -261,33 +102,14 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n3cbcf8iey/out/v1/637591506c354904a9b6143a0bc5f143/cenc.mpd",
-        "key": "d5f59fe7d4e53de48e005dce40b5b231:9735e609490c81fb8dd309f6f1387b29"
-      },
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-      },
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://hdl4.hzzdkj.cn/live/64551271.m3u8",
-        "key": null
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 14636,
     "title": "Borussia Dortmund vs Inter",
     "slug": "Borussia-Dortmund-vs-Inter",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -301,33 +123,14 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ypdn2nfa/out/v1/0eb3478adebd44799a63bfbcd308579a/cenc.mpd",
-        "key": "2e758024cdf4dfe3602dd1a2ab553846:f6ef0e8d2dfcec6b00e7cc27397bc4d0"
-      },
-      {
-        "title": "CBS SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-      },
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://hdl4.hzzdkj.cn/live/73222189.m3u8",
-        "key": null
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 14667,
     "title": "CD Castellón vs Eibar",
     "slug": "CD-Castellón-vs-Eibar",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -341,21 +144,14 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 14668,
     "title": "FC Andorra vs Mallorca",
     "slug": "FC-Andorra-vs-Mallorca",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -376,7 +172,7 @@
     "title": "Granada vs CD Tenerife",
     "slug": "Granada-vs-CD-Tenerife",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -397,7 +193,7 @@
     "title": "LASK vs Fenerbahçe",
     "slug": "LASK-vs-Fenerbahçe",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -411,21 +207,14 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nvcqp7qhy9/out/v1/709f7f03757d4aafb30a771e4ae5884e/cenc.mpd",
-        "key": "78f4521b9e22afb3c7523391937097e2:8ad1676e75bc9c1cbabae3595432131c"
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 14638,
     "title": "Liverpool FC vs FC Porto",
     "slug": "Liverpool-FC-vs-FC-Porto",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -439,33 +228,14 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ycpmhwq0g5/out/v1/1650d7fb9ceb4e53ad807820ffc422ba/cenc.mpd",
-        "key": "ca35c868099b59475c94acf7b841552c:d558c7cb75bd34d8e2aff8c4ca815fd9"
-      },
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-        "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-      },
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://hdl4.hzzdkj.cn/live/24481200.m3u8",
-        "key": null
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 14639,
     "title": "PSV Eindhoven vs Atlético Madrid",
     "slug": "PSV-Eindhoven-vs-Atlético-Madrid",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -479,27 +249,14 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c6j080zsmf/out/v1/628ec6d3a0a045d28ffc410e0f36a970/cenc.mpd",
-        "key": "2a953955ec6fc684b6839d52d128b4d9:d516d4c20ddc2272d852192342bcac05"
-      },
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://hdl4.hzzdkj.cn/live/61669063.m3u8",
-        "key": null
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 14640,
     "title": "RC Lens vs Bodø/Glimt",
     "slug": "RC-Lens-vs-Bodø-Glimt",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -513,21 +270,14 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bmsmwsj23m/out/v1/bd58e789ae804a4b9fa6a439d1056ee9/cenc.mpd",
-        "key": "8027a97831f3dde84bd3de9c7c926aea:e5403f33e883d340f9fa78a866e416dc"
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 14670,
     "title": "Southampton vs Burnley",
     "slug": "Southampton-vs-Burnley",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -541,21 +291,14 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 14641,
     "title": "VfB Stuttgart vs LOSC Lille",
     "slug": "VfB-Stuttgart-vs-LOSC-Lille",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -569,14 +312,7 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0dvy5mep4p/out/v1/dba0c440efb7440ca6ba4c424c8b7d31/cenc.mpd",
-        "key": "72bb30d6708621c08094152d6b5b5aad:c2a93e22aece1d05ecc8ea5a7eed1f56"
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 14676,
