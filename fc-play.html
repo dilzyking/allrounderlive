@@ -13,10 +13,7 @@
       type="font/woff2"
       crossorigin>
 
-<link rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/shaka-player@4.16.2/dist/controls.css">
-
-<script src="https://cdn.jsdelivr.net/npm/shaka-player@4.16.2/dist/shaka-player.ui.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CQXW3DBDQL"></script>
 <script>
@@ -248,11 +245,11 @@ main{
   position:absolute;
   left:0;right:0;bottom:0;
   z-index:8;
-  padding:44px 12px 10px;
+  padding:44px 10px 9px;
   background:linear-gradient(to top,rgba(0,0,0,.82),transparent);
   display:flex;
   align-items:center;
-  gap:6px;
+  gap:5px;
   opacity:0;
   transform:translateY(4px);
   transition:opacity .2s,transform .2s;
@@ -298,7 +295,7 @@ main{
   left:50%;top:50%;
   transform:translate(-50%,-50%) scale(.92);
   z-index:7;
-  width:64px;height:64px;
+  width:58px;height:58px;
   border-radius:50%;
   border:1px solid rgba(255,255,255,.14);
   background:rgba(20,18,28,.72);
@@ -314,8 +311,8 @@ main{
   opacity:1;pointer-events:auto;
   transform:translate(-50%,-50%) scale(1);
 }
-.center-play:hover{background:#ff560e}
-.center-play svg{width:26px;height:26px;fill:currentColor;margin-left:3px}
+.center-play:hover{background:#f55505}
+.center-play svg{width:24px;height:24px;fill:currentColor;margin-left:3px}
 
 /* ========== ERROR ========== */
 
@@ -803,7 +800,7 @@ main{
 
 <main>
 
-  <!-- PLAYER (EDITVERSE LOGIC) -->
+  <!-- PLAYER (EXACT EDITVERSE LOGIC) -->
 
   <section class="player-wrapper" id="playerWrapper" aria-label="FanCode HLS player">
 
@@ -1006,11 +1003,8 @@ const WHATSAPP_LINK =
 (function(){
 
   /* 🔴 HARDCODED M3U8 */
-  const HARDCODED_STREAM =
+  const STREAM_URL =
     "https://in-mc-flive.fancode.com/mumbai/4248054_english_hls_03789dd60351500_1ta-di_h264/1080p.m3u8?hdntl=Expires=1786008364~_GO=Generated~acl=/mumbai/4248054_english_hls_03789dd60351500_1ta-di_h264/*~Signature=AYCJ36RBkKa9suXDt3v_dBrYV76a2_n2HGxw1ulUTe4iL7cevkpSQZHJeuXe8-hAxt2OfXJ1dFiK-ZmcUoyQm8od_W0D";
-
-  const params = new URLSearchParams(window.location.search);
-  const STREAM_URL = params.get('url') || HARDCODED_STREAM;
 
   const AUTOPLAY = true;
   const MUTED    = true;
@@ -1090,7 +1084,7 @@ const WHATSAPP_LINK =
   document.addEventListener('fullscreenchange', onFsChange);
   document.addEventListener('webkitfullscreenchange', onFsChange);
 
-  /* stale-playlist extension */
+  /* stale-playlist extension — EXACT EDITVERSE LOGIC */
   function extendStalePlaylist(text){
     if(vodExtendOff || !text) return text;
     if(text.indexOf('#EXTINF:') === -1) return text;
@@ -1153,7 +1147,7 @@ const WHATSAPP_LINK =
     return out.join('\n')+'\n';
   }
 
-  /* no-cache loader */
+  /* no-cache loader — EXACT EDITVERSE LOGIC */
   function NoCacheLoader(){ this._aborted=false; }
   NoCacheLoader.prototype.destroy = function(){ this._aborted=true; };
   NoCacheLoader.prototype.abort   = function(){ this._aborted=true; };
@@ -1179,7 +1173,7 @@ const WHATSAPP_LINK =
       .catch(e=>{ if(!self._aborted) cb.onError({code:0,text:(e&&e.message)||'Network error'},ctx,null,{}) });
   };
 
-  /* HLS player */
+  /* HLS PLAYER — EXACT EDITVERSE LOGIC */
   function startHls(rawUrl){
     const gen = ++streamGen;
     const candidates = buildCandidates(rawUrl);
@@ -1259,7 +1253,7 @@ const WHATSAPP_LINK =
   function initPlayer(){ load(STREAM_URL); }
   initPlayer();
 
-  /* ========= CUSTOM CONTROLS ========= */
+  /* ========= CUSTOM CONTROLS — EXACT EDITVERSE LOGIC ========= */
   (function(){
     const playBtn        = document.getElementById('playBtn');
     const centerPlay     = document.getElementById('centerPlay');
@@ -1385,7 +1379,7 @@ const WHATSAPP_LINK =
         </article>
         <article class="match-fact">
           <span class="fact-label">Source</span>
-          <strong class="fact-value">${search.has('url')?'URL parameter':'Default stream'}</strong>
+          <strong class="fact-value">Default stream</strong>
         </article>
       </div>`;
   }
