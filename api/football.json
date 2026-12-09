@@ -1,12 +1,40 @@
 [
   {
-    "id": 14663,
+    "id": 15171,
+    "title": "Palermo vs Cremonese",
+    "slug": "Palermo-vs-Cremonese",
+    "cat": "Football",
+    "status": "live",
+    "event": {
+      "name": "Serie B",
+      "category": "Football",
+      "teamA": "Palermo",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2715/image",
+      "teamB": "Cremonese",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2761/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+      "startTimeIST": "2026-12-10 00:30:00 IST",
+      "endTimeIST": "2026-12-10 02:50:00 IST",
+      "startTimeUTC": "2026/12/09 19:00:00 +0000",
+      "endTimeUTC": "2026/12/09 21:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "SportzXXX FK YU 🖕",
+        "type": "dash",
+        "url": "https://hoast-plm.shop/playztv/links.php?id=foxsoccer.mpd",
+        "key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
+      }
+    ]
+  },
+  {
+    "id": 15172,
     "title": "Rayo Vallecano vs Athletic Club",
     "slug": "Rayo-Vallecano-vs-Athletic-Club",
     "cat": "Football",
     "status": "live",
     "event": {
-      "name": "Football",
+      "name": "LaLiga",
       "category": "Football",
       "teamA": "Rayo Vallecano",
       "teamAFlag": "https://img.sofascore.com/api/v1/team/2818/image",
@@ -18,16 +46,35 @@
       "startTimeUTC": "2026/12/09 19:00:00 +0000",
       "endTimeUTC": "2026/12/09 21:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/geb8coqfis/out/v1/0afb326568604f3daedc3877e95ddc20/cenc.mpd",
+        "key": "da28e2750350ce45770581a0b43fd57c:4525ec17dad0f06e44740209187c2511"
+      },
+      {
+        "title": "PREMIER SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+        "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+      },
+      {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+      }
+    ]
   },
   {
-    "id": 14664,
+    "id": 15174,
     "title": "Derby County vs Bristol City",
     "slug": "Derby-County-vs-Bristol-City",
     "cat": "Football",
     "status": "live",
     "event": {
-      "name": "Football",
+      "name": "Championship",
       "category": "Football",
       "teamA": "Derby County",
       "teamAFlag": "https://img.sofascore.com/api/v1/team/27/image",
@@ -39,16 +86,23 @@
       "startTimeUTC": "2026/12/09 19:45:00 +0000",
       "endTimeUTC": "2026/12/09 22:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8",
+        "key": null
+      }
+    ]
   },
   {
-    "id": 14665,
+    "id": 15175,
     "title": "Lincoln City vs Stoke City",
     "slug": "Lincoln-City-vs-Stoke-City",
     "cat": "Football",
     "status": "live",
     "event": {
-      "name": "Football",
+      "name": "Championship",
       "category": "Football",
       "teamA": "Lincoln City",
       "teamAFlag": "https://img.sofascore.com/api/v1/team/92/image",
@@ -60,16 +114,23 @@
       "startTimeUTC": "2026/12/09 19:45:00 +0000",
       "endTimeUTC": "2026/12/09 22:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jkss0q4obj/out/v1/61cc70d6d7c84f348d30800110ebe8b1/cenc.mpd",
+        "key": "24ef845a5fab12276baa3d96339c2005:b165a03ff30e7712c296491f54f15554"
+      }
+    ]
   },
   {
-    "id": 14666,
+    "id": 15176,
     "title": "Preston North End vs Portsmouth",
     "slug": "Preston-North-End-vs-Portsmouth",
     "cat": "Football",
     "status": "live",
     "event": {
-      "name": "Football",
+      "name": "Championship",
       "category": "Football",
       "teamA": "Preston North End",
       "teamAFlag": "https://img.sofascore.com/api/v1/team/21/image",
@@ -81,16 +142,23 @@
       "startTimeUTC": "2026/12/09 19:45:00 +0000",
       "endTimeUTC": "2026/12/09 22:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel25.m3u8",
+        "key": null
+      }
+    ]
   },
   {
-    "id": 14635,
+    "id": 15177,
     "title": "Arsenal vs Real Madrid",
     "slug": "Arsenal-vs-Real-Madrid",
     "cat": "Football",
     "status": "live",
     "event": {
-      "name": "Football",
+      "name": "UEFA Champions League",
       "category": "Football",
       "teamA": "Arsenal",
       "teamAFlag": "https://img.sofascore.com/api/v1/team/42/image",
@@ -102,16 +170,101 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/u04aantmue/out/v1/4f5764fbdc004314b7f69229c45a30e5/cenc.mpd",
+        "key": "e2fdb6c4949c2c229f25c78686cd9175:48bd277cb068e04d9d5786928932aabb"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n3cbcf8iey/out/v1/637591506c354904a9b6143a0bc5f143/cenc.mpd",
+        "key": "d5f59fe7d4e53de48e005dce40b5b231:9735e609490c81fb8dd309f6f1387b29"
+      },
+      {
+        "title": "SONYLIV PPV - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lvkzckmsr0/out/v1/7a034f7fd6fb493f9610afe705d45ebf/cenc.mpd",
+        "key": "2845dee7930217818725f619b062e097:2683acd746a2e36108f0512f99e10073"
+      },
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+      },
+      {
+        "title": "PlayZ TV Live",
+        "type": "hls",
+        "url": "https://live-pull.aisports.mobi/moviebox/football001/playlist.m3u8?sign=ab61688b8a99014b70e811ceedd641ba&t=1796824181",
+        "key": null
+      },
+      {
+        "title": "SONYLIV ENG - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888064~acl=/*~id=54433421022119369163275431186306~hmac=b7ebcce3092b0899c439733227f2a70833d35db25b6456c538d948a06276673d",
+        "key": null
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
+        "key": null
+      },
+      {
+        "title": "BeIN Arabic",
+        "type": "hls",
+        "url": "https://y.kkkooora1.com/cdn/live3/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "BeIN Arabic HD",
+        "type": "hls",
+        "url": "https://cp11.adabmedia.com/hls2/bein1.m3u8",
+        "key": null
+      },
+      {
+        "title": "SONYLIV HIN - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796888064~acl=/*~id=54433421022119369163275431186306~hmac=b7ebcce3092b0899c439733227f2a70833d35db25b6456c538d948a06276673d",
+        "key": null
+      },
+      {
+        "title": "SONYLIV TAM - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive0912/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796888064~acl=/*~id=54433421022119369163275431186306~hmac=b7ebcce3092b0899c439733227f2a70833d35db25b6456c538d948a06276673d",
+        "key": null
+      },
+      {
+        "title": "SONYLIV TEL - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0912/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796888064~acl=/*~id=54433421022119369163275431186306~hmac=b7ebcce3092b0899c439733227f2a70833d35db25b6456c538d948a06276673d",
+        "key": null
+      },
+      {
+        "title": "SONYLIV KAN - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0912/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796888064~acl=/*~id=54433421022119369163275431186306~hmac=b7ebcce3092b0899c439733227f2a70833d35db25b6456c538d948a06276673d",
+        "key": null
+      },
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://hdl4.hzzdkj.cn/live/64551271.m3u8",
+        "key": null
+      }
+    ]
   },
   {
-    "id": 14636,
+    "id": 15178,
     "title": "Borussia Dortmund vs Inter",
     "slug": "Borussia-Dortmund-vs-Inter",
     "cat": "Football",
     "status": "live",
     "event": {
-      "name": "Football",
+      "name": "UEFA Champions League",
       "category": "Football",
       "teamA": "Borussia Dortmund",
       "teamAFlag": "https://img.sofascore.com/api/v1/team/2673/image",
@@ -123,16 +276,65 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8sle6uci1v/out/v1/fba42dc9d6f64f46b86fe888e4062db8/cenc.mpd",
+        "key": "1ddcb9f85ab85bc99d116344dae21f9c:2d2679cc1722cbb4f6f7d793ad5ef394"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ypdn2nfa/out/v1/0eb3478adebd44799a63bfbcd308579a/cenc.mpd",
+        "key": "2e758024cdf4dfe3602dd1a2ab553846:f6ef0e8d2dfcec6b00e7cc27397bc4d0"
+      },
+      {
+        "title": "SONYLIV PPV - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/i2ptry8tcq/out/v1/bddb5abfbbb04b3c846d48c206dfb242/cenc.mpd",
+        "key": "1e9e5cbb2ec94b0583c9a9a93c0f1386:b6ebb4ba6439050dd1667164f5f048b8"
+      },
+      {
+        "title": "DAZN DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y38rguiswu/out/v1/c2abaec2f8584a539f9aea71ddc6c333/cenc.mpd",
+        "key": "02cd79ade42f40f626e5fd218e9cd3da:c32452fd81ee908b706fd70d60eb57c3"
+      },
+      {
+        "title": "CBS SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
+        "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+        "key": null
+      },
+      {
+        "title": "SONYLIV ENG - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094590/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888064~acl=/*~id=54433421022119369163275431186306~hmac=b7ebcce3092b0899c439733227f2a70833d35db25b6456c538d948a06276673d",
+        "key": null
+      },
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://hdl4.hzzdkj.cn/live/73222189.m3u8",
+        "key": null
+      }
+    ]
   },
   {
-    "id": 14667,
+    "id": 15179,
     "title": "CD Castellón vs Eibar",
     "slug": "CD-Castellón-vs-Eibar",
     "cat": "Football",
     "status": "live",
     "event": {
-      "name": "Football",
+      "name": "LaLiga 2",
       "category": "Football",
       "teamA": "CD Castellón",
       "teamAFlag": "https://img.sofascore.com/api/v1/team/5067/image",
@@ -144,16 +346,23 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "LALIGA HYPEMOTION Hi Szx🥴",
+        "type": "dash",
+        "url": "https://cache4.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd",
+        "key": "5fc8da8b94c447468ffe392157f8c75e:333b934fdde4c1ee87e7f1c5dac4cb8f"
+      }
+    ]
   },
   {
-    "id": 14668,
+    "id": 15180,
     "title": "FC Andorra vs Mallorca",
     "slug": "FC-Andorra-vs-Mallorca",
     "cat": "Football",
     "status": "live",
     "event": {
-      "name": "Football",
+      "name": "LaLiga 2",
       "category": "Football",
       "teamA": "FC Andorra",
       "teamAFlag": "https://img.sofascore.com/api/v1/team/324871/image",
@@ -165,16 +374,23 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "LALIGA HYPEMOTION ES - AQ  🙄",
+        "type": "dash",
+        "url": "https://cache4.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+      }
+    ]
   },
   {
-    "id": 14669,
+    "id": 15181,
     "title": "Granada vs CD Tenerife",
     "slug": "Granada-vs-CD-Tenerife",
     "cat": "Football",
     "status": "live",
     "event": {
-      "name": "Football",
+      "name": "LaLiga 2",
       "category": "Football",
       "teamA": "Granada",
       "teamAFlag": "https://img.sofascore.com/api/v1/team/33779/image",
@@ -186,16 +402,23 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "LALIGA HYPEMOTION ES - AQ  🙄",
+        "type": "dash",
+        "url": "https://cache4.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+      }
+    ]
   },
   {
-    "id": 14637,
+    "id": 15182,
     "title": "LASK vs Fenerbahçe",
     "slug": "LASK-vs-Fenerbahçe",
     "cat": "Football",
     "status": "live",
     "event": {
-      "name": "Football",
+      "name": "UEFA Champions League",
       "category": "Football",
       "teamA": "LASK",
       "teamAFlag": "https://img.sofascore.com/api/v1/team/2058/image",
@@ -207,16 +430,47 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9mfxmdpco8/out/v1/48d5dd66c35940c5b03d5c39c3b4d11a/cenc.mpd",
+        "key": "c724ff958f8a69f75edb9d7a29d31aa4:07c3690d3d1f1f30acd8bf8c2477f0c7"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nvcqp7qhy9/out/v1/709f7f03757d4aafb30a771e4ae5884e/cenc.mpd",
+        "key": "78f4521b9e22afb3c7523391937097e2:8ad1676e75bc9c1cbabae3595432131c"
+      },
+      {
+        "title": "SONYLIV PPV - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/kdovbvkryx/out/v1/b83be8e4f0e04af1bf6890ad79d9a6ab/cenc.mpd",
+        "key": "5143d73cc520a7cf97853f70f3b4234e:f1354c200bba6fd404355cb701b64e3e"
+      },
+      {
+        "title": "SONYLIV ENG - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2105080/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888064~acl=/*~id=54433421022119369163275431186306~hmac=b7ebcce3092b0899c439733227f2a70833d35db25b6456c538d948a06276673d",
+        "key": null
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+        "key": null
+      }
+    ]
   },
   {
-    "id": 14638,
+    "id": 15183,
     "title": "Liverpool FC vs FC Porto",
     "slug": "Liverpool-FC-vs-FC-Porto",
     "cat": "Football",
     "status": "live",
     "event": {
-      "name": "Football",
+      "name": "UEFA Champions League",
       "category": "Football",
       "teamA": "Liverpool FC",
       "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
@@ -228,16 +482,83 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c8qexdbvby/out/v1/259f6f74390645ba8c395fc7eea303bd/cenc.mpd",
+        "key": "9247542da5df4dd8215ad793d7c07388:512d60c902580d25086b92370c2c249e"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ycpmhwq0g5/out/v1/1650d7fb9ceb4e53ad807820ffc422ba/cenc.mpd",
+        "key": "ca35c868099b59475c94acf7b841552c:d558c7cb75bd34d8e2aff8c4ca815fd9"
+      },
+      {
+        "title": "SONYLIV PPV - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wtqsdgaio0/out/v1/613d47614b4f45e69d95f86bf079d93d/cenc.mpd",
+        "key": "1de5e5852be6f4d1b6ee99fb1c45d424:25ff5c234e054f38de004913a4795c06"
+      },
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+        "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+      },
+      {
+        "title": "TNT SPORTS BR AQ",
+        "type": "dash",
+        "url": "https://absucn2yeiuaaaaya6gwkqye6jcza.ta.bia-cf.live.pv-cdn.net/gru-nitro/live/clients/dash/enc/gwhjevq6ar/out/v1/bf0c281f2dba46cb87434d45ed13003f/cenc.mpd",
+        "key": "83a4bc2c011e2c72b35b7b5f2d35560d:01bd0115c83d3493449181ba68998ab1"
+      },
+      {
+        "title": "DAZN DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a41ulnf0yb/out/v1/1eaded952d2a4bfebe135a2e30202c26/cenc.mpd",
+        "key": "881118c7a8020e00416e3473fa1f4eab:2181ef5890773f578a42f09edbde7419"
+      },
+      {
+        "title": "PlayZ TV Live",
+        "type": "hls",
+        "url": "https://live-pull.aisports.mobi/moviebox/device02/playlist.m3u8?sign=d1331a0eeb5acb533ce46d7cdd890388&t=1796824160",
+        "key": null
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
+        "key": null
+      },
+      {
+        "title": "SONYLIV ENG - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888064~acl=/*~id=54433421022119369163275431186306~hmac=b7ebcce3092b0899c439733227f2a70833d35db25b6456c538d948a06276673d",
+        "key": null
+      },
+      {
+        "title": "PlayZ TV Live",
+        "type": "hls",
+        "url": "https://hdl4.hzzdkj.cn/live/24481200.m3u8",
+        "key": null
+      },
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://hdl4.hzzdkj.cn/live/24481200.m3u8",
+        "key": null
+      }
+    ]
   },
   {
-    "id": 14639,
+    "id": 15184,
     "title": "PSV Eindhoven vs Atlético Madrid",
     "slug": "PSV-Eindhoven-vs-Atlético-Madrid",
     "cat": "Football",
     "status": "live",
     "event": {
-      "name": "Football",
+      "name": "UEFA Champions League",
       "category": "Football",
       "teamA": "PSV Eindhoven",
       "teamAFlag": "https://img.sofascore.com/api/v1/team/2952/image",
@@ -249,16 +570,59 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xwbdfg2tmf/out/v1/6a821c8e363545cab3cdaa2623119756/cenc.mpd",
+        "key": "112ad0bbb5536d48df76aed16c347108:3c76ea8c682252ed1789d1cdb4345501"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c6j080zsmf/out/v1/628ec6d3a0a045d28ffc410e0f36a970/cenc.mpd",
+        "key": "2a953955ec6fc684b6839d52d128b4d9:d516d4c20ddc2272d852192342bcac05"
+      },
+      {
+        "title": "SONYLIV PPV - AQ",
+        "type": "dash",
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/tnle6ybwcr/out/v1/83babec7f5b048328cad335722e38584/cenc.mpd",
+        "key": "905acb0184b8a648f19cab59bfee26f7:5e48fe14a08f71b2da9e262097be3d32"
+      },
+      {
+        "title": "DAZN DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zn4i1ucvz6/out/v1/9c1bfec911754ffe9317e3014b9c2f29/cenc.mpd",
+        "key": "0fb5041076544a77ad0f1d701a7ab5d7:3ef3289db3fdd6871ee36a6f2d09b33b"
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
+        "key": null
+      },
+      {
+        "title": "SONYLIV ENG - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037142/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888064~acl=/*~id=54433421022119369163275431186306~hmac=b7ebcce3092b0899c439733227f2a70833d35db25b6456c538d948a06276673d",
+        "key": null
+      },
+      {
+        "title": "SD STREAM",
+        "type": "hls",
+        "url": "https://hdl4.hzzdkj.cn/live/61669063.m3u8",
+        "key": null
+      }
+    ]
   },
   {
-    "id": 14640,
+    "id": 15185,
     "title": "RC Lens vs Bodø/Glimt",
     "slug": "RC-Lens-vs-Bodø-Glimt",
     "cat": "Football",
     "status": "live",
     "event": {
-      "name": "Football",
+      "name": "UEFA Champions League",
       "category": "Football",
       "teamA": "RC Lens",
       "teamAFlag": "https://img.sofascore.com/api/v1/team/1648/image",
@@ -270,16 +634,53 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/chagzlqbj5/out/v1/46809e16beb74b4882aac41188682305/cenc.mpd",
+        "key": "1a1d7bc79307882ba36cbffd5b31c01d:29d52374a14413c7e4d8b36dfd3924a8"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bmsmwsj23m/out/v1/bd58e789ae804a4b9fa6a439d1056ee9/cenc.mpd",
+        "key": "8027a97831f3dde84bd3de9c7c926aea:e5403f33e883d340f9fa78a866e416dc"
+      },
+      {
+        "title": "SONYLIV PPV - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/cjmhfsq313/out/v1/5cf1d1ba712c4d15a6b7caf2cc7c3edd/cenc.mpd",
+        "key": "4a9a512d01e43a600b987f7dc589ee65:56948107ffeb2f5e83911fab300a1309"
+      },
+      {
+        "title": "DAZN DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zsldplyvpi/out/v1/db87f093b8834fad98b78a7ff7ec4754/cenc.mpd",
+        "key": "a506f4686b886e8ed5521f38fd227123:8ae24e1c5a5b8cbb8c937f4d3052c6d0"
+      },
+      {
+        "title": "SONYLIV ENG - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888064~acl=/*~id=54433421022119369163275431186306~hmac=b7ebcce3092b0899c439733227f2a70833d35db25b6456c538d948a06276673d",
+        "key": null
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8",
+        "key": null
+      }
+    ]
   },
   {
-    "id": 14670,
+    "id": 15186,
     "title": "Southampton vs Burnley",
     "slug": "Southampton-vs-Burnley",
     "cat": "Football",
     "status": "live",
     "event": {
-      "name": "Football",
+      "name": "Championship",
       "category": "Football",
       "teamA": "Southampton",
       "teamAFlag": "https://img.sofascore.com/api/v1/team/45/image",
@@ -291,16 +692,35 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      },
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pw9qjcihvo/out/v1/bd81a738716a4cd7928693efc3b104f0/cenc.mpd",
+        "key": "2c711b372c5228841d534c57be079197:eda87b4f21877eb228dac8ece5a37006"
+      },
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8",
+        "key": null
+      }
+    ]
   },
   {
-    "id": 14641,
+    "id": 15187,
     "title": "VfB Stuttgart vs LOSC Lille",
     "slug": "VfB-Stuttgart-vs-LOSC-Lille",
     "cat": "Football",
     "status": "live",
     "event": {
-      "name": "Football",
+      "name": "UEFA Champions League",
       "category": "Football",
       "teamA": "VfB Stuttgart",
       "teamAFlag": "https://img.sofascore.com/api/v1/team/2677/image",
@@ -312,740 +732,99 @@
       "startTimeUTC": "2026/12/09 20:00:00 +0000",
       "endTimeUTC": "2026/12/09 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/enfo6nkr2e/out/v1/2cb9400c0abe4066bf38c91514fd9daa/cenc.mpd",
+        "key": "ddaf612351d2156965c9daf4f894c870:ea66dc6f85019e6eea0b2eaad4582bf4"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0dvy5mep4p/out/v1/dba0c440efb7440ca6ba4c424c8b7d31/cenc.mpd",
+        "key": "72bb30d6708621c08094152d6b5b5aad:c2a93e22aece1d05ecc8ea5a7eed1f56"
+      },
+      {
+        "title": "DAZN DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yq36xyfnif/out/v1/17b8211ba88b42e5811af71d511e0bfb/cenc.mpd",
+        "key": "b542c512f57d41fb47a245f706384d90:bc6b359281102aab767de9118618d25a"
+      },
+      {
+        "title": "SONYLIV ENG - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888064~acl=/*~id=54433421022119369163275431186306~hmac=b7ebcce3092b0899c439733227f2a70833d35db25b6456c538d948a06276673d",
+        "key": null
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+        "key": null
+      }
+    ]
   },
   {
-    "id": 14676,
-    "title": "FC Kairat Almaty vs Universitatea Craiova",
-    "slug": "FC-Kairat-Almaty-vs-Universitatea-Craiova",
+    "id": 15188,
+    "title": "Peru vs Panama",
+    "slug": "Peru-vs-Panama",
     "cat": "Football",
     "status": "upcoming",
     "event": {
-      "name": "Football",
+      "name": "International Friendly Games",
       "category": "Football",
-      "teamA": "FC Kairat Almaty",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/5172/image",
-      "teamB": "Universitatea Craiova",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/116223/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-10 21:00:00 IST",
-      "endTimeIST": "2026-12-10 23:20:00 IST",
-      "startTimeUTC": "2026/12/10 15:30:00 +0000",
-      "endTimeUTC": "2026/12/10 17:50:00 +0000"
+      "teamA": "Peru",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4790/image",
+      "teamB": "Panama",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/5164/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/851/image/dark",
+      "startTimeIST": "2026-12-10 04:30:00 IST",
+      "endTimeIST": "2026-12-10 06:50:00 IST",
+      "startTimeUTC": "2026/12/09 23:00:00 +0000",
+      "endTimeUTC": "2026/12/10 01:20:00 +0000"
     },
     "dashStreams": []
   },
   {
-    "id": 14677,
-    "title": "AZ Alkmaar vs SK Sturm Graz",
-    "slug": "AZ-Alkmaar-vs-SK-Sturm-Graz",
+    "id": 15196,
+    "title": "Kerala Blasters vs Sporting Delhi",
+    "slug": "Kerala-Blasters-vs-Sporting-Delhi",
     "cat": "Football",
     "status": "upcoming",
     "event": {
-      "name": "Football",
+      "name": "Indian Super League",
       "category": "Football",
-      "teamA": "AZ Alkmaar",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2950/image",
-      "teamB": "SK Sturm Graz",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2051/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
+      "teamA": "Kerala Blasters",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/174598/image",
+      "teamB": "Sporting Delhi",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/331840/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
+      "startTimeIST": "2026-12-10 17:00:00 IST",
+      "endTimeIST": "2026-12-10 19:20:00 IST",
+      "startTimeUTC": "2026/12/10 11:30:00 +0000",
+      "endTimeUTC": "2026/12/10 13:50:00 +0000"
     },
     "dashStreams": []
   },
   {
-    "id": 14678,
-    "title": "FC Iberia 1999 vs FK Crvena zvezda",
-    "slug": "FC-Iberia-1999-vs-FK-Crvena-zvezda",
+    "id": 15197,
+    "title": "Công An Hà Nội vs Preah Khan Reach Svay Rieng FC",
+    "slug": "Công-An-Hà-Nội-vs-Preah-Khan-Reach-Svay-Rieng-FC",
     "cat": "Football",
     "status": "upcoming",
     "event": {
-      "name": "Football",
+      "name": "ASEAN Club Championship",
       "category": "Football",
-      "teamA": "FC Iberia 1999",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/116312/image",
-      "teamB": "FK Crvena zvezda",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/5149/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14679,
-    "title": "FC København vs FC Lugano",
-    "slug": "FC-København-vs-FC-Lugano",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "FC København",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1284/image",
-      "teamB": "FC Lugano",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2443/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14680,
-    "title": "Getafe vs Inter Club d'Escaldes",
-    "slug": "Getafe-vs-Inter-Club-d'Escaldes",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Getafe",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2859/image",
-      "teamB": "Inter Club d'Escaldes",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/37946/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14681,
-    "title": "Hapoel Be'er Sheva vs Juventus",
-    "slug": "Hapoel-Be'er-Sheva-vs-Juventus",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Hapoel Be'er Sheva",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/5202/image",
-      "teamB": "Juventus",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2687/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14682,
-    "title": "Jagiellonia Białystok vs Crystal Palace",
-    "slug": "Jagiellonia-Białystok-vs-Crystal-Palace",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Jagiellonia Białystok",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/7691/image",
-      "teamB": "Crystal Palace",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14683,
-    "title": "Kuopion Palloseura vs CSKA Sofia",
-    "slug": "Kuopion-Palloseura-vs-CSKA-Sofia",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Kuopion Palloseura",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2244/image",
-      "teamB": "CSKA Sofia",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3275/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14684,
-    "title": "Lincoln Red Imps vs FC Midtjylland",
-    "slug": "Lincoln-Red-Imps-vs-FC-Midtjylland",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Lincoln Red Imps",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/126304/image",
-      "teamB": "FC Midtjylland",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1289/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14685,
-    "title": "NK Celje vs Olympiacos FC",
-    "slug": "NK-Celje-vs-Olympiacos-FC",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "NK Celje",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2413/image",
-      "teamB": "Olympiacos FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3245/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14686,
-    "title": "Olympique de Marseille vs Celta Vigo",
-    "slug": "Olympique-de-Marseille-vs-Celta-Vigo",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Olympique de Marseille",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1641/image",
-      "teamB": "Celta Vigo",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2821/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14687,
-    "title": "Omonia Nicosia vs Celtic",
-    "slug": "Omonia-Nicosia-vs-Celtic",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Omonia Nicosia",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3395/image",
-      "teamB": "Celtic",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2352/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14688,
-    "title": "Riga FC vs Atalanta",
-    "slug": "Riga-FC-vs-Atalanta",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Riga FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/162368/image",
-      "teamB": "Atalanta",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2686/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14689,
-    "title": "RSC Anderlecht vs TSG Hoffenheim",
-    "slug": "RSC-Anderlecht-vs-TSG-Hoffenheim",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "RSC Anderlecht",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2900/image",
-      "teamB": "TSG Hoffenheim",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2569/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14690,
-    "title": "SC Freiburg vs Panathinaikos FC",
-    "slug": "SC-Freiburg-vs-Panathinaikos-FC",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "SC Freiburg",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2538/image",
-      "teamB": "Panathinaikos FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3248/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14691,
-    "title": "SK Brann vs Sporting Braga",
-    "slug": "SK-Brann-vs-Sporting-Braga",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "SK Brann",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1159/image",
-      "teamB": "Sporting Braga",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2999/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14692,
-    "title": "Stade Rennais vs GNK Dinamo Zagreb",
-    "slug": "Stade-Rennais-vs-GNK-Dinamo-Zagreb",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Stade Rennais",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1658/image",
-      "teamB": "GNK Dinamo Zagreb",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2032/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14693,
-    "title": "Trabzonspor vs FK Jablonec",
-    "slug": "Trabzonspor-vs-FK-Jablonec",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Trabzonspor",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3051/image",
-      "teamB": "FK Jablonec",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2205/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14694,
-    "title": "AC Milan vs Sunderland",
-    "slug": "AC-Milan-vs-Sunderland",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "AC Milan",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2692/image",
-      "teamB": "Sunderland",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-11 01:30:00 IST",
-      "endTimeIST": "2026-12-11 03:50:00 IST",
-      "startTimeUTC": "2026/12/10 20:00:00 +0000",
-      "endTimeUTC": "2026/12/10 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14695,
-    "title": "AGF vs FC Twente",
-    "slug": "AGF-vs-FC-Twente",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "AGF",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1291/image",
-      "teamB": "FC Twente",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2955/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-11 01:30:00 IST",
-      "endTimeIST": "2026-12-11 03:50:00 IST",
-      "startTimeUTC": "2026/12/10 20:00:00 +0000",
-      "endTimeUTC": "2026/12/10 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14696,
-    "title": "Bayer 04 Leverkusen vs Beşiktaş JK",
-    "slug": "Bayer-04-Leverkusen-vs-Beşiktaş-JK",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Bayer 04 Leverkusen",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2681/image",
-      "teamB": "Beşiktaş JK",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3050/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-11 01:30:00 IST",
-      "endTimeIST": "2026-12-11 03:50:00 IST",
-      "startTimeUTC": "2026/12/10 20:00:00 +0000",
-      "endTimeUTC": "2026/12/10 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14697,
-    "title": "Benfica vs OFI Crete",
-    "slug": "Benfica-vs-OFI-Crete",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Benfica",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3006/image",
-      "teamB": "OFI Crete",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3241/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-11 01:30:00 IST",
-      "endTimeIST": "2026-12-11 03:50:00 IST",
-      "startTimeUTC": "2026/12/10 20:00:00 +0000",
-      "endTimeUTC": "2026/12/10 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14698,
-    "title": "Bournemouth vs FC Viktoria Plzeň",
-    "slug": "Bournemouth-vs-FC-Viktoria-Plzeň",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Bournemouth",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/60/image",
-      "teamB": "FC Viktoria Plzeň",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4502/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-11 01:30:00 IST",
-      "endTimeIST": "2026-12-11 03:50:00 IST",
-      "startTimeUTC": "2026/12/10 20:00:00 +0000",
-      "endTimeUTC": "2026/12/10 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14699,
-    "title": "Brighton & Hove Albion vs AS Monaco",
-    "slug": "Brighton-&-Hove-Albion-vs-AS-Monaco",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Brighton & Hove Albion",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/30/image",
-      "teamB": "AS Monaco",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1653/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-11 01:30:00 IST",
-      "endTimeIST": "2026-12-11 03:50:00 IST",
-      "startTimeUTC": "2026/12/10 20:00:00 +0000",
-      "endTimeUTC": "2026/12/10 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14700,
-    "title": "FC Thun vs KAA Gent",
-    "slug": "FC-Thun-vs-KAA-Gent",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "FC Thun",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2454/image",
-      "teamB": "KAA Gent",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2903/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-11 01:30:00 IST",
-      "endTimeIST": "2026-12-11 03:50:00 IST",
-      "startTimeUTC": "2026/12/10 20:00:00 +0000",
-      "endTimeUTC": "2026/12/10 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14701,
-    "title": "Heart of Midlothian vs FK Borac Banja Luka",
-    "slug": "Heart-of-Midlothian-vs-FK-Borac-Banja-Luka",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Heart of Midlothian",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2353/image",
-      "teamB": "FK Borac Banja Luka",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/5235/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-11 01:30:00 IST",
-      "endTimeIST": "2026-12-11 03:50:00 IST",
-      "startTimeUTC": "2026/12/10 20:00:00 +0000",
-      "endTimeUTC": "2026/12/10 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14702,
-    "title": "HNK Hajduk Split vs FC Nordsjælland",
-    "slug": "HNK-Hajduk-Split-vs-FC-Nordsjælland",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "HNK Hajduk Split",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2036/image",
-      "teamB": "FC Nordsjælland",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1292/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-11 01:30:00 IST",
-      "endTimeIST": "2026-12-11 03:50:00 IST",
-      "startTimeUTC": "2026/12/10 20:00:00 +0000",
-      "endTimeUTC": "2026/12/10 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14703,
-    "title": "KF Egnatia vs FK Kauno Žalgiris",
-    "slug": "KF-Egnatia-vs-FK-Kauno-Žalgiris",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "KF Egnatia",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/264619/image",
-      "teamB": "FK Kauno Žalgiris",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/80741/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-11 01:30:00 IST",
-      "endTimeIST": "2026-12-11 03:50:00 IST",
-      "startTimeUTC": "2026/12/10 20:00:00 +0000",
-      "endTimeUTC": "2026/12/10 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14704,
-    "title": "Lech Poznań vs Ferencváros TC",
-    "slug": "Lech-Poznań-vs-Ferencváros-TC",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Lech Poznań",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3121/image",
-      "teamB": "Ferencváros TC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1925/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-11 01:30:00 IST",
-      "endTimeIST": "2026-12-11 03:50:00 IST",
-      "startTimeUTC": "2026/12/10 20:00:00 +0000",
-      "endTimeUTC": "2026/12/10 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14705,
-    "title": "Levski Sofia vs Lillestrøm SK",
-    "slug": "Levski-Sofia-vs-Lillestrøm-SK",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Levski Sofia",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3273/image",
-      "teamB": "Lillestrøm SK",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/664/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-11 01:30:00 IST",
-      "endTimeIST": "2026-12-11 03:50:00 IST",
-      "startTimeUTC": "2026/12/10 20:00:00 +0000",
-      "endTimeUTC": "2026/12/10 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14706,
-    "title": "Mjällby AIF vs Pafos FC",
-    "slug": "Mjällby-AIF-vs-Pafos-FC",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Mjällby AIF",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1783/image",
-      "teamB": "Pafos FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/171626/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-11 01:30:00 IST",
-      "endTimeIST": "2026-12-11 03:50:00 IST",
-      "startTimeUTC": "2026/12/10 20:00:00 +0000",
-      "endTimeUTC": "2026/12/10 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14707,
-    "title": "Olympique Lyonnais vs Royale Union Saint-Gilloise",
-    "slug": "Olympique-Lyonnais-vs-Royale-Union-Saint-Gilloise",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Olympique Lyonnais",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1649/image",
-      "teamB": "Royale Union Saint-Gilloise",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4860/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-11 01:30:00 IST",
-      "endTimeIST": "2026-12-11 03:50:00 IST",
-      "startTimeUTC": "2026/12/10 20:00:00 +0000",
-      "endTimeUTC": "2026/12/10 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14708,
-    "title": "Real Sociedad vs Torreense",
-    "slug": "Real-Sociedad-vs-Torreense",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Real Sociedad",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2824/image",
-      "teamB": "Torreense",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/25787/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-11 01:30:00 IST",
-      "endTimeIST": "2026-12-11 03:50:00 IST",
-      "startTimeUTC": "2026/12/10 20:00:00 +0000",
-      "endTimeUTC": "2026/12/10 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14709,
-    "title": "Red Bull Salzburg vs AC Sparta Praha",
-    "slug": "Red-Bull-Salzburg-vs-AC-Sparta-Praha",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Red Bull Salzburg",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2046/image",
-      "teamB": "AC Sparta Praha",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2218/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-11 01:30:00 IST",
-      "endTimeIST": "2026-12-11 03:50:00 IST",
-      "startTimeUTC": "2026/12/10 20:00:00 +0000",
-      "endTimeUTC": "2026/12/10 22:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 14710,
-    "title": "Sint-Truidense VV vs AFC Ajax",
-    "slug": "Sint-Truidense-VV-vs-AFC-Ajax",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Sint-Truidense VV",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2895/image",
-      "teamB": "AFC Ajax",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2953/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-11 01:30:00 IST",
-      "endTimeIST": "2026-12-11 03:50:00 IST",
-      "startTimeUTC": "2026/12/10 20:00:00 +0000",
-      "endTimeUTC": "2026/12/10 22:20:00 +0000"
+      "teamA": "Công An Hà Nội",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/193616/image",
+      "teamB": "Preah Khan Reach Svay Rieng FC",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/153474/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
+      "startTimeIST": "2026-12-10 18:00:00 IST",
+      "endTimeIST": "2026-12-10 20:20:00 IST",
+      "startTimeUTC": "2026/12/10 12:30:00 +0000",
+      "endTimeUTC": "2026/12/10 14:50:00 +0000"
     },
     "dashStreams": []
   }
