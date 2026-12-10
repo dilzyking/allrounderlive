@@ -20,6 +20,12 @@
     },
     "dashStreams": [
       {
+        "title": "SONYLIV PPV - AQ",
+        "type": "dash",
+        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/e4iomjs1ov/out/v1/523fd3616e3a4593b197e7622e566da8/cenc.mpd",
+        "key": "0deaad7e7ee0944d0e02da0c78475cc9:95e2a5a89d30addacab1abc6bd775144"
+      },
+      {
         "title": "SONYLIV ENG - AQ",
         "type": "hls",
         "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796942642~acl=/*~id=13971021879994852182623975448349~hmac=5ff1b1b134d54414a2aa2b4f8f3ce18ef49a7d5744fdcec4af3e1879099df15e",
