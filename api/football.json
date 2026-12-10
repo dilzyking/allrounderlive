@@ -1,103 +1,5 @@
 [
   {
-    "id": 15501,
-    "title": "Hapoel Be'er Sheva vs Juventus",
-    "slug": "Hapoel-Be'er-Sheva-vs-Juventus",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "UEFA Europa League",
-      "category": "Football",
-      "teamA": "Hapoel Be'er Sheva",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/5202/image",
-      "teamB": "Juventus",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2687/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yju1zokczv/out/v1/70a8dda59a0d498cae439b5552f285cf/cenc.mpd",
-        "key": "e38bc903c417d3297cc6544263fc245f:ebc24a83ff763728c08f05e677790cd6"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qagboq5m1o/out/v1/d8fc4ccd2f41416dbb81e6e2e9a82d48/cenc.mpd",
-        "key": "039393c8f91f49b25f60e413ca9e9dcb:83a231ce9af7cc6c47b4be0bf01aa443"
-      },
-      {
-        "title": "SONYLIV ENG - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796966317~acl=/*~id=41356765354575455221793786814195~hmac=f68c8c8d0eec639af29fd643b9d262e58bd43ac6b77ff180da22aaa7b953f9e6",
-        "key": null
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 15502,
-    "title": "Jagiellonia Białystok vs Crystal Palace",
-    "slug": "Jagiellonia-Białystok-vs-Crystal-Palace",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "UEFA Europa League",
-      "category": "Football",
-      "teamA": "Jagiellonia Białystok",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/7691/image",
-      "teamB": "Crystal Palace",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3nok74qwre/out/v1/b6954db6296a439ea3b4f431ada2ce6f/cenc.mpd",
-        "key": "c775686c31974fb8009fa0ea8524a32a:70c50b82a52475a3bc042b21a588ce91"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/raiutpsoaw/out/v1/0b1cf6f71cf44023882bd9b2c38505d8/cenc.mpd",
-        "key": "5b2e6a8482f2f61682d0195506c3b307:eede2ff858e7ee6a4f0cb15649e5a43d"
-      },
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-      },
-      {
-        "title": "SONYLIV ENG - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796966317~acl=/*~id=41356765354575455221793786814195~hmac=f68c8c8d0eec639af29fd643b9d262e58bd43ac6b77ff180da22aaa7b953f9e6",
-        "key": null
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 15508,
     "title": "AC Milan vs Sunderland",
     "slug": "AC-Milan-vs-Sunderland",
@@ -171,7 +73,14 @@
       "startTimeUTC": "2026/12/10 20:00:00 +0000",
       "endTimeUTC": "2026/12/10 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "SKY SPORT",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+        "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+      }
+    ]
   },
   {
     "id": 15510,
@@ -192,7 +101,14 @@
       "startTimeUTC": "2026/12/10 20:00:00 +0000",
       "endTimeUTC": "2026/12/10 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mbfuivympd/out/v1/b1378566c2ae43edbc21849a9109d30e/cenc.mpd",
+        "key": "86fdc86e98621a24140bd5d00531d4f2:cca18939bd606b69bb369d07b2d797c3"
+      }
+    ]
   },
   {
     "id": 15511,
@@ -275,7 +191,14 @@
       "startTimeUTC": "2026/12/10 20:00:00 +0000",
       "endTimeUTC": "2026/12/10 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zvxv5npdkc/out/v1/396df291459b46999b8a821988510e93/cenc.mpd",
+        "key": "8f5abeaedf4bf6d5c0255b4ebe570bed:2a3c78b87c0b8693cc4caa56832b373b"
+      }
+    ]
   },
   {
     "id": 15491,
@@ -324,7 +247,14 @@
       "startTimeUTC": "2026/12/10 20:00:00 +0000",
       "endTimeUTC": "2026/12/10 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cs05ghgqdf/out/v1/6786ede03255463fa189e437a8551dae/cenc.mpd",
+        "key": "d0cd53112642cc42cca26cf556e257ff:28dbe5ee489416a81d11b115efab1a75"
+      }
+    ]
   },
   {
     "id": 15493,
@@ -345,7 +275,14 @@
       "startTimeUTC": "2026/12/10 20:00:00 +0000",
       "endTimeUTC": "2026/12/10 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kcl5fo5dml/out/v1/fefb058159a74223aad014543ef7dc75/cenc.mpd",
+        "key": "ef2cce7b9f37bfdaa8441bf8d98c2274:65fe6bab2ee5f6b73c980f873ffa0691"
+      }
+    ]
   },
   {
     "id": 15512,
