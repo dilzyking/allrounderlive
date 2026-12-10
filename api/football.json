@@ -56,7 +56,7 @@
     "title": "Diriyah vs Al-Fayha",
     "slug": "Diriyah-vs-Al-Fayha",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Saudi Pro League",
       "category": "Football",
@@ -98,7 +98,14 @@
       "startTimeUTC": "2026/12/10 17:45:00 +0000",
       "endTimeUTC": "2026/12/10 20:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/htnfoivmhm/out/v1/1bd4dde7297b481c966f87297f6ab6ff/cenc.mpd",
+        "key": "6ec45d9d2f75deb9386f0dece4b605a9:1778755fb3243da6a73cad1192033811"
+      }
+    ]
   },
   {
     "id": 15500,
@@ -203,7 +210,20 @@
       "startTimeUTC": "2026/12/10 17:45:00 +0000",
       "endTimeUTC": "2026/12/10 20:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qagboq5m1o/out/v1/d8fc4ccd2f41416dbb81e6e2e9a82d48/cenc.mpd",
+        "key": "039393c8f91f49b25f60e413ca9e9dcb:83a231ce9af7cc6c47b4be0bf01aa443"
+      },
+      {
+        "title": "SONYLIV ENG - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796966317~acl=/*~id=41356765354575455221793786814195~hmac=f68c8c8d0eec639af29fd643b9d262e58bd43ac6b77ff180da22aaa7b953f9e6",
+        "key": null
+      }
+    ]
   },
   {
     "id": 15502,
@@ -378,7 +398,14 @@
       "startTimeUTC": "2026/12/10 17:45:00 +0000",
       "endTimeUTC": "2026/12/10 20:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2mcgbqxvfi/out/v1/667599f28dcf42b1a58dd6d7f6e8d498/cenc.mpd",
+        "key": "6156a76ae9c0edb0d7691d8db0057438:e011f74f5f6f48b4064ad337ddcc4b4b"
+      }
+    ]
   },
   {
     "id": 15485,
@@ -462,7 +489,14 @@
       "startTimeUTC": "2026/12/10 17:45:00 +0000",
       "endTimeUTC": "2026/12/10 20:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/79ma9rm0qu/out/v1/405fe435acf74ed59404f98e9758b944/cenc.mpd",
+        "key": "095f0ce80820dff7cc40475d9d13e38a:f7122ac990f124bc087e2e27a70723e8"
+      }
+    ]
   },
   {
     "id": 15508,
