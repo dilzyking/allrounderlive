@@ -28,46 +28,6 @@
     ]
   },
   {
-    "id": 15499,
-    "title": "AZ Alkmaar vs SK Sturm Graz",
-    "slug": "AZ-Alkmaar-vs-SK-Sturm-Graz",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "UEFA Europa League",
-      "category": "Football",
-      "teamA": "AZ Alkmaar",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2950/image",
-      "teamB": "SK Sturm Graz",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2051/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vrvqv5f5ut/out/v1/5b3685b4da104274a852beb5413728ce/cenc.mpd",
-        "key": "c1f593884e41864689473a66a2fbae79:898694b9722c6f643803b53762d2f15e"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/htnfoivmhm/out/v1/1bd4dde7297b481c966f87297f6ab6ff/cenc.mpd",
-        "key": "6ec45d9d2f75deb9386f0dece4b605a9:1778755fb3243da6a73cad1192033811"
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 15500,
     "title": "FC Ararat-Armenia vs NEC Nijmegen",
     "slug": "FC-Ararat-Armenia-vs-NEC-Nijmegen",
@@ -88,10 +48,22 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pkqbu7lj9t/out/v1/6a77abc7ceb64546a0fa25d24d579c70/cenc.mpd",
+        "key": "fbf2ebf1db4f7391782314aca80e3f33:b8d60da1054d323aca72b8206b45d9cf"
+      },
+      {
         "title": "PARAMOUNT+ - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jif2gv4wq2/out/v1/b6fccea654b8426c800f2a19579e1e2a/cenc.mpd",
         "key": "5789e71cf7fe5a33df30fa7698a40b2a:afd57faefc26a10a8ae304dcc89d1968"
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+        "key": null
       }
     ]
   },
@@ -126,40 +98,6 @@
         "type": "dash",
         "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/j5uhev8xnc/out/v1/478fd622f1ce42d3a6abd5e2c3af287a/cenc.mpd",
         "key": "aa8474f7544ec917f2e2186102c7ca3b:2e2b751509f0d099c8e6cd5dbe68bb87"
-      }
-    ]
-  },
-  {
-    "id": 15480,
-    "title": "FC København vs FC Lugano",
-    "slug": "FC-København-vs-FC-Lugano",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "UEFA Conference League",
-      "category": "Football",
-      "teamA": "FC København",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1284/image",
-      "teamB": "FC Lugano",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2443/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cu8ywg5mbf/out/v1/4ec494c26cf14225ae0fdef976f1be65/cenc.mpd",
-        "key": "8118f4b016fc8c2c76256e5d9e06b5d8:ac15068ff32c91e92840cf7f56c797e7"
-      },
-      {
-        "title": "SONYLIV PPV - AQ",
-        "type": "dash",
-        "url": "https://a186live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLqiPBhprGuIPA2Zha2FtYWkCeChmaWQ6MDFhMjYxMDMtMGE3YS03MTAyLWEzOGQtZmVhNmNkOWVhZTUxGQE4oQWhAnghL3BsYXliYWNrL20vYzRhenk3ejhudC9jNGF6eTd6OG50WCBfdKlM7g080ScXFr30szijjcfDRaSu9hSrF_Nx6FejvA/lhr-nitro/playback/m/c4azy7z8nt/c4azy7z8nt/cenc.mpd",
-        "key": "410717b52f6d5382dc2359f8c2d2c401:7fce534dbe5eadce7fb47c47b4b6835c"
       }
     ]
   },
@@ -212,6 +150,12 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yju1zokczv/out/v1/70a8dda59a0d498cae439b5552f285cf/cenc.mpd",
+        "key": "e38bc903c417d3297cc6544263fc245f:ebc24a83ff763728c08f05e677790cd6"
+      },
+      {
         "title": "PARAMOUNT+ - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qagboq5m1o/out/v1/d8fc4ccd2f41416dbb81e6e2e9a82d48/cenc.mpd",
@@ -221,6 +165,12 @@
         "title": "SONYLIV ENG - AQ",
         "type": "hls",
         "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796966317~acl=/*~id=41356765354575455221793786814195~hmac=f68c8c8d0eec639af29fd643b9d262e58bd43ac6b77ff180da22aaa7b953f9e6",
+        "key": null
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
         "key": null
       }
     ]
@@ -246,117 +196,33 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3nok74qwre/out/v1/b6954db6296a439ea3b4f431ada2ce6f/cenc.mpd",
+        "key": "c775686c31974fb8009fa0ea8524a32a:70c50b82a52475a3bc042b21a588ce91"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/raiutpsoaw/out/v1/0b1cf6f71cf44023882bd9b2c38505d8/cenc.mpd",
+        "key": "5b2e6a8482f2f61682d0195506c3b307:eede2ff858e7ee6a4f0cb15649e5a43d"
+      },
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+      },
+      {
         "title": "SONYLIV ENG - AQ",
         "type": "hls",
         "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796966317~acl=/*~id=41356765354575455221793786814195~hmac=f68c8c8d0eec639af29fd643b9d262e58bd43ac6b77ff180da22aaa7b953f9e6",
         "key": null
-      }
-    ]
-  },
-  {
-    "id": 15482,
-    "title": "Kuopion Palloseura vs CSKA Sofia",
-    "slug": "Kuopion-Palloseura-vs-CSKA-Sofia",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "UEFA Conference League",
-      "category": "Football",
-      "teamA": "Kuopion Palloseura",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2244/image",
-      "teamB": "CSKA Sofia",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3275/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ndmzy2bozt/out/v1/80c02971169a446fb6dfd8c796f60e7a/cenc.mpd",
-        "key": "c27fc4ebd1bf24689b3423dd9979c0b2:50b8170f37f9491f1d8e70e0e927f000"
-      },
-      {
-        "title": "SONYLIV PPV - AQ",
-        "type": "dash",
-        "url": "https://ABKWPI7AAAAAAAAMBKI6E6WKLSGAG.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLqixBhprGuIxA2pjbG91ZGZyb250AngoZmlkOjAxYTI2MTAzLTkyZGItNzUzZS05NmYzLWMwMjAyZGU3OWMzZBkBOKEFoQJ4IS9wbGF5YmFjay9tL2w1Y3BwdWl3bWMvbDVjcHB1aXdtY1ggh8CjdGc1JZ5BaktKE_dzcBleaciPdZgKEko9dja3COk/fra-nitro/playback/m/l5cppuiwmc/l5cppuiwmc/cenc.mpd",
-        "key": "ead5322566bde33d66a849c7fcba0c87:fbdfced63fd3e7a156152b2d913044ad"
-      }
-    ]
-  },
-  {
-    "id": 15483,
-    "title": "Lincoln Red Imps vs FC Midtjylland",
-    "slug": "Lincoln-Red-Imps-vs-FC-Midtjylland",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "UEFA Conference League",
-      "category": "Football",
-      "teamA": "Lincoln Red Imps",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/126304/image",
-      "teamB": "FC Midtjylland",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1289/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qjziaapmro/out/v1/76d59b6d4ec149968c09b71b07d053ab/cenc.mpd",
-        "key": "f4a0d980ab35157f3d1551fdb37bf6d5:b67dab2388be06d0fad4e59e241b6e54"
-      },
-      {
-        "title": "SONYLIV PPV - AQ",
-        "type": "dash",
-        "url": "https://ABKWPI7AAAAAAAAMBYYXDM3OK4QKW.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLqioBhprGuIoA2pjbG91ZGZyb250AngoZmlkOjAxYTI2MTAzLTZlZjEtNzA2Yy05ZWYwLWM3MzVhZjNjMWEyORkBOKEFoQJ4IS9wbGF5YmFjay9tL2ZhYnNhMGNubmYvZmFic2EwY25uZlggIi7RVR3py4M4PCSFfpXlUQVpFb6VJTmmo9sB6zvCDPc/fra-nitro/playback/m/fabsa0cnnf/fabsa0cnnf/cenc.mpd",
-        "key": "5775bb43da2fba3abd0881c51c87e719:94f932b6b7a1401aff51558e6e6e4fe5"
-      }
-    ]
-  },
-  {
-    "id": 15503,
-    "title": "NK Celje vs Olympiacos FC",
-    "slug": "NK-Celje-vs-Olympiacos-FC",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "UEFA Europa League",
-      "category": "Football",
-      "teamA": "NK Celje",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2413/image",
-      "teamB": "Olympiacos FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3245/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xi2sfhw3vy/out/v1/128fff8cdb4f4c6b95f72935f70cb374/cenc.mpd",
-        "key": "cee66e3ca3b6c74a60e2de42b5395335:e150808985fc92ca7ea08eb5b04d510f"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jcaa1jjcxl/out/v1/aac26a75172f40b2918d24a17ee87453/cenc.mpd",
-        "key": "25f825cd612c5f6cf35bf58019ad6d08:356799a5bee1519635207c60f5ebb5d0"
       },
       {
         "title": "TAPMAD - AQ",
         "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
         "key": null
       }
     ]
@@ -422,6 +288,12 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/azuokgpxda/out/v1/c527a258230245959799c80d588db510/cenc.mpd",
+        "key": "36d16d200b1aff2fb604ac87df52198f:277e92d64317b2279e0ff49bdbce8cbc"
+      },
+      {
         "title": "PARAMOUNT+ - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wvj3plkwhp/out/v1/6e03f5c2fcf941d58450d3c1963890c3/cenc.mpd",
@@ -432,46 +304,12 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
         "key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
-      }
-    ]
-  },
-  {
-    "id": 15484,
-    "title": "Riga FC vs Atalanta",
-    "slug": "Riga-FC-vs-Atalanta",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "UEFA Conference League",
-      "category": "Football",
-      "teamA": "Riga FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/162368/image",
-      "teamB": "Atalanta",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2686/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rkpgn2m4n9/out/v1/0113f0100be04da3b9a1fdde5284ac39/cenc.mpd",
-        "key": "ec16755f255da40e2c5a0053db5be73c:f3786e32a5f41c78c58b0921074aaa46"
       },
       {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sc0sj5csn5/out/v1/257f7df115b14e849edcf31180e8ee19/cenc.mpd",
-        "key": "dab90a60242cc1883e5c8e9faae8306c:cc93975691dc6a8a06c03ef8e4f00bbd"
-      },
-      {
-        "title": "SONYLIV PPV - AQ",
-        "type": "dash",
-        "url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/w2mczsnhnb/out/v1/ae3a6dff62f14fe280ba4dfed932173b/cenc.mpd",
-        "key": "8997a93cd1c788a5f83a46f18560aa2d:c0aece9e1ccffaf80226a9a5a315dde6"
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+        "key": null
       }
     ]
   },
@@ -496,10 +334,22 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/owqbiprr3d/out/v1/04a0618893ce4522a4c359eea7ecc077/cenc.mpd",
+        "key": "f92aaf46797246787d1dd684573db31e:e608249f1828a28800be7b749819ddf7"
+      },
+      {
         "title": "PARAMOUNT+ - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2mcgbqxvfi/out/v1/667599f28dcf42b1a58dd6d7f6e8d498/cenc.mpd",
         "key": "6156a76ae9c0edb0d7691d8db0057438:e011f74f5f6f48b4064ad337ddcc4b4b"
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+        "key": null
       }
     ]
   },
@@ -544,102 +394,6 @@
     ]
   },
   {
-    "id": 15486,
-    "title": "SK Brann vs Sporting Braga",
-    "slug": "SK-Brann-vs-Sporting-Braga",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "UEFA Conference League",
-      "category": "Football",
-      "teamA": "SK Brann",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1159/image",
-      "teamB": "Sporting Braga",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2999/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bhffuacedm/out/v1/fca4ba88a50342419385a3224abfb371/cenc.mpd",
-        "key": "8b35df18bab8c2ef19bbd0c0f51ee73e:651905ddcaa2d190d79a95b19e900a5e"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aytztfhnau/out/v1/a5ec48eda46e42b5bb3c02e28ef9ffa4/cenc.mpd",
-        "key": "eb75453637bb7003929f67b08de3fab7:d75e23aed7ad00bc604107541b60a634"
-      }
-    ]
-  },
-  {
-    "id": 15507,
-    "title": "Stade Rennais vs GNK Dinamo Zagreb",
-    "slug": "Stade-Rennais-vs-GNK-Dinamo-Zagreb",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "UEFA Europa League",
-      "category": "Football",
-      "teamA": "Stade Rennais",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1658/image",
-      "teamB": "GNK Dinamo Zagreb",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2032/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qvogf3qy1t/out/v1/8df9cd2c527c4f6bb4a74aef09af40cb/cenc.mpd",
-        "key": "23698c2b7129b194d3c68446235126f6:9a503e4560165c9b9ce73b4ed2eab60b"
-      }
-    ]
-  },
-  {
-    "id": 15487,
-    "title": "Trabzonspor vs FK Jablonec",
-    "slug": "Trabzonspor-vs-FK-Jablonec",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "UEFA Conference League",
-      "category": "Football",
-      "teamA": "Trabzonspor",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3051/image",
-      "teamB": "FK Jablonec",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2205/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-10 23:15:00 IST",
-      "endTimeIST": "2026-12-11 01:35:00 IST",
-      "startTimeUTC": "2026/12/10 17:45:00 +0000",
-      "endTimeUTC": "2026/12/10 20:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/afbq50ce9i/out/v1/f7363b1eab3b4512ad471769a3b8f4b2/cenc.mpd",
-        "key": "bd88349044a26f8f7431b7d8f8ee3d3e:f78a684fcbb70ddb876d13d53d1dbf32"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/79ma9rm0qu/out/v1/405fe435acf74ed59404f98e9758b944/cenc.mpd",
-        "key": "095f0ce80820dff7cc40475d9d13e38a:f7122ac990f124bc087e2e27a70723e8"
-      }
-    ]
-  },
-  {
     "id": 15508,
     "title": "AC Milan vs Sunderland",
     "slug": "AC-Milan-vs-Sunderland",
@@ -658,7 +412,20 @@
       "startTimeUTC": "2026/12/10 20:00:00 +0000",
       "endTimeUTC": "2026/12/10 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+        "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 15488,
@@ -763,7 +530,14 @@
       "startTimeUTC": "2026/12/10 20:00:00 +0000",
       "endTimeUTC": "2026/12/10 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+        "key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+      }
+    ]
   },
   {
     "id": 15490,
@@ -805,7 +579,14 @@
       "startTimeUTC": "2026/12/10 20:00:00 +0000",
       "endTimeUTC": "2026/12/10 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
+        "key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
+      }
+    ]
   },
   {
     "id": 15492,
