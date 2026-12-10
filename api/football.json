@@ -1,57 +1,5 @@
 [
   {
-    "id": 15478,
-    "title": "FC Kairat Almaty vs Universitatea Craiova",
-    "slug": "FC-Kairat-Almaty-vs-Universitatea-Craiova",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "UEFA Conference League",
-      "category": "Football",
-      "teamA": "FC Kairat Almaty",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/5172/image",
-      "teamB": "Universitatea Craiova",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/116223/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-      "startTimeIST": "2026-12-10 21:00:00 IST",
-      "endTimeIST": "2026-12-10 23:20:00 IST",
-      "startTimeUTC": "2026/12/10 15:30:00 +0000",
-      "endTimeUTC": "2026/12/10 17:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b6jrl80tr0/out/v1/4c95f866c7cc46268f067f48f8c3b992/cenc.mpd",
-        "key": "7c6bc16ba43ba9c5b1e879b892c286f2:e9c3dbc650880c44208237a8e2a2d596"
-      },
-      {
-        "title": "SONYLIV PPV - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/gmwbep1ho6/out/v1/a1fd6df5a62e4321940ad56516a2e524/cenc.mpd",
-        "key": "60cc7f1411965ea768d5739097fe2aca:3b0550f23da23039d974f249e205a0d2"
-      },
-      {
-        "title": "SONYLIV PPV S2 - AQ",
-        "type": "dash",
-        "url": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/k6auh2bfh3/out/v1/935ce11625bc4ca0b732c613d7f78da5/cenc.mpd",
-        "key": "aaeef9cda5868a50f155a6f77da1f5b4:902d1b0cb79e57bdb44113614bf5dd3e"
-      },
-      {
-        "title": "SPORT 1 CZ AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      },
-      {
-        "title": "SONYLIV AQ",
-        "type": "hls",
-        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2018458/Footlive1012/ENG/master.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 15550,
     "title": "Diriyah vs Al-Fayha",
     "slug": "Diriyah-vs-Al-Fayha",
@@ -1037,41 +985,53 @@
     "dashStreams": []
   },
   {
-    "id": 15307,
-    "title": "France U17 vs Italy U17",
-    "slug": "France-U17-vs-Italy-U17",
+    "id": 15478,
+    "title": "FC Kairat Almaty vs Universitatea Craiova",
+    "slug": "FC-Kairat-Almaty-vs-Universitatea-Craiova",
     "cat": "Football",
     "status": "ended",
     "event": {
-      "name": "U17 World Championship",
+      "name": "UEFA Conference League",
       "category": "Football",
-      "teamA": "France U17",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/22474/image",
-      "teamB": "Italy U17",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/22616/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-      "startTimeIST": "2026-12-10 20:30:00 IST",
-      "endTimeIST": "2026-12-10 22:39:00 IST",
-      "startTimeUTC": "2026/12/10 15:00:00 +0000",
-      "endTimeUTC": "2026/12/10 17:09:00 +0000"
+      "teamA": "FC Kairat Almaty",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/5172/image",
+      "teamB": "Universitatea Craiova",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/116223/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+      "startTimeIST": "2026-12-10 21:00:00 IST",
+      "endTimeIST": "2026-12-10 23:07:00 IST",
+      "startTimeUTC": "2026/12/10 15:30:00 +0000",
+      "endTimeUTC": "2026/12/10 17:37:00 +0000"
     },
     "dashStreams": [
       {
-        "title": "TSN SPORTS - AQ",
+        "title": "PARAMOUNT+ - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-        "key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b6jrl80tr0/out/v1/4c95f866c7cc46268f067f48f8c3b992/cenc.mpd",
+        "key": "7c6bc16ba43ba9c5b1e879b892c286f2:e9c3dbc650880c44208237a8e2a2d596"
       },
       {
-        "title": "FOX SPORTS - AQ",
+        "title": "SONYLIV PPV - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-        "key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/gmwbep1ho6/out/v1/a1fd6df5a62e4321940ad56516a2e524/cenc.mpd",
+        "key": "60cc7f1411965ea768d5739097fe2aca:3b0550f23da23039d974f249e205a0d2"
       },
       {
-        "title": "HD SERVER",
+        "title": "SONYLIV PPV S2 - AQ",
+        "type": "dash",
+        "url": "https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/k6auh2bfh3/out/v1/935ce11625bc4ca0b732c613d7f78da5/cenc.mpd",
+        "key": "aaeef9cda5868a50f155a6f77da1f5b4:902d1b0cb79e57bdb44113614bf5dd3e"
+      },
+      {
+        "title": "SPORT 1 CZ AQ",
+        "type": "dash",
+        "url": "https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd",
+        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      },
+      {
+        "title": "SONYLIV AQ",
         "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel4.m3u8?",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2018458/Footlive1012/ENG/master.m3u8",
         "key": null
       }
     ]
