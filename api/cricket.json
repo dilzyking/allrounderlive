@@ -62,7 +62,7 @@
     "title": "South Africa Women vs India Women",
     "slug": "South-Africa-Women-vs-India-Women",
     "cat": "Cricket",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Test International, Women",
       "category": "Cricket",
@@ -289,45 +289,5 @@
       "endTimeUTC": null
     },
     "dashStreams": []
-  },
-  {
-    "id": 15518,
-    "title": "New Zealand Women vs Bangladesh Women",
-    "slug": "New-Zealand-Women-vs-Bangladesh-Women",
-    "cat": "Cricket",
-    "status": "ended",
-    "event": {
-      "name": "Twenty20 International Women",
-      "category": "Cricket",
-      "teamA": "New Zealand Women",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
-      "teamB": "Bangladesh Women",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-      "startTimeIST": "2026-12-10 08:30:00 IST",
-      "endTimeIST": "2026-12-10 13:03:00 IST",
-      "startTimeUTC": "2026/12/10 03:00:00 +0000",
-      "endTimeUTC": "2026/12/10 07:33:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SONYLIV PPV AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hef0lrcqii/out/v1/d16b804b7af14b4da9b273d605f48acb/cenc.mpd",
-        "key": "0ebd4f5a0757a7ded99e63d77422f0ba:42de845bd6fe92cc10577b95dacb25d2"
-      },
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-        "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-      },
-      {
-        "title": "SONYLIV ENG - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796918384~acl=/*~id=63773014811600786925701511919050~hmac=4071eb0130e8b890f0155d5ba18c24f24bd4b5c781bc38423e6449e08ae39a43",
-        "key": null
-      }
-    ]
   }
 ]
