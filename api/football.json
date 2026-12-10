@@ -4,7 +4,7 @@
     "title": "AC Milan vs Sunderland",
     "slug": "AC-Milan-vs-Sunderland",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "UEFA Europa League",
       "category": "Football",
@@ -38,7 +38,7 @@
     "title": "AGF vs FC Twente",
     "slug": "AGF-vs-FC-Twente",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "UEFA Conference League",
       "category": "Football",
@@ -59,7 +59,7 @@
     "title": "Bayer 04 Leverkusen vs Beşiktaş JK",
     "slug": "Bayer-04-Leverkusen-vs-Beşiktaş-JK",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "UEFA Europa League",
       "category": "Football",
@@ -87,7 +87,7 @@
     "title": "Benfica vs OFI Crete",
     "slug": "Benfica-vs-OFI-Crete",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "UEFA Europa League",
       "category": "Football",
@@ -115,7 +115,7 @@
     "title": "Bournemouth vs FC Viktoria Plzeň",
     "slug": "Bournemouth-vs-FC-Viktoria-Plzeň",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "UEFA Europa League",
       "category": "Football",
@@ -149,7 +149,7 @@
     "title": "Brighton & Hove Albion vs AS Monaco",
     "slug": "Brighton-&-Hove-Albion-vs-AS-Monaco",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "UEFA Conference League",
       "category": "Football",
@@ -177,7 +177,7 @@
     "title": "FC Thun vs KAA Gent",
     "slug": "FC-Thun-vs-KAA-Gent",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "UEFA Conference League",
       "category": "Football",
@@ -205,7 +205,7 @@
     "title": "Heart of Midlothian vs FK Borac Banja Luka",
     "slug": "Heart-of-Midlothian-vs-FK-Borac-Banja-Luka",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "UEFA Conference League",
       "category": "Football",
@@ -233,7 +233,7 @@
     "title": "HNK Hajduk Split vs FC Nordsjælland",
     "slug": "HNK-Hajduk-Split-vs-FC-Nordsjælland",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "UEFA Conference League",
       "category": "Football",
@@ -261,7 +261,7 @@
     "title": "KF Egnatia vs FK Kauno Žalgiris",
     "slug": "KF-Egnatia-vs-FK-Kauno-Žalgiris",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "UEFA Conference League",
       "category": "Football",
@@ -289,7 +289,7 @@
     "title": "Lech Poznań vs Ferencváros TC",
     "slug": "Lech-Poznań-vs-Ferencváros-TC",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "UEFA Europa League",
       "category": "Football",
@@ -310,7 +310,7 @@
     "title": "Leicester City vs Sheffield Wednesday",
     "slug": "Leicester-City-vs-Sheffield-Wednesday",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "League One",
       "category": "Football",
@@ -338,7 +338,7 @@
     "title": "Levski Sofia vs Lillestrøm SK",
     "slug": "Levski-Sofia-vs-Lillestrøm-SK",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "UEFA Europa League",
       "category": "Football",
@@ -352,14 +352,21 @@
       "startTimeUTC": "2026/12/10 20:00:00 +0000",
       "endTimeUTC": "2026/12/10 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/krkitjlpnv/out/v1/b229d406da9e4b269cc3c52b9d94f36a/cenc.mpd",
+        "key": "7780e97864565dff630b0b8300b16198:b6542713be31063fbe43e2b44467ab14"
+      }
+    ]
   },
   {
     "id": 15494,
     "title": "Mjällby AIF vs Pafos FC",
     "slug": "Mjällby-AIF-vs-Pafos-FC",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "UEFA Conference League",
       "category": "Football",
@@ -380,7 +387,7 @@
     "title": "Olympique Lyonnais vs Royale Union Saint-Gilloise",
     "slug": "Olympique-Lyonnais-vs-Royale-Union-Saint-Gilloise",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "UEFA Europa League",
       "category": "Football",
@@ -394,14 +401,21 @@
       "startTimeUTC": "2026/12/10 20:00:00 +0000",
       "endTimeUTC": "2026/12/10 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/69n4a1jnn3/out/v1/9cb32779b0634c4a834e0a39bf52ef6b/cenc.mpd",
+        "key": "f5f41380269e0aa98ccb8f739015513a:b1fd90711a561b27ecb9e272c82100ae"
+      }
+    ]
   },
   {
     "id": 15515,
     "title": "Real Sociedad vs Torreense",
     "slug": "Real-Sociedad-vs-Torreense",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "UEFA Europa League",
       "category": "Football",
@@ -422,7 +436,7 @@
     "title": "Red Bull Salzburg vs AC Sparta Praha",
     "slug": "Red-Bull-Salzburg-vs-AC-Sparta-Praha",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "UEFA Europa League",
       "category": "Football",
@@ -443,7 +457,7 @@
     "title": "Sint-Truidense VV vs AFC Ajax",
     "slug": "Sint-Truidense-VV-vs-AFC-Ajax",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "UEFA Conference League",
       "category": "Football",
