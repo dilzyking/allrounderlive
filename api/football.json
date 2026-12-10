@@ -18,7 +18,26 @@
       "startTimeUTC": "2026/12/10 11:30:00 +0000",
       "endTimeUTC": "2026/12/10 13:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "SONYLIV ENG - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796942642~acl=/*~id=13971021879994852182623975448349~hmac=5ff1b1b134d54414a2aa2b4f8f3ce18ef49a7d5744fdcec4af3e1879099df15e",
+        "key": null
+      },
+      {
+        "title": "SONYLIV HIN - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796942642~acl=/*~id=13971021879994852182623975448349~hmac=5ff1b1b134d54414a2aa2b4f8f3ce18ef49a7d5744fdcec4af3e1879099df15e",
+        "key": null
+      },
+      {
+        "title": "SONYLIV Tam - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796942642~acl=/*~id=13971021879994852182623975448349~hmac=5ff1b1b134d54414a2aa2b4f8f3ce18ef49a7d5744fdcec4af3e1879099df15e",
+        "key": null
+      }
+    ]
   },
   {
     "id": 15497,
