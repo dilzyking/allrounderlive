@@ -224,7 +224,14 @@
       "startTimeUTC": "2026/12/10 17:45:00 +0000",
       "endTimeUTC": "2026/12/10 20:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "SONYLIV ENG - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796966317~acl=/*~id=41356765354575455221793786814195~hmac=f68c8c8d0eec639af29fd643b9d262e58bd43ac6b77ff180da22aaa7b953f9e6",
+        "key": null
+      }
+    ]
   },
   {
     "id": 15482,
