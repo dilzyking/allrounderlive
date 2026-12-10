@@ -132,7 +132,20 @@
       "startTimeUTC": "2026/12/10 15:30:00 +0000",
       "endTimeUTC": "2026/12/10 17:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b6jrl80tr0/out/v1/4c95f866c7cc46268f067f48f8c3b992/cenc.mpd",
+        "key": "7c6bc16ba43ba9c5b1e879b892c286f2:e9c3dbc650880c44208237a8e2a2d596"
+      },
+      {
+        "title": "SONYLIV AQ",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2018458/Footlive1012/ENG/master.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 15550,
