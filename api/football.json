@@ -128,10 +128,28 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ogv0zrnbea/out/v1/10ada28734ec4d22893758f3d16b012b/cenc.mpd",
+        "key": "c8050f4091d6d30e6d4514cfef6cacb7:c15ac2a3964af6466635a944aa7ccdd7"
+      },
+      {
+        "title": "SONYLIV PPV - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/jfgray7cak/out/v1/6c6534c9140f4f9a9cd3c36fac970782/cenc.mpd",
+        "key": "ddcf37e167bbe57984e610bbc2be13b8:9accfe2414a0eca85e40d79d30fe4e25"
+      },
+      {
         "title": "PARAMOUNT+ - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mbfuivympd/out/v1/b1378566c2ae43edbc21849a9109d30e/cenc.mpd",
         "key": "86fdc86e98621a24140bd5d00531d4f2:cca18939bd606b69bb369d07b2d797c3"
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+        "key": null
       }
     ]
   },
