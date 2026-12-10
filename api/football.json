@@ -20,6 +20,18 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3bwqjhfumd/out/v1/83a6954ecdeb40cd92e7473ce78d2a57/cenc.mpd",
+        "key": "9fd6d1a964f652ecc75ee914fc7df5c6:f49e2f60b461a92c929b5e1c311cc59f"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avkgwcdvjt/out/v1/eef299ab6eda4bc991b60aa694b06091/cenc.mpd",
+        "key": "44b58daba0ee1c442efb8a772b8a9a49:fcd8b0f097c078b89c97b09d00cbcda5"
+      },
+      {
         "title": "TNT SPORTS - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
@@ -165,10 +177,34 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hkz9nhtgs4/out/v1/11ed9a8d3f8b4224af6dacd18b28dd47/cenc.mpd",
+        "key": "f78d06b936be98669ebe91c79ba9983d:b3850f4270418c8dcc1b93725cd714fc"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/416etj1rsi/out/v1/f577ed38c0864ae8a0c4982a5dad3ace/cenc.mpd",
+        "key": "b1cc9175c791f5798218db1a84af2ad4:bf19db361e812b6673a76ba8e4983d44"
+      },
+      {
         "title": "TNT SPORTS - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
         "key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+      },
+      {
+        "title": "SONYLIV - AQ",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2118865/Footlive1012/ENG/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "HD STREAM",
+        "type": "hls",
+        "url": "https://hdl4.hzzdkj.cn/live/24481200.m3u8",
+        "key": null
       }
     ]
   },
@@ -220,6 +256,12 @@
       "endTimeUTC": "2026/12/10 22:20:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/inh2ozpmk8/out/v1/a1087c0e0093408b80abce6e7f7c2d61/cenc.mpd",
+        "key": "8025dc4924c998670b64bdc0f9e7cff3:9e6d4345b08a5b8dcae629b729dc0348"
+      },
       {
         "title": "TNT SPORTS - AQ",
         "type": "dash",
