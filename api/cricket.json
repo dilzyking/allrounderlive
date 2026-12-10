@@ -78,6 +78,12 @@
     },
     "dashStreams": [
       {
+        "title": "SONYLIV PPV AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hef0lrcqii/out/v1/d16b804b7af14b4da9b273d605f48acb/cenc.mpd",
+        "key": "0ebd4f5a0757a7ded99e63d77422f0ba:42de845bd6fe92cc10577b95dacb25d2"
+      },
+      {
         "title": "TNT SPORTS - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
@@ -90,6 +96,48 @@
         "key": null
       }
     ]
+  },
+  {
+    "id": 15230,
+    "title": "Kuwait vs Namibia",
+    "slug": "Kuwait-vs-Namibia",
+    "cat": "Cricket",
+    "status": "live",
+    "event": {
+      "name": "Mens CWC Qualifiers Playoff",
+      "category": "Cricket",
+      "teamA": "Kuwait",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187773/image",
+      "teamB": "Namibia",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/199275/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",
+      "startTimeIST": "2026-12-10 08:45:00 IST",
+      "endTimeIST": null,
+      "startTimeUTC": "2026/12/10 03:15:00 +0000",
+      "endTimeUTC": null
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 15231,
+    "title": "Nepal vs United Arab Emirates",
+    "slug": "Nepal-vs-United-Arab-Emirates",
+    "cat": "Cricket",
+    "status": "live",
+    "event": {
+      "name": "Mens CWC Qualifiers Playoff",
+      "category": "Cricket",
+      "teamA": "Nepal",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187772/image",
+      "teamB": "United Arab Emirates",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187771/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",
+      "startTimeIST": "2026-12-10 08:45:00 IST",
+      "endTimeIST": null,
+      "startTimeUTC": "2026/12/10 03:15:00 +0000",
+      "endTimeUTC": null
+    },
+    "dashStreams": []
   },
   {
     "id": 15195,
