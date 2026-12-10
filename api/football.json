@@ -1,51 +1,5 @@
 [
   {
-    "id": 15521,
-    "title": "Chennaiyin FC vs Churchill Brothers SC",
-    "slug": "Chennaiyin-FC-vs-Churchill-Brothers-SC",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Indian Super League",
-      "category": "Football",
-      "teamA": "Chennaiyin FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/174590/image",
-      "teamB": "Churchill Brothers SC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/40078/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-      "startTimeIST": "2026-12-10 19:30:00 IST",
-      "endTimeIST": "2026-12-10 21:50:00 IST",
-      "startTimeUTC": "2026/12/10 14:00:00 +0000",
-      "endTimeUTC": "2026/12/10 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SONYLIV PPV - AQ",
-        "type": "dash",
-        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/sxvirxms03/out/v1/ebb2d32a22ba4e61996d5313f835e124/cenc.mpd",
-        "key": "9edd36675ee5b5c98d699a553f3c4583:a6f7d5dabdf6e84cb73cb17e7eeafebd"
-      },
-      {
-        "title": "SONYLIV ENG - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627",
-        "key": null
-      },
-      {
-        "title": "SONYLIV HIN - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627",
-        "key": null
-      },
-      {
-        "title": "SONYLIV TAM - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796951751~acl=/*~id=69738353518888347294508666876135~hmac=ebb3701258e3b960272551e2b8045cff7ae5105e3e24561dffbf03a2fba6c627",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 15498,
     "title": "Al Faisaly vs Al-Khaleej",
     "slug": "Al-Faisaly-vs-Al-Khaleej",
