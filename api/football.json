@@ -303,7 +303,14 @@
       "startTimeUTC": "2026/12/10 20:00:00 +0000",
       "endTimeUTC": "2026/12/10 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bn2pwxnzc7/out/v1/fcd418b439b94beb83852338f4fa805d/cenc.mpd",
+        "key": "f069600413a60e05b3f061e7ee28990b:d05318d38fdc9b3ac4d5bd569440789e"
+      }
+    ]
   },
   {
     "id": 15522,
@@ -436,7 +443,14 @@
       "startTimeUTC": "2026/12/10 20:00:00 +0000",
       "endTimeUTC": "2026/12/10 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/euq4rznonc/out/v1/61af3e33bfe040a8a7b88df070a3f70e/cenc.mpd",
+        "key": "f0fa3f382a1a22cbab486b87fa9e950e:2d3fec3e43749d63cf59033c8da76c56"
+      }
+    ]
   },
   {
     "id": 15516,
@@ -457,7 +471,14 @@
       "startTimeUTC": "2026/12/10 20:00:00 +0000",
       "endTimeUTC": "2026/12/10 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lfqiwbws9c/out/v1/de08307921b14a3eb5e15c49fd95be2d/cenc.mpd",
+        "key": "13a9dcbfd66ea035f8d1c1294a106f46:06b83997ae061796b5b911e55c60d902"
+      }
+    ]
   },
   {
     "id": 15495,
