@@ -18,7 +18,14 @@
       "startTimeUTC": "2026/12/11 02:00:00 +0000",
       "endTimeUTC": "2026/12/11 04:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "FOX ONE AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd",
+        "key": "8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297"
+      }
+    ]
   },
   {
     "id": 15548,
