@@ -52,6 +52,52 @@
     ]
   },
   {
+    "id": 15201,
+    "title": "ACC Women's U19 Asia Cup 2026",
+    "slug": "ACC-Women's-U19-Asia-Cup-2026",
+    "cat": "Cricket",
+    "status": "live",
+    "event": {
+      "name": "ACC Women's U19 Asia Cup 2026",
+      "category": "Cricket",
+      "teamA": "Asia Cup",
+      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+      "teamB": "Asia Cup",
+      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+      "startTimeIST": "2026-12-11 10:30:00 IST",
+      "endTimeIST": null,
+      "startTimeUTC": "2026/12/11 05:00:00 +0000",
+      "endTimeUTC": null
+    },
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q8vcojus01/out/v1/2d41d3343cc14b5ab5b3b6bae5458dd7/cenc.mpd",
+        "key": "686a75de44dfbd6d8b7d5b4e9f4ad4d5:7887e700ce88c7c1892306126e963421"
+      },
+      {
+        "title": "SONYLIV ENG - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797006911~acl=/*~id=62561982688672338689666554727429~hmac=de3294567032f1df8e2d6fbe337a34cfcc3a32f493f441046d054bbe9fd6b635",
+        "key": null
+      },
+      {
+        "title": "WILLOW- ALT",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/q8vcojus01/out/v1/2d41d3343cc14b5ab5b3b6bae5458dd7/cenc.mpd",
+        "key": "686a75de44dfbd6d8b7d5b4e9f4ad4d5:7887e700ce88c7c1892306126e963421"
+      },
+      {
+        "title": "WILLOW S2 - AQ",
+        "type": "dash",
+        "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ab2vxqlhjc/out/v1/2f8913d1d52c460b969753ed3783a3d7/cenc.mpd",
+        "key": "0bf02490ade4313d49cabb117908d4ad:0dc17be21d872e4c49c01cf3b3bee958"
+      }
+    ]
+  },
+  {
     "id": 15195,
     "title": "South Africa Women vs India Women",
     "slug": "South-Africa-Women-vs-India-Women",
