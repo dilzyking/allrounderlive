@@ -1,26 +1,5 @@
 [
   {
-    "id": 15964,
-    "title": "Académico Viseu FC vs FC Arouca",
-    "slug": "Académico-Viseu-FC-vs-FC-Arouca",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Liga Portugal Betclic",
-      "category": "Football",
-      "teamA": "Académico Viseu FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3022/image",
-      "teamB": "FC Arouca",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/25777/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "startTimeIST": "2026-12-12 01:45:00 IST",
-      "endTimeIST": "2026-12-12 04:05:00 IST",
-      "startTimeUTC": "2026/12/11 20:15:00 +0000",
-      "endTimeUTC": "2026/12/11 22:35:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 15553,
     "title": "Auckland FC vs Sydney FC",
     "slug": "Auckland-FC-vs-Sydney-FC",
@@ -1575,92 +1554,6 @@
     "dashStreams": []
   },
   {
-    "id": 15572,
-    "title": "AJ Auxerre vs Toulouse",
-    "slug": "AJ-Auxerre-vs-Toulouse",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Ligue 1",
-      "category": "Football",
-      "teamA": "AJ Auxerre",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1646/image",
-      "teamB": "Toulouse",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1681/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTimeIST": "2026-12-12 01:15:00 IST",
-      "endTimeIST": "2026-12-12 03:35:00 IST",
-      "startTimeUTC": "2026/12/11 19:45:00 +0000",
-      "endTimeUTC": "2026/12/11 22:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "LIGUE 1+ AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
-        "key": "7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2"
-      },
-      {
-        "title": "beIN SPORTS FHD",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-      },
-      {
-        "title": "beIN ES FHD",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 15573,
-    "title": "Udinese vs Frosinone",
-    "slug": "Udinese-vs-Frosinone",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Serie A",
-      "category": "Football",
-      "teamA": "Udinese",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2695/image",
-      "teamB": "Frosinone",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2801/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "startTimeIST": "2026-12-12 01:15:00 IST",
-      "endTimeIST": "2026-12-12 03:35:00 IST",
-      "startTimeUTC": "2026/12/11 19:45:00 +0000",
-      "endTimeUTC": "2026/12/11 22:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      },
-      {
-        "title": "Sport CZ - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      },
-      {
-        "title": "SD STREAM",
-        "type": "hls",
-        "url": "https://hlsdemo2.furcaloid.com/live/00584752.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 15603,
     "title": "Bolton Wanderers vs Wrexham",
     "slug": "Bolton-Wanderers-vs-Wrexham",
@@ -1757,5 +1650,26 @@
         "key": null
       }
     ]
+  },
+  {
+    "id": 15964,
+    "title": "Académico Viseu FC vs FC Arouca",
+    "slug": "Académico-Viseu-FC-vs-FC-Arouca",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Liga Portugal Betclic",
+      "category": "Football",
+      "teamA": "Académico Viseu FC",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3022/image",
+      "teamB": "FC Arouca",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/25777/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+      "startTimeIST": "2026-12-12 01:45:00 IST",
+      "endTimeIST": "2026-12-12 04:05:00 IST",
+      "startTimeUTC": "2026/12/11 20:15:00 +0000",
+      "endTimeUTC": "2026/12/11 22:35:00 +0000"
+    },
+    "dashStreams": []
   }
 ]
