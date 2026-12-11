@@ -34,48 +34,6 @@
     ]
   },
   {
-    "id": 15961,
-    "title": "Jong Ajax vs MVV Maastricht",
-    "slug": "Jong-Ajax-vs-MVV-Maastricht",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Eerste Divisie",
-      "category": "Football",
-      "teamA": "Jong Ajax",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/46160/image",
-      "teamB": "MVV Maastricht",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2976/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/131/image/dark",
-      "startTimeIST": "2026-12-12 00:30:00 IST",
-      "endTimeIST": "2026-12-12 02:50:00 IST",
-      "startTimeUTC": "2026/12/11 19:00:00 +0000",
-      "endTimeUTC": "2026/12/11 21:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 15962,
-    "title": "Jong AZ Alkmaar vs NAC Breda",
-    "slug": "Jong-AZ-Alkmaar-vs-NAC-Breda",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Eerste Divisie",
-      "category": "Football",
-      "teamA": "Jong AZ Alkmaar",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/46161/image",
-      "teamB": "NAC Breda",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2947/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/131/image/dark",
-      "startTimeIST": "2026-12-12 00:30:00 IST",
-      "endTimeIST": "2026-12-12 02:50:00 IST",
-      "startTimeUTC": "2026/12/11 19:00:00 +0000",
-      "endTimeUTC": "2026/12/11 21:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 16419,
     "title": "Tottenham FC vs Charlton Athletic WFC",
     "slug": "Tottenham-FC-vs-Charlton-Athletic-WFC",
@@ -248,6 +206,12 @@
         "type": "dash",
         "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
         "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      },
+      {
+        "title": "SD STREAM",
+        "type": "hls",
+        "url": "https://hlsdemo2.furcaloid.com/live/00584752.m3u8",
+        "key": null
       }
     ]
   },
@@ -310,6 +274,12 @@
         "type": "dash",
         "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
         "key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+      },
+      {
+        "title": "CAZE TV BR - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd",
+        "key": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4"
       },
       {
         "title": "FANCODE  AQ",
