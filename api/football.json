@@ -1,67 +1,5 @@
 [
   {
-    "id": 15561,
-    "title": "Everton vs Arsenal",
-    "slug": "Everton-vs-Arsenal",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Women's Super League",
-      "category": "Football",
-      "teamA": "Everton",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/36704/image",
-      "teamB": "Arsenal",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/26243/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-      "startTimeIST": "2026-12-12 00:30:00 IST",
-      "endTimeIST": "2026-12-12 02:50:00 IST",
-      "startTimeUTC": "2026/12/11 19:00:00 +0000",
-      "endTimeUTC": "2026/12/11 21:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "CBS SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
-        "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-      },
-      {
-        "title": "SKY SPORTS PL - AQ",
-        "type": "hls",
-        "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 16419,
-    "title": "Tottenham FC vs Charlton Athletic WFC",
-    "slug": "Tottenham-FC-vs-Charlton-Athletic-WFC",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Women's Super League",
-      "category": "Football",
-      "teamA": "Tottenham FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/273547/image",
-      "teamB": "Charlton Athletic WFC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/234203/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-      "startTimeIST": "2026-12-12 00:30:00 IST",
-      "endTimeIST": "2026-12-12 02:50:00 IST",
-      "startTimeUTC": "2026/12/11 19:00:00 +0000",
-      "endTimeUTC": "2026/12/11 21:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "CBS SPORTS AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-      }
-    ]
-  },
-  {
     "id": 15601,
     "title": "Almería vs Albacete Balompié",
     "slug": "Almería-vs-Albacete-Balompié",
@@ -240,6 +178,18 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
         "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+      },
+      {
+        "title": "SKY SPORT DE - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
+        "key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
+      },
+      {
+        "title": "FANCODE [IND]",
+        "type": "hls",
+        "url": "https://in-mc-vod.fancode.com/mumbai/4250026_english_hls_8351ea40f729936_1ta-di_h264/index.m3u8",
+        "key": null
       }
     ]
   },
@@ -1875,5 +1825,67 @@
       "endTimeUTC": "2026/12/13 15:50:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 15561,
+    "title": "Everton vs Arsenal",
+    "slug": "Everton-vs-Arsenal",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Women's Super League",
+      "category": "Football",
+      "teamA": "Everton",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/36704/image",
+      "teamB": "Arsenal",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/26243/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
+      "startTimeIST": "2026-12-12 00:30:00 IST",
+      "endTimeIST": "2026-12-12 02:50:00 IST",
+      "startTimeUTC": "2026/12/11 19:00:00 +0000",
+      "endTimeUTC": "2026/12/11 21:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "CBS SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
+        "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+      },
+      {
+        "title": "SKY SPORTS PL - AQ",
+        "type": "hls",
+        "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 16419,
+    "title": "Tottenham FC vs Charlton Athletic WFC",
+    "slug": "Tottenham-FC-vs-Charlton-Athletic-WFC",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Women's Super League",
+      "category": "Football",
+      "teamA": "Tottenham FC",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/273547/image",
+      "teamB": "Charlton Athletic WFC",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/234203/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
+      "startTimeIST": "2026-12-12 00:30:00 IST",
+      "endTimeIST": "2026-12-12 02:50:00 IST",
+      "startTimeUTC": "2026/12/11 19:00:00 +0000",
+      "endTimeUTC": "2026/12/11 21:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "CBS SPORTS AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+      }
+    ]
   }
 ]
