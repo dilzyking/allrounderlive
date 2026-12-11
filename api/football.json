@@ -1,73 +1,5 @@
 [
   {
-    "id": 15601,
-    "title": "Almería vs Albacete Balompié",
-    "slug": "Almería-vs-Albacete-Balompié",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "LaLiga 2",
-      "category": "Football",
-      "teamA": "Almería",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2858/image",
-      "teamB": "Albacete Balompié",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2848/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "startTimeIST": "2026-12-12 01:00:00 IST",
-      "endTimeIST": "2026-12-12 03:20:00 IST",
-      "startTimeUTC": "2026/12/11 19:30:00 +0000",
-      "endTimeUTC": "2026/12/11 21:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "LaLiga Hypermotion",
-        "type": "dash",
-        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-      }
-    ]
-  },
-  {
-    "id": 15602,
-    "title": "Hamburger SV vs FC Schalke 04",
-    "slug": "Hamburger-SV-vs-FC-Schalke-04",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Bundesliga",
-      "category": "Football",
-      "teamA": "Hamburger SV",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2676/image",
-      "teamB": "FC Schalke 04",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2530/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTimeIST": "2026-12-12 01:00:00 IST",
-      "endTimeIST": "2026-12-12 03:20:00 IST",
-      "startTimeUTC": "2026/12/11 19:30:00 +0000",
-      "endTimeUTC": "2026/12/11 21:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SKY BUNDESLIGA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd",
-        "key": "28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8"
-      },
-      {
-        "title": "SPORTV BR - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd",
-        "key": "902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3"
-      },
-      {
-        "title": "SKY TOP EVENT - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-        "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-      }
-    ]
-  },
-  {
     "id": 15572,
     "title": "AJ Auxerre vs Toulouse",
     "slug": "AJ-Auxerre-vs-Toulouse",
@@ -1827,64 +1759,70 @@
     "dashStreams": []
   },
   {
-    "id": 15561,
-    "title": "Everton vs Arsenal",
-    "slug": "Everton-vs-Arsenal",
+    "id": 15601,
+    "title": "Almería vs Albacete Balompié",
+    "slug": "Almería-vs-Albacete-Balompié",
     "cat": "Football",
     "status": "ended",
     "event": {
-      "name": "Women's Super League",
+      "name": "LaLiga 2",
       "category": "Football",
-      "teamA": "Everton",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/36704/image",
-      "teamB": "Arsenal",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/26243/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-      "startTimeIST": "2026-12-12 00:30:00 IST",
-      "endTimeIST": "2026-12-12 02:50:00 IST",
-      "startTimeUTC": "2026/12/11 19:00:00 +0000",
-      "endTimeUTC": "2026/12/11 21:20:00 +0000"
+      "teamA": "Almería",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2858/image",
+      "teamB": "Albacete Balompié",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2848/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "startTimeIST": "2026-12-12 01:00:00 IST",
+      "endTimeIST": "2026-12-12 03:20:00 IST",
+      "startTimeUTC": "2026/12/11 19:30:00 +0000",
+      "endTimeUTC": "2026/12/11 21:50:00 +0000"
     },
     "dashStreams": [
       {
-        "title": "CBS SPORTS - AQ",
+        "title": "LaLiga Hypermotion",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
-        "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-      },
-      {
-        "title": "SKY SPORTS PL - AQ",
-        "type": "hls",
-        "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
-        "key": null
+        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
       }
     ]
   },
   {
-    "id": 16419,
-    "title": "Tottenham FC vs Charlton Athletic WFC",
-    "slug": "Tottenham-FC-vs-Charlton-Athletic-WFC",
+    "id": 15602,
+    "title": "Hamburger SV vs FC Schalke 04",
+    "slug": "Hamburger-SV-vs-FC-Schalke-04",
     "cat": "Football",
     "status": "ended",
     "event": {
-      "name": "Women's Super League",
+      "name": "Bundesliga",
       "category": "Football",
-      "teamA": "Tottenham FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/273547/image",
-      "teamB": "Charlton Athletic WFC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/234203/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-      "startTimeIST": "2026-12-12 00:30:00 IST",
-      "endTimeIST": "2026-12-12 02:50:00 IST",
-      "startTimeUTC": "2026/12/11 19:00:00 +0000",
-      "endTimeUTC": "2026/12/11 21:20:00 +0000"
+      "teamA": "Hamburger SV",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2676/image",
+      "teamB": "FC Schalke 04",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2530/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+      "startTimeIST": "2026-12-12 01:00:00 IST",
+      "endTimeIST": "2026-12-12 03:20:00 IST",
+      "startTimeUTC": "2026/12/11 19:30:00 +0000",
+      "endTimeUTC": "2026/12/11 21:50:00 +0000"
     },
     "dashStreams": [
       {
-        "title": "CBS SPORTS AQ",
+        "title": "SKY BUNDESLIGA - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd",
+        "key": "28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8"
+      },
+      {
+        "title": "SPORTV BR - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd",
+        "key": "902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3"
+      },
+      {
+        "title": "SKY TOP EVENT - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+        "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
       }
     ]
   }
