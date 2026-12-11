@@ -91,7 +91,26 @@
       "startTimeUTC": "2026/12/11 17:30:00 +0000",
       "endTimeUTC": "2026/12/11 19:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "FOX SOCCER PLUS HD",
+        "type": "dash",
+        "url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
+        "key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
+      },
+      {
+        "title": "SPORTDIGITAL FUSSBALL 2 AQ",
+        "type": "hls",
+        "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8",
+        "key": null
+      },
+      {
+        "title": "FOX ONE AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd",
+        "key": "8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297"
+      }
+    ]
   },
   {
     "id": 15560,
@@ -112,7 +131,20 @@
       "startTimeUTC": "2026/12/11 17:30:00 +0000",
       "endTimeUTC": "2026/12/11 19:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "BEIN SPORTS AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      },
+      {
+        "title": "SKY TOP EVENT DE AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+        "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+      }
+    ]
   },
   {
     "id": 15561,
