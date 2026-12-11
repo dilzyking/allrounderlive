@@ -1,131 +1,5 @@
 [
   {
-    "id": 15558,
-    "title": "1. FC Magdeburg vs 1. FC Nürnberg",
-    "slug": "1.-FC-Magdeburg-vs-1.-FC-Nürnberg",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "2. Bundesliga",
-      "category": "Football",
-      "teamA": "1. FC Magdeburg",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2591/image",
-      "teamB": "1. FC Nürnberg",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2523/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "startTimeIST": "2026-12-11 23:00:00 IST",
-      "endTimeIST": "2026-12-12 01:20:00 IST",
-      "startTimeUTC": "2026/12/11 17:30:00 +0000",
-      "endTimeUTC": "2026/12/11 19:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SKY BUNDESLIGA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd",
-        "key": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-      },
-      {
-        "title": "SKY TOP EVENT - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-        "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-      }
-    ]
-  },
-  {
-    "id": 15559,
-    "title": "Al-Ittihad vs Al-Ahli",
-    "slug": "Al-Ittihad-vs-Al-Ahli",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Saudi Pro League",
-      "category": "Football",
-      "teamA": "Al-Ittihad",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34315/image",
-      "teamB": "Al-Ahli",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTimeIST": "2026-12-11 23:00:00 IST",
-      "endTimeIST": "2026-12-12 01:20:00 IST",
-      "startTimeUTC": "2026/12/11 17:30:00 +0000",
-      "endTimeUTC": "2026/12/11 19:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzfkbei4ah/out/v1/00ed26db8566411d8d5563402b147529/cenc.mpd",
-        "key": "4b548d906f1411e2e1ee7331e2420e2e:0c6a7bc61ea230b74716013a6c50508a"
-      },
-      {
-        "title": "FOX SOCCER PLUS HD",
-        "type": "dash",
-        "url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
-        "key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
-      },
-      {
-        "title": "FOX ONE AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd",
-        "key": "8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297"
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-        "key": null
-      },
-      {
-        "title": "FANCODE [IND]",
-        "type": "hls",
-        "url": "https://in-mc-vod.fancode.com/mumbai/4250989_english_hls_d44da7051e15287_1ta-di_h264/index.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 15560,
-    "title": "Arminia Bielefeld vs 1. FC Kaiserslautern",
-    "slug": "Arminia-Bielefeld-vs-1.-FC-Kaiserslautern",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "2. Bundesliga",
-      "category": "Football",
-      "teamA": "Arminia Bielefeld",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2540/image",
-      "teamB": "1. FC Kaiserslautern",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2675/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "startTimeIST": "2026-12-11 23:00:00 IST",
-      "endTimeIST": "2026-12-12 01:20:00 IST",
-      "startTimeUTC": "2026/12/11 17:30:00 +0000",
-      "endTimeUTC": "2026/12/11 19:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SKY BUNDESLIGA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd",
-        "key": "f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f"
-      },
-      {
-        "title": "BEIN SPORTS AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      }
-    ]
-  },
-  {
     "id": 15561,
     "title": "Everton vs Arsenal",
     "slug": "Everton-vs-Arsenal",
@@ -1994,5 +1868,131 @@
       "endTimeUTC": "2026/12/13 15:50:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 15558,
+    "title": "1. FC Magdeburg vs 1. FC Nürnberg",
+    "slug": "1.-FC-Magdeburg-vs-1.-FC-Nürnberg",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "2. Bundesliga",
+      "category": "Football",
+      "teamA": "1. FC Magdeburg",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2591/image",
+      "teamB": "1. FC Nürnberg",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2523/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+      "startTimeIST": "2026-12-11 23:00:00 IST",
+      "endTimeIST": "2026-12-12 01:20:00 IST",
+      "startTimeUTC": "2026/12/11 17:30:00 +0000",
+      "endTimeUTC": "2026/12/11 19:50:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "SKY BUNDESLIGA - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd",
+        "key": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e"
+      },
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+      },
+      {
+        "title": "SKY TOP EVENT - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+        "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+      }
+    ]
+  },
+  {
+    "id": 15559,
+    "title": "Al-Ittihad vs Al-Ahli",
+    "slug": "Al-Ittihad-vs-Al-Ahli",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Saudi Pro League",
+      "category": "Football",
+      "teamA": "Al-Ittihad",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34315/image",
+      "teamB": "Al-Ahli",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "startTimeIST": "2026-12-11 23:00:00 IST",
+      "endTimeIST": "2026-12-12 01:20:00 IST",
+      "startTimeUTC": "2026/12/11 17:30:00 +0000",
+      "endTimeUTC": "2026/12/11 19:50:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzfkbei4ah/out/v1/00ed26db8566411d8d5563402b147529/cenc.mpd",
+        "key": "4b548d906f1411e2e1ee7331e2420e2e:0c6a7bc61ea230b74716013a6c50508a"
+      },
+      {
+        "title": "FOX SOCCER PLUS HD",
+        "type": "dash",
+        "url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
+        "key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
+      },
+      {
+        "title": "FOX ONE AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd",
+        "key": "8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297"
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+        "key": null
+      },
+      {
+        "title": "FANCODE [IND]",
+        "type": "hls",
+        "url": "https://in-mc-vod.fancode.com/mumbai/4250989_english_hls_d44da7051e15287_1ta-di_h264/index.m3u8",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 15560,
+    "title": "Arminia Bielefeld vs 1. FC Kaiserslautern",
+    "slug": "Arminia-Bielefeld-vs-1.-FC-Kaiserslautern",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "2. Bundesliga",
+      "category": "Football",
+      "teamA": "Arminia Bielefeld",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2540/image",
+      "teamB": "1. FC Kaiserslautern",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2675/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+      "startTimeIST": "2026-12-11 23:00:00 IST",
+      "endTimeIST": "2026-12-12 01:20:00 IST",
+      "startTimeUTC": "2026/12/11 17:30:00 +0000",
+      "endTimeUTC": "2026/12/11 19:50:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "SKY BUNDESLIGA - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd",
+        "key": "f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f"
+      },
+      {
+        "title": "BEIN SPORTS AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      }
+    ]
   }
 ]
