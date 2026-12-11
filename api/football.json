@@ -209,7 +209,7 @@
     "dashStreams": []
   },
   {
-    "id": 16251,
+    "id": 16257,
     "title": "Tottenham FC vs Charlton Athletic WFC",
     "slug": "Tottenham-FC-vs-Charlton-Athletic-WFC",
     "cat": "Football",
@@ -230,7 +230,7 @@
     "dashStreams": []
   },
   {
-    "id": 16254,
+    "id": 16260,
     "title": "Tottenham FC vs Charlton Athletic WFC",
     "slug": "Tottenham-FC-vs-Charlton-Athletic-WFC",
     "cat": "Football",
@@ -671,7 +671,7 @@
     "dashStreams": []
   },
   {
-    "id": 16253,
+    "id": 16259,
     "title": "Levante UD vs Deportivo Alavés",
     "slug": "Levante-UD-vs-Deportivo-Alavés",
     "cat": "Football",
@@ -692,7 +692,7 @@
     "dashStreams": []
   },
   {
-    "id": 16256,
+    "id": 16262,
     "title": "Levante UD vs Deportivo Alavés",
     "slug": "Levante-UD-vs-Deportivo-Alavés",
     "cat": "Football",
@@ -1971,39 +1971,5 @@
       "endTimeUTC": "2026/12/13 15:50:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 15548,
-    "title": "Adelaide United vs Macarthur FC",
-    "slug": "Adelaide-United-vs-Macarthur-FC",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "A-League Men",
-      "category": "Football",
-      "teamA": "Adelaide United",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2946/image",
-      "teamB": "Macarthur FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/371682/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-      "startTimeIST": "2026-12-11 14:10:00 IST",
-      "endTimeIST": "2026-12-11 16:30:00 IST",
-      "startTimeUTC": "2026/12/11 08:40:00 +0000",
-      "endTimeUTC": "2026/12/11 11:00:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?",
-        "key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
-      },
-      {
-        "title": "SPORTDIGITAL FUSSBALL - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-        "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-      }
-    ]
   }
 ]
