@@ -1,82 +1,5 @@
 [
   {
-    "id": 15977,
-    "title": "Alanyaspor vs Samsunspor",
-    "slug": "Alanyaspor-vs-Samsunspor",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Trendyol Süper Lig",
-      "category": "Football",
-      "teamA": "Alanyaspor",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/6362/image",
-      "teamB": "Samsunspor",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3053/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "startTimeIST": "2026-12-12 18:30:00 IST",
-      "endTimeIST": "2026-12-12 20:50:00 IST",
-      "startTimeUTC": "2026/12/12 13:00:00 +0000",
-      "endTimeUTC": "2026/12/12 15:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 15611,
-    "title": "Leganés vs AD Ceuta",
-    "slug": "Leganés-vs-AD-Ceuta",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "LaLiga 2",
-      "category": "Football",
-      "teamA": "Leganés",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2845/image",
-      "teamB": "AD Ceuta",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2869/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "startTimeIST": "2026-12-12 18:30:00 IST",
-      "endTimeIST": "2026-12-12 20:50:00 IST",
-      "startTimeUTC": "2026/12/12 13:00:00 +0000",
-      "endTimeUTC": "2026/12/12 15:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PlayZ TV LIVE",
-        "type": "dash",
-        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-      }
-    ]
-  },
-  {
-    "id": 16309,
-    "title": "Levante UD vs Deportivo Alavés",
-    "slug": "Levante-UD-vs-Deportivo-Alavés",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "LaLiga",
-      "category": "Football",
-      "teamA": "Levante UD",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2849/image",
-      "teamB": "Deportivo Alavés",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2885/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "startTimeIST": "2026-12-12 18:30:00 IST",
-      "endTimeIST": "2026-12-12 20:50:00 IST",
-      "startTimeUTC": "2026/12/12 13:00:00 +0000",
-      "endTimeUTC": "2026/12/12 15:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-      }
-    ]
-  },
-  {
     "id": 15739,
     "title": "Cagliari vs Venezia",
     "slug": "Cagliari-vs-Venezia",
@@ -658,27 +581,6 @@
         "key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
       }
     ]
-  },
-  {
-    "id": 15803,
-    "title": "Estoril Praia vs Santa Clara",
-    "slug": "Estoril-Praia-vs-Santa-Clara",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Liga Portugal Betclic",
-      "category": "Football",
-      "teamA": "Estoril Praia",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4500/image",
-      "teamB": "Santa Clara",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3011/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "startTimeIST": "2026-12-12 21:00:00 IST",
-      "endTimeIST": "2026-12-12 23:20:00 IST",
-      "startTimeUTC": "2026/12/12 15:30:00 +0000",
-      "endTimeUTC": "2026/12/12 17:50:00 +0000"
-    },
-    "dashStreams": []
   },
   {
     "id": 15804,
@@ -1269,7 +1171,7 @@
     "dashStreams": []
   },
   {
-    "id": 18182,
+    "id": 18196,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1290,7 +1192,7 @@
     "dashStreams": []
   },
   {
-    "id": 18189,
+    "id": 18203,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1311,7 +1213,7 @@
     "dashStreams": []
   },
   {
-    "id": 18183,
+    "id": 18197,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1332,7 +1234,7 @@
     "dashStreams": []
   },
   {
-    "id": 18190,
+    "id": 18204,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1353,7 +1255,7 @@
     "dashStreams": []
   },
   {
-    "id": 18184,
+    "id": 18198,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1374,7 +1276,7 @@
     "dashStreams": []
   },
   {
-    "id": 18191,
+    "id": 18205,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1500,7 +1402,7 @@
     "dashStreams": []
   },
   {
-    "id": 18185,
+    "id": 18199,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1521,7 +1423,7 @@
     "dashStreams": []
   },
   {
-    "id": 18192,
+    "id": 18206,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1542,7 +1444,7 @@
     "dashStreams": []
   },
   {
-    "id": 18186,
+    "id": 18200,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1563,7 +1465,7 @@
     "dashStreams": []
   },
   {
-    "id": 18193,
+    "id": 18207,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1584,7 +1486,7 @@
     "dashStreams": []
   },
   {
-    "id": 18187,
+    "id": 18201,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1605,7 +1507,7 @@
     "dashStreams": []
   },
   {
-    "id": 18194,
+    "id": 18208,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1647,7 +1549,7 @@
     "dashStreams": []
   },
   {
-    "id": 18188,
+    "id": 18202,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -1668,7 +1570,7 @@
     "dashStreams": []
   },
   {
-    "id": 18195,
+    "id": 18209,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -2611,5 +2513,82 @@
       "endTimeUTC": "2026/12/14 04:25:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 15977,
+    "title": "Alanyaspor vs Samsunspor",
+    "slug": "Alanyaspor-vs-Samsunspor",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Trendyol Süper Lig",
+      "category": "Football",
+      "teamA": "Alanyaspor",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/6362/image",
+      "teamB": "Samsunspor",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3053/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+      "startTimeIST": "2026-12-12 18:30:00 IST",
+      "endTimeIST": "2026-12-12 20:50:00 IST",
+      "startTimeUTC": "2026/12/12 13:00:00 +0000",
+      "endTimeUTC": "2026/12/12 15:20:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 15611,
+    "title": "Leganés vs AD Ceuta",
+    "slug": "Leganés-vs-AD-Ceuta",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "LaLiga 2",
+      "category": "Football",
+      "teamA": "Leganés",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2845/image",
+      "teamB": "AD Ceuta",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2869/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "startTimeIST": "2026-12-12 18:30:00 IST",
+      "endTimeIST": "2026-12-12 20:50:00 IST",
+      "startTimeUTC": "2026/12/12 13:00:00 +0000",
+      "endTimeUTC": "2026/12/12 15:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "PlayZ TV LIVE",
+        "type": "dash",
+        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+      }
+    ]
+  },
+  {
+    "id": 16309,
+    "title": "Levante UD vs Deportivo Alavés",
+    "slug": "Levante-UD-vs-Deportivo-Alavés",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "LaLiga",
+      "category": "Football",
+      "teamA": "Levante UD",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2849/image",
+      "teamB": "Deportivo Alavés",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2885/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+      "startTimeIST": "2026-12-12 18:30:00 IST",
+      "endTimeIST": "2026-12-12 20:50:00 IST",
+      "startTimeUTC": "2026/12/12 13:00:00 +0000",
+      "endTimeUTC": "2026/12/12 15:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+      }
+    ]
   }
 ]
