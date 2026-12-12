@@ -18,7 +18,14 @@
       "startTimeUTC": "2026/12/12 12:00:00 +0000",
       "endTimeUTC": "2026/12/12 14:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "SKY BUNDESLIGA - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uvs2xhdiej/out/v1/433bf6d117f7498bbec46459d95e4856/cenc.mpd",
+        "key": "eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da"
+      }
+    ]
   },
   {
     "id": 15981,
@@ -67,7 +74,14 @@
       "startTimeUTC": "2026/12/12 12:00:00 +0000",
       "endTimeUTC": "2026/12/12 14:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "SKY BUNDESLIGA - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd",
+        "key": "f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f"
+      }
+    ]
   },
   {
     "id": 15970,
@@ -1309,7 +1323,7 @@
     "dashStreams": []
   },
   {
-    "id": 17607,
+    "id": 17621,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1330,7 +1344,7 @@
     "dashStreams": []
   },
   {
-    "id": 17614,
+    "id": 17628,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1351,7 +1365,7 @@
     "dashStreams": []
   },
   {
-    "id": 17608,
+    "id": 17622,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1372,7 +1386,7 @@
     "dashStreams": []
   },
   {
-    "id": 17615,
+    "id": 17629,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1393,7 +1407,7 @@
     "dashStreams": []
   },
   {
-    "id": 17609,
+    "id": 17623,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1414,7 +1428,7 @@
     "dashStreams": []
   },
   {
-    "id": 17616,
+    "id": 17630,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1540,7 +1554,7 @@
     "dashStreams": []
   },
   {
-    "id": 17610,
+    "id": 17624,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1561,7 +1575,7 @@
     "dashStreams": []
   },
   {
-    "id": 17617,
+    "id": 17631,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1582,7 +1596,7 @@
     "dashStreams": []
   },
   {
-    "id": 17611,
+    "id": 17625,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1603,7 +1617,7 @@
     "dashStreams": []
   },
   {
-    "id": 17618,
+    "id": 17632,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1624,7 +1638,7 @@
     "dashStreams": []
   },
   {
-    "id": 17612,
+    "id": 17626,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1645,7 +1659,7 @@
     "dashStreams": []
   },
   {
-    "id": 17619,
+    "id": 17633,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1687,7 +1701,7 @@
     "dashStreams": []
   },
   {
-    "id": 17613,
+    "id": 17627,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -1708,7 +1722,7 @@
     "dashStreams": []
   },
   {
-    "id": 17620,
+    "id": 17634,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
