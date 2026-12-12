@@ -46,58 +46,6 @@
     ]
   },
   {
-    "id": 15205,
-    "title": "Melbourne Renegades vs Perth Scorchers",
-    "slug": "Melbourne-Renegades-vs-Perth-Scorchers",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Big Bash League",
-      "category": "Cricket",
-      "teamA": "Melbourne Renegades",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-      "teamB": "Perth Scorchers",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-      "startTimeIST": "2026-12-12 15:30:00 IST",
-      "endTimeIST": null,
-      "startTimeUTC": "2026/12/12 10:00:00 +0000",
-      "endTimeUTC": null
-    },
-    "dashStreams": [
-      {
-        "title": "WILLOW - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-        "key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
-      },
-      {
-        "title": "SKY CRICKET - AQ",
-        "type": "hls",
-        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-        "key": null
-      },
-      {
-        "title": "WILLOW S2 - AQ",
-        "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-        "key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
-      },
-      {
-        "title": "EUROSPORTS - AQ",
-        "type": "dash",
-        "url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
-        "key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 15198,
     "title": "International League T20",
     "slug": "ILT-T20-vs-ILT-T",
@@ -384,6 +332,58 @@
         "title": "TEN CRICKET HD",
         "type": "hls",
         "url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 15205,
+    "title": "Melbourne Renegades vs Perth Scorchers",
+    "slug": "Melbourne-Renegades-vs-Perth-Scorchers",
+    "cat": "Cricket",
+    "status": "ended",
+    "event": {
+      "name": "Big Bash League",
+      "category": "Cricket",
+      "teamA": "Melbourne Renegades",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
+      "teamB": "Perth Scorchers",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTimeIST": "2026-12-12 15:30:00 IST",
+      "endTimeIST": "2026-12-12 18:48:00 IST",
+      "startTimeUTC": "2026/12/12 10:00:00 +0000",
+      "endTimeUTC": "2026/12/12 13:18:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+        "key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+      },
+      {
+        "title": "SKY CRICKET - AQ",
+        "type": "hls",
+        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+        "key": null
+      },
+      {
+        "title": "WILLOW S2 - AQ",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+        "key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+      },
+      {
+        "title": "EUROSPORTS - AQ",
+        "type": "dash",
+        "url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+        "key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
         "key": null
       }
     ]
