@@ -214,27 +214,6 @@
     ]
   },
   {
-    "id": 15206,
-    "title": "South Africa vs Bangladesh",
-    "slug": "South-Africa-vs-Bangladesh",
-    "cat": "Cricket",
-    "status": "upcoming",
-    "event": {
-      "name": "T20 International",
-      "category": "Cricket",
-      "teamA": "South Africa",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-      "teamB": "Bangladesh",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187744/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
-      "startTimeIST": "2026-12-12 18:00:00 IST",
-      "endTimeIST": null,
-      "startTimeUTC": "2026/12/12 12:30:00 +0000",
-      "endTimeUTC": null
-    },
-    "dashStreams": []
-  },
-  {
     "id": 15198,
     "title": "International League T20",
     "slug": "ILT-T20-vs-ILT-T",
@@ -305,6 +284,27 @@
     ]
   },
   {
+    "id": 15208,
+    "title": "South Africa vs Bangladesh",
+    "slug": "South-Africa-vs-Bangladesh",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "T20 International",
+      "category": "Cricket",
+      "teamA": "South Africa",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+      "teamB": "Bangladesh",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187744/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
+      "startTimeIST": "2026-12-12 21:30:00 IST",
+      "endTimeIST": null,
+      "startTimeUTC": "2026/12/12 16:00:00 +0000",
+      "endTimeUTC": null
+    },
+    "dashStreams": []
+  },
+  {
     "id": 15207,
     "title": "Pakistan Under-19 vs England Under-19",
     "slug": "Pakistan-Under-19-vs-England-Under-19",
@@ -368,7 +368,7 @@
     "dashStreams": []
   },
   {
-    "id": 15208,
+    "id": 17588,
     "title": "South Africa vs Bangladesh",
     "slug": "South-Africa-vs-Bangladesh",
     "cat": "Cricket",
