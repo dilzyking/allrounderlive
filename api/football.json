@@ -1,89 +1,5 @@
 [
   {
-    "id": 15966,
-    "title": "Eintracht Braunschweig vs Karlsruher SC",
-    "slug": "Eintracht-Braunschweig-vs-Karlsruher-SC",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "2. Bundesliga",
-      "category": "Football",
-      "teamA": "Eintracht Braunschweig",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2557/image",
-      "teamB": "Karlsruher SC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2553/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "startTimeIST": "2026-12-12 17:30:00 IST",
-      "endTimeIST": "2026-12-12 19:50:00 IST",
-      "startTimeUTC": "2026/12/12 12:00:00 +0000",
-      "endTimeUTC": "2026/12/12 14:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SKY BUNDESLIGA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uvs2xhdiej/out/v1/433bf6d117f7498bbec46459d95e4856/cenc.mpd",
-        "key": "eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da"
-      }
-    ]
-  },
-  {
-    "id": 15981,
-    "title": "Hertha BSC vs Darmstadt 98",
-    "slug": "Hertha-BSC-vs-Darmstadt-98",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "2. Bundesliga",
-      "category": "Football",
-      "teamA": "Hertha BSC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2528/image",
-      "teamB": "Darmstadt 98",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2576/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "startTimeIST": "2026-12-12 17:30:00 IST",
-      "endTimeIST": "2026-12-12 19:50:00 IST",
-      "startTimeUTC": "2026/12/12 12:00:00 +0000",
-      "endTimeUTC": "2026/12/12 14:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      }
-    ]
-  },
-  {
-    "id": 15968,
-    "title": "Holstein Kiel vs Hannover 96",
-    "slug": "Holstein-Kiel-vs-Hannover-96",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "2. Bundesliga",
-      "category": "Football",
-      "teamA": "Holstein Kiel",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2573/image",
-      "teamB": "Hannover 96",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2541/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "startTimeIST": "2026-12-12 17:30:00 IST",
-      "endTimeIST": "2026-12-12 19:50:00 IST",
-      "startTimeUTC": "2026/12/12 12:00:00 +0000",
-      "endTimeUTC": "2026/12/12 14:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SKY BUNDESLIGA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd",
-        "key": "f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f"
-      }
-    ]
-  },
-  {
     "id": 15970,
     "title": "Preston North End vs Middlesbrough",
     "slug": "Preston-North-End-vs-Middlesbrough",
@@ -1377,7 +1293,7 @@
     "dashStreams": []
   },
   {
-    "id": 17973,
+    "id": 17991,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1398,7 +1314,7 @@
     "dashStreams": []
   },
   {
-    "id": 17980,
+    "id": 17998,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1419,7 +1335,7 @@
     "dashStreams": []
   },
   {
-    "id": 17974,
+    "id": 17992,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1440,7 +1356,7 @@
     "dashStreams": []
   },
   {
-    "id": 17981,
+    "id": 17999,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1461,7 +1377,7 @@
     "dashStreams": []
   },
   {
-    "id": 17975,
+    "id": 17993,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1482,7 +1398,7 @@
     "dashStreams": []
   },
   {
-    "id": 17982,
+    "id": 18000,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1608,7 +1524,7 @@
     "dashStreams": []
   },
   {
-    "id": 17976,
+    "id": 17994,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1629,7 +1545,7 @@
     "dashStreams": []
   },
   {
-    "id": 17983,
+    "id": 18001,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1650,7 +1566,7 @@
     "dashStreams": []
   },
   {
-    "id": 17977,
+    "id": 17995,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1671,7 +1587,7 @@
     "dashStreams": []
   },
   {
-    "id": 17984,
+    "id": 18002,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1692,7 +1608,7 @@
     "dashStreams": []
   },
   {
-    "id": 17978,
+    "id": 17996,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1713,7 +1629,7 @@
     "dashStreams": []
   },
   {
-    "id": 17985,
+    "id": 18003,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1755,7 +1671,7 @@
     "dashStreams": []
   },
   {
-    "id": 17979,
+    "id": 17997,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -1776,7 +1692,7 @@
     "dashStreams": []
   },
   {
-    "id": 17986,
+    "id": 18004,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
