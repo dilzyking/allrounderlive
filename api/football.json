@@ -754,33 +754,5 @@
       "endTimeUTC": "2026/12/13 22:20:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 19836,
-    "title": "Gil Vicente vs Sporting CP",
-    "slug": "Gil-Vicente-vs-Sporting-CP",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Gil Vicente",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3010/image",
-      "teamB": "Sporting CP",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3001/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "startTimeIST": "2026-12-13 02:00:00 IST",
-      "endTimeIST": "2026-12-13 04:20:00 IST",
-      "startTimeUTC": "2026/12/12 20:30:00 +0000",
-      "endTimeUTC": "2026/12/12 22:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
-      }
-    ]
   }
 ]
