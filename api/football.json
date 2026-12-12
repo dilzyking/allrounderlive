@@ -1,26 +1,5 @@
 [
   {
-    "id": 16432,
-    "title": "Al-Ettifaq vs Al-Hazem",
-    "slug": "Al-Ettifaq-vs-Al-Hazem",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Saudi Pro League",
-      "category": "Football",
-      "teamA": "Al-Ettifaq",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
-      "teamB": "Al-Hazem",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/168086/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTimeIST": "2026-12-12 19:55:00 IST",
-      "endTimeIST": "2026-12-12 22:15:00 IST",
-      "startTimeUTC": "2026/12/12 14:25:00 +0000",
-      "endTimeUTC": "2026/12/12 16:45:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 15789,
     "title": "1. FC Köln vs RB Leipzig",
     "slug": "1.-FC-Köln-vs-RB-Leipzig",
@@ -1109,7 +1088,7 @@
     "dashStreams": []
   },
   {
-    "id": 18413,
+    "id": 18427,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1130,7 +1109,7 @@
     "dashStreams": []
   },
   {
-    "id": 18420,
+    "id": 18434,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1151,7 +1130,7 @@
     "dashStreams": []
   },
   {
-    "id": 18414,
+    "id": 18428,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1172,7 +1151,7 @@
     "dashStreams": []
   },
   {
-    "id": 18421,
+    "id": 18435,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1193,7 +1172,7 @@
     "dashStreams": []
   },
   {
-    "id": 18415,
+    "id": 18429,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1214,7 +1193,7 @@
     "dashStreams": []
   },
   {
-    "id": 18422,
+    "id": 18436,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1340,7 +1319,7 @@
     "dashStreams": []
   },
   {
-    "id": 18416,
+    "id": 18430,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1361,7 +1340,7 @@
     "dashStreams": []
   },
   {
-    "id": 18423,
+    "id": 18437,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1382,7 +1361,7 @@
     "dashStreams": []
   },
   {
-    "id": 18417,
+    "id": 18431,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1403,7 +1382,7 @@
     "dashStreams": []
   },
   {
-    "id": 18424,
+    "id": 18438,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1424,7 +1403,7 @@
     "dashStreams": []
   },
   {
-    "id": 18418,
+    "id": 18432,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1445,7 +1424,7 @@
     "dashStreams": []
   },
   {
-    "id": 18425,
+    "id": 18439,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1487,7 +1466,7 @@
     "dashStreams": []
   },
   {
-    "id": 18419,
+    "id": 18433,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -1508,7 +1487,7 @@
     "dashStreams": []
   },
   {
-    "id": 18426,
+    "id": 18440,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -2513,5 +2492,26 @@
         "key": null
       }
     ]
+  },
+  {
+    "id": 16432,
+    "title": "Al-Ettifaq vs Al-Hazem",
+    "slug": "Al-Ettifaq-vs-Al-Hazem",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Saudi Pro League",
+      "category": "Football",
+      "teamA": "Al-Ettifaq",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
+      "teamB": "Al-Hazem",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/168086/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "startTimeIST": "2026-12-12 19:55:00 IST",
+      "endTimeIST": "2026-12-12 22:15:00 IST",
+      "startTimeUTC": "2026/12/12 14:25:00 +0000",
+      "endTimeUTC": "2026/12/12 16:45:00 +0000"
+    },
+    "dashStreams": []
   }
 ]
