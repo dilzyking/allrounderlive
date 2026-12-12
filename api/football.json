@@ -1,26 +1,5 @@
 [
   {
-    "id": 15745,
-    "title": "Paris Saint-Germain vs Paris FC",
-    "slug": "Paris-Saint-Germain-vs-Paris-FC",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Ligue 1",
-      "category": "Football",
-      "teamA": "Paris Saint-Germain",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1644/image",
-      "teamB": "Paris FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/6070/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTimeIST": "2026-12-12 21:45:00 IST",
-      "endTimeIST": "2026-12-13 00:05:00 IST",
-      "startTimeUTC": "2026/12/12 16:15:00 +0000",
-      "endTimeUTC": "2026/12/12 18:35:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 15746,
     "title": "Lecce vs Sassuolo",
     "slug": "Lecce-vs-Sassuolo",
@@ -567,7 +546,7 @@
     "dashStreams": []
   },
   {
-    "id": 18714,
+    "id": 18728,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -588,7 +567,7 @@
     "dashStreams": []
   },
   {
-    "id": 18721,
+    "id": 18735,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -609,7 +588,7 @@
     "dashStreams": []
   },
   {
-    "id": 18715,
+    "id": 18729,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -630,7 +609,7 @@
     "dashStreams": []
   },
   {
-    "id": 18722,
+    "id": 18736,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -651,7 +630,7 @@
     "dashStreams": []
   },
   {
-    "id": 18716,
+    "id": 18730,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -672,7 +651,7 @@
     "dashStreams": []
   },
   {
-    "id": 18723,
+    "id": 18737,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -798,7 +777,7 @@
     "dashStreams": []
   },
   {
-    "id": 18717,
+    "id": 18731,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -819,7 +798,7 @@
     "dashStreams": []
   },
   {
-    "id": 18724,
+    "id": 18738,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -840,7 +819,7 @@
     "dashStreams": []
   },
   {
-    "id": 18718,
+    "id": 18732,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -861,7 +840,7 @@
     "dashStreams": []
   },
   {
-    "id": 18725,
+    "id": 18739,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -882,7 +861,7 @@
     "dashStreams": []
   },
   {
-    "id": 18719,
+    "id": 18733,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -903,7 +882,7 @@
     "dashStreams": []
   },
   {
-    "id": 18726,
+    "id": 18740,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -945,7 +924,7 @@
     "dashStreams": []
   },
   {
-    "id": 18720,
+    "id": 18734,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -966,7 +945,7 @@
     "dashStreams": []
   },
   {
-    "id": 18727,
+    "id": 18741,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -1928,6 +1907,27 @@
       "endTimeIST": "2026-12-12 23:50:00 IST",
       "startTimeUTC": "2026/12/12 16:00:00 +0000",
       "endTimeUTC": "2026/12/12 18:20:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 15745,
+    "title": "Paris Saint-Germain vs Paris FC",
+    "slug": "Paris-Saint-Germain-vs-Paris-FC",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Ligue 1",
+      "category": "Football",
+      "teamA": "Paris Saint-Germain",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/1644/image",
+      "teamB": "Paris FC",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/6070/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+      "startTimeIST": "2026-12-12 21:45:00 IST",
+      "endTimeIST": "2026-12-13 00:05:00 IST",
+      "startTimeUTC": "2026/12/12 16:15:00 +0000",
+      "endTimeUTC": "2026/12/12 18:35:00 +0000"
     },
     "dashStreams": []
   }
