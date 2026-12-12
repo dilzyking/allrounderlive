@@ -1,33 +1,5 @@
 [
   {
-    "id": 15553,
-    "title": "Auckland FC vs Sydney FC",
-    "slug": "Auckland-FC-vs-Sydney-FC",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "A-League Men",
-      "category": "Football",
-      "teamA": "Auckland FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/800224/image",
-      "teamB": "Sydney FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/5971/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-      "startTimeIST": "2026-12-12 09:30:00 IST",
-      "endTimeIST": "2026-12-12 11:50:00 IST",
-      "startTimeUTC": "2026/12/12 04:00:00 +0000",
-      "endTimeUTC": "2026/12/12 06:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-        "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-      }
-    ]
-  },
-  {
     "id": 15554,
     "title": "Central Coast Mariners vs Brisbane Roar",
     "slug": "Central-Coast-Mariners-vs-Brisbane-Roar",
@@ -1379,7 +1351,7 @@
     "dashStreams": []
   },
   {
-    "id": 16702,
+    "id": 16716,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1400,7 +1372,7 @@
     "dashStreams": []
   },
   {
-    "id": 16709,
+    "id": 16723,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1421,7 +1393,7 @@
     "dashStreams": []
   },
   {
-    "id": 16703,
+    "id": 16717,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1442,7 +1414,7 @@
     "dashStreams": []
   },
   {
-    "id": 16710,
+    "id": 16724,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1463,7 +1435,7 @@
     "dashStreams": []
   },
   {
-    "id": 16704,
+    "id": 16718,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1484,7 +1456,7 @@
     "dashStreams": []
   },
   {
-    "id": 16711,
+    "id": 16725,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1610,7 +1582,7 @@
     "dashStreams": []
   },
   {
-    "id": 16705,
+    "id": 16719,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1631,7 +1603,7 @@
     "dashStreams": []
   },
   {
-    "id": 16712,
+    "id": 16726,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1652,7 +1624,7 @@
     "dashStreams": []
   },
   {
-    "id": 16706,
+    "id": 16720,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1673,7 +1645,7 @@
     "dashStreams": []
   },
   {
-    "id": 16713,
+    "id": 16727,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1694,7 +1666,7 @@
     "dashStreams": []
   },
   {
-    "id": 16707,
+    "id": 16721,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1715,7 +1687,7 @@
     "dashStreams": []
   },
   {
-    "id": 16714,
+    "id": 16728,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1757,7 +1729,7 @@
     "dashStreams": []
   },
   {
-    "id": 16708,
+    "id": 16722,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -1778,7 +1750,7 @@
     "dashStreams": []
   },
   {
-    "id": 16715,
+    "id": 16729,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -2721,5 +2693,33 @@
       "endTimeUTC": "2026/12/14 04:25:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 15553,
+    "title": "Auckland FC vs Sydney FC",
+    "slug": "Auckland-FC-vs-Sydney-FC",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "A-League Men",
+      "category": "Football",
+      "teamA": "Auckland FC",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/800224/image",
+      "teamB": "Sydney FC",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/5971/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+      "startTimeIST": "2026-12-12 09:30:00 IST",
+      "endTimeIST": "2026-12-12 11:50:00 IST",
+      "startTimeUTC": "2026/12/12 04:00:00 +0000",
+      "endTimeUTC": "2026/12/12 06:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+        "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+      }
+    ]
   }
 ]
