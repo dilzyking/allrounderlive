@@ -1,39 +1,5 @@
 [
   {
-    "id": 15555,
-    "title": "Melbourne Victory vs Newcastle Jets",
-    "slug": "Melbourne-Victory-vs-Newcastle-Jets",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "A-League Men",
-      "category": "Football",
-      "teamA": "Melbourne Victory",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/5970/image",
-      "teamB": "Newcastle Jets",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2934/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-      "startTimeIST": "2026-12-12 14:10:00 IST",
-      "endTimeIST": "2026-12-12 16:30:00 IST",
-      "startTimeUTC": "2026/12/12 08:40:00 +0000",
-      "endTimeUTC": "2026/12/12 11:00:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-        "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-      },
-      {
-        "title": "SPORTDIGITAL FUSSBALL - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-        "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-      }
-    ]
-  },
-  {
     "id": 15966,
     "title": "Eintracht Braunschweig vs Karlsruher SC",
     "slug": "Eintracht-Braunschweig-vs-Karlsruher-SC",
@@ -1336,7 +1302,7 @@
     "dashStreams": []
   },
   {
-    "id": 17459,
+    "id": 17473,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1357,7 +1323,7 @@
     "dashStreams": []
   },
   {
-    "id": 17466,
+    "id": 17480,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1378,7 +1344,7 @@
     "dashStreams": []
   },
   {
-    "id": 17460,
+    "id": 17474,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1399,7 +1365,7 @@
     "dashStreams": []
   },
   {
-    "id": 17467,
+    "id": 17481,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1420,7 +1386,7 @@
     "dashStreams": []
   },
   {
-    "id": 17461,
+    "id": 17475,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1441,7 +1407,7 @@
     "dashStreams": []
   },
   {
-    "id": 17468,
+    "id": 17482,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1567,7 +1533,7 @@
     "dashStreams": []
   },
   {
-    "id": 17462,
+    "id": 17476,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1588,7 +1554,7 @@
     "dashStreams": []
   },
   {
-    "id": 17469,
+    "id": 17483,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1609,7 +1575,7 @@
     "dashStreams": []
   },
   {
-    "id": 17463,
+    "id": 17477,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1630,7 +1596,7 @@
     "dashStreams": []
   },
   {
-    "id": 17470,
+    "id": 17484,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1651,7 +1617,7 @@
     "dashStreams": []
   },
   {
-    "id": 17464,
+    "id": 17478,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1672,7 +1638,7 @@
     "dashStreams": []
   },
   {
-    "id": 17471,
+    "id": 17485,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1714,7 +1680,7 @@
     "dashStreams": []
   },
   {
-    "id": 17465,
+    "id": 17479,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -1735,7 +1701,7 @@
     "dashStreams": []
   },
   {
-    "id": 17472,
+    "id": 17486,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -2678,5 +2644,39 @@
       "endTimeUTC": "2026/12/14 04:25:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 15555,
+    "title": "Melbourne Victory vs Newcastle Jets",
+    "slug": "Melbourne-Victory-vs-Newcastle-Jets",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "A-League Men",
+      "category": "Football",
+      "teamA": "Melbourne Victory",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/5970/image",
+      "teamB": "Newcastle Jets",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2934/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+      "startTimeIST": "2026-12-12 14:10:00 IST",
+      "endTimeIST": "2026-12-12 16:30:00 IST",
+      "startTimeUTC": "2026/12/12 08:40:00 +0000",
+      "endTimeUTC": "2026/12/12 11:00:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+        "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+      },
+      {
+        "title": "SPORTDIGITAL FUSSBALL - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+        "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+      }
+    ]
   }
 ]
