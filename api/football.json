@@ -1,67 +1,5 @@
 [
   {
-    "id": 15739,
-    "title": "Cagliari vs Venezia",
-    "slug": "Cagliari-vs-Venezia",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Serie A",
-      "category": "Football",
-      "teamA": "Cagliari",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2719/image",
-      "teamB": "Venezia",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2688/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "startTimeIST": "2026-12-12 19:30:00 IST",
-      "endTimeIST": "2026-12-12 21:50:00 IST",
-      "startTimeUTC": "2026/12/12 14:00:00 +0000",
-      "endTimeUTC": "2026/12/12 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "Sport CZ - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      }
-    ]
-  },
-  {
-    "id": 15787,
-    "title": "Inter Kashi FC vs NorthEast United FC",
-    "slug": "Inter-Kashi-FC-vs-NorthEast-United-FC",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Indian Super League",
-      "category": "Football",
-      "teamA": "Inter Kashi FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/494686/image",
-      "teamB": "NorthEast United FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/174602/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-      "startTimeIST": "2026-12-12 19:30:00 IST",
-      "endTimeIST": "2026-12-12 21:50:00 IST",
-      "startTimeUTC": "2026/12/12 14:00:00 +0000",
-      "endTimeUTC": "2026/12/12 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SONYLIV ENG - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262",
-        "key": null
-      },
-      {
-        "title": "SONYLIV HIN - AQ",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 16432,
     "title": "Al-Ettifaq vs Al-Hazem",
     "slug": "Al-Ettifaq-vs-Al-Hazem",
@@ -1171,7 +1109,7 @@
     "dashStreams": []
   },
   {
-    "id": 18343,
+    "id": 18357,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1192,7 +1130,7 @@
     "dashStreams": []
   },
   {
-    "id": 18350,
+    "id": 18364,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1213,7 +1151,7 @@
     "dashStreams": []
   },
   {
-    "id": 18344,
+    "id": 18358,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1234,7 +1172,7 @@
     "dashStreams": []
   },
   {
-    "id": 18351,
+    "id": 18365,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1255,7 +1193,7 @@
     "dashStreams": []
   },
   {
-    "id": 18345,
+    "id": 18359,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1276,7 +1214,7 @@
     "dashStreams": []
   },
   {
-    "id": 18352,
+    "id": 18366,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1402,7 +1340,7 @@
     "dashStreams": []
   },
   {
-    "id": 18346,
+    "id": 18360,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1423,7 +1361,7 @@
     "dashStreams": []
   },
   {
-    "id": 18353,
+    "id": 18367,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1444,7 +1382,7 @@
     "dashStreams": []
   },
   {
-    "id": 18347,
+    "id": 18361,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1465,7 +1403,7 @@
     "dashStreams": []
   },
   {
-    "id": 18354,
+    "id": 18368,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1486,7 +1424,7 @@
     "dashStreams": []
   },
   {
-    "id": 18348,
+    "id": 18362,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1507,7 +1445,7 @@
     "dashStreams": []
   },
   {
-    "id": 18355,
+    "id": 18369,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1549,7 +1487,7 @@
     "dashStreams": []
   },
   {
-    "id": 18349,
+    "id": 18363,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -1570,7 +1508,7 @@
     "dashStreams": []
   },
   {
-    "id": 18356,
+    "id": 18370,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -2513,5 +2451,67 @@
       "endTimeUTC": "2026/12/14 04:25:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 15739,
+    "title": "Cagliari vs Venezia",
+    "slug": "Cagliari-vs-Venezia",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Serie A",
+      "category": "Football",
+      "teamA": "Cagliari",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2719/image",
+      "teamB": "Venezia",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2688/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "startTimeIST": "2026-12-12 19:30:00 IST",
+      "endTimeIST": "2026-12-12 21:50:00 IST",
+      "startTimeUTC": "2026/12/12 14:00:00 +0000",
+      "endTimeUTC": "2026/12/12 16:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "Sport CZ - AQ",
+        "type": "dash",
+        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      }
+    ]
+  },
+  {
+    "id": 15787,
+    "title": "Inter Kashi FC vs NorthEast United FC",
+    "slug": "Inter-Kashi-FC-vs-NorthEast-United-FC",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Indian Super League",
+      "category": "Football",
+      "teamA": "Inter Kashi FC",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/494686/image",
+      "teamB": "NorthEast United FC",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/174602/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
+      "startTimeIST": "2026-12-12 19:30:00 IST",
+      "endTimeIST": "2026-12-12 21:50:00 IST",
+      "startTimeUTC": "2026/12/12 14:00:00 +0000",
+      "endTimeUTC": "2026/12/12 16:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "SONYLIV ENG - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262",
+        "key": null
+      },
+      {
+        "title": "SONYLIV HIN - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262",
+        "key": null
+      }
+    ]
   }
 ]
