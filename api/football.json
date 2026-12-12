@@ -1,26 +1,5 @@
 [
   {
-    "id": 15808,
-    "title": "CS Marítimo vs Rio Ave",
-    "slug": "CS-Marítimo-vs-Rio-Ave",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Liga Portugal Betclic",
-      "category": "Football",
-      "teamA": "CS Marítimo",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3007/image",
-      "teamB": "Rio Ave",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3036/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "startTimeIST": "2026-12-12 23:30:00 IST",
-      "endTimeIST": "2026-12-13 01:50:00 IST",
-      "startTimeUTC": "2026/12/12 18:00:00 +0000",
-      "endTimeUTC": "2026/12/12 20:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 15809,
     "title": "SG Dynamo Dresden vs Energie Cottbus",
     "slug": "SG-Dynamo-Dresden-vs-Energie-Cottbus",
@@ -399,7 +378,7 @@
     "dashStreams": []
   },
   {
-    "id": 18994,
+    "id": 19008,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -420,7 +399,7 @@
     "dashStreams": []
   },
   {
-    "id": 19001,
+    "id": 19015,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -441,7 +420,7 @@
     "dashStreams": []
   },
   {
-    "id": 18995,
+    "id": 19009,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -462,7 +441,7 @@
     "dashStreams": []
   },
   {
-    "id": 19002,
+    "id": 19016,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -483,7 +462,7 @@
     "dashStreams": []
   },
   {
-    "id": 18996,
+    "id": 19010,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -504,7 +483,7 @@
     "dashStreams": []
   },
   {
-    "id": 19003,
+    "id": 19017,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -630,7 +609,7 @@
     "dashStreams": []
   },
   {
-    "id": 18997,
+    "id": 19011,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -651,7 +630,7 @@
     "dashStreams": []
   },
   {
-    "id": 19004,
+    "id": 19018,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -672,7 +651,7 @@
     "dashStreams": []
   },
   {
-    "id": 18998,
+    "id": 19012,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -693,7 +672,7 @@
     "dashStreams": []
   },
   {
-    "id": 19005,
+    "id": 19019,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -714,7 +693,7 @@
     "dashStreams": []
   },
   {
-    "id": 18999,
+    "id": 19013,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -735,7 +714,7 @@
     "dashStreams": []
   },
   {
-    "id": 19006,
+    "id": 19020,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -777,7 +756,7 @@
     "dashStreams": []
   },
   {
-    "id": 19000,
+    "id": 19014,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -798,7 +777,7 @@
     "dashStreams": []
   },
   {
-    "id": 19007,
+    "id": 19021,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -1743,107 +1722,23 @@
     "dashStreams": []
   },
   {
-    "id": 15806,
-    "title": "Al-Nassr vs Al-Shabab",
-    "slug": "Al-Nassr-vs-Al-Shabab",
+    "id": 15808,
+    "title": "CS Marítimo vs Rio Ave",
+    "slug": "CS-Marítimo-vs-Rio-Ave",
     "cat": "Football",
     "status": "ended",
     "event": {
-      "name": "Saudi Pro League",
+      "name": "Liga Portugal Betclic",
       "category": "Football",
-      "teamA": "Al-Nassr",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/23400/image",
-      "teamB": "Al-Shabab",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/34313/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTimeIST": "2026-12-12 23:00:00 IST",
-      "endTimeIST": "2026-12-13 01:20:00 IST",
-      "startTimeUTC": "2026/12/12 17:30:00 +0000",
-      "endTimeUTC": "2026/12/12 19:50:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 15807,
-    "title": "Borussia M'gladbach vs Eintracht Frankfurt",
-    "slug": "Borussia-M'gladbach-vs-Eintracht-Frankfurt",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Bundesliga",
-      "category": "Football",
-      "teamA": "Borussia M'gladbach",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2527/image",
-      "teamB": "Eintracht Frankfurt",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2674/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTimeIST": "2026-12-12 23:00:00 IST",
-      "endTimeIST": "2026-12-13 01:20:00 IST",
-      "startTimeUTC": "2026/12/12 17:30:00 +0000",
-      "endTimeUTC": "2026/12/12 19:50:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 15747,
-    "title": "Málaga CF vs FC Barcelona",
-    "slug": "Málaga-CF-vs-FC-Barcelona",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "LaLiga",
-      "category": "Football",
-      "teamA": "Málaga CF",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2830/image",
-      "teamB": "FC Barcelona",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2817/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "startTimeIST": "2026-12-12 23:00:00 IST",
-      "endTimeIST": "2026-12-13 01:20:00 IST",
-      "startTimeUTC": "2026/12/12 17:30:00 +0000",
-      "endTimeUTC": "2026/12/12 19:50:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 15748,
-    "title": "Manchester City vs Chelsea",
-    "slug": "Manchester-City-vs-Chelsea",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Premier League",
-      "category": "Football",
-      "teamA": "Manchester City",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
-      "teamB": "Chelsea",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-12 23:00:00 IST",
-      "endTimeIST": "2026-12-13 01:20:00 IST",
-      "startTimeUTC": "2026/12/12 17:30:00 +0000",
-      "endTimeUTC": "2026/12/12 19:50:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 15749,
-    "title": "Real Oviedo vs Real Sociedad B",
-    "slug": "Real-Oviedo-vs-Real-Sociedad-B",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "LaLiga 2",
-      "category": "Football",
-      "teamA": "Real Oviedo",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2851/image",
-      "teamB": "Real Sociedad B",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/24360/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "startTimeIST": "2026-12-12 23:00:00 IST",
-      "endTimeIST": "2026-12-13 01:20:00 IST",
-      "startTimeUTC": "2026/12/12 17:30:00 +0000",
-      "endTimeUTC": "2026/12/12 19:50:00 +0000"
+      "teamA": "CS Marítimo",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3007/image",
+      "teamB": "Rio Ave",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3036/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+      "startTimeIST": "2026-12-12 23:30:00 IST",
+      "endTimeIST": "2026-12-13 01:50:00 IST",
+      "startTimeUTC": "2026/12/12 18:00:00 +0000",
+      "endTimeUTC": "2026/12/12 20:20:00 +0000"
     },
     "dashStreams": []
   }
