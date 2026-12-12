@@ -348,6 +348,27 @@
     "dashStreams": []
   },
   {
+    "id": 18005,
+    "title": "India Women vs Pakistan Women",
+    "slug": "India-Women-vs-Pakistan-Women",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "ACC Women's U19 Asia Cup 2026",
+      "category": "Cricket",
+      "teamA": "India Women",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/213119/image",
+      "teamB": "Pakistan Women",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+      "startTimeIST": "2026-12-13 14:30:00 IST",
+      "endTimeIST": null,
+      "startTimeUTC": "2026/12/13 09:00:00 +0000",
+      "endTimeUTC": null
+    },
+    "dashStreams": []
+  },
+  {
     "id": 17588,
     "title": "South Africa vs Bangladesh",
     "slug": "South-Africa-vs-Bangladesh",
@@ -364,6 +385,27 @@
       "startTimeIST": "2026-12-13 18:00:00 IST",
       "endTimeIST": null,
       "startTimeUTC": "2026/12/13 12:30:00 +0000",
+      "endTimeUTC": null
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 18020,
+    "title": "Brisbane Heat vs Sydney Sixers",
+    "slug": "Brisbane-Heat-vs-Sydney-Sixers",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Big Bash League",
+      "category": "Cricket",
+      "teamA": "Brisbane Heat",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+      "teamB": "Sydney Sixers",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTimeIST": "2026-12-15 13:45:00 IST",
+      "endTimeIST": null,
+      "startTimeUTC": "2026/12/15 08:15:00 +0000",
       "endTimeUTC": null
     },
     "dashStreams": []
