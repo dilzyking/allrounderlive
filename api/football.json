@@ -297,7 +297,7 @@
     "title": "Cagliari vs Venezia",
     "slug": "Cagliari-vs-Venezia",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Serie A",
       "category": "Football",
@@ -325,7 +325,7 @@
     "title": "Inter Kashi FC vs NorthEast United FC",
     "slug": "Inter-Kashi-FC-vs-NorthEast-United-FC",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Indian Super League",
       "category": "Football",
@@ -394,7 +394,14 @@
       "startTimeUTC": "2026/12/12 14:30:00 +0000",
       "endTimeUTC": "2026/12/12 16:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "SPORTV BR - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+        "key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
+      }
+    ]
   },
   {
     "id": 15790,
@@ -415,7 +422,14 @@
       "startTimeUTC": "2026/12/12 14:30:00 +0000",
       "endTimeUTC": "2026/12/12 16:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      }
+    ]
   },
   {
     "id": 15791,
@@ -1363,7 +1377,7 @@
     "dashStreams": []
   },
   {
-    "id": 17959,
+    "id": 17973,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1384,7 +1398,7 @@
     "dashStreams": []
   },
   {
-    "id": 17966,
+    "id": 17980,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1405,7 +1419,7 @@
     "dashStreams": []
   },
   {
-    "id": 17960,
+    "id": 17974,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1426,7 +1440,7 @@
     "dashStreams": []
   },
   {
-    "id": 17967,
+    "id": 17981,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1447,7 +1461,7 @@
     "dashStreams": []
   },
   {
-    "id": 17961,
+    "id": 17975,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1468,7 +1482,7 @@
     "dashStreams": []
   },
   {
-    "id": 17968,
+    "id": 17982,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1594,7 +1608,7 @@
     "dashStreams": []
   },
   {
-    "id": 17962,
+    "id": 17976,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1615,7 +1629,7 @@
     "dashStreams": []
   },
   {
-    "id": 17969,
+    "id": 17983,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1636,7 +1650,7 @@
     "dashStreams": []
   },
   {
-    "id": 17963,
+    "id": 17977,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1657,7 +1671,7 @@
     "dashStreams": []
   },
   {
-    "id": 17970,
+    "id": 17984,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1678,7 +1692,7 @@
     "dashStreams": []
   },
   {
-    "id": 17964,
+    "id": 17978,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1699,7 +1713,7 @@
     "dashStreams": []
   },
   {
-    "id": 17971,
+    "id": 17985,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1741,7 +1755,7 @@
     "dashStreams": []
   },
   {
-    "id": 17965,
+    "id": 17979,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -1762,7 +1776,7 @@
     "dashStreams": []
   },
   {
-    "id": 17972,
+    "id": 17986,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
