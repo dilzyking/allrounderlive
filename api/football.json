@@ -39,7 +39,14 @@
       "startTimeUTC": "2026/12/12 12:00:00 +0000",
       "endTimeUTC": "2026/12/12 14:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      }
+    ]
   },
   {
     "id": 15968,
@@ -1302,7 +1309,7 @@
     "dashStreams": []
   },
   {
-    "id": 17536,
+    "id": 17550,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1323,7 +1330,7 @@
     "dashStreams": []
   },
   {
-    "id": 17543,
+    "id": 17557,
     "title": "Crystal Palace vs Manchester City",
     "slug": "Crystal-Palace-vs-Manchester-City",
     "cat": "Football",
@@ -1344,7 +1351,7 @@
     "dashStreams": []
   },
   {
-    "id": 17537,
+    "id": 17551,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1365,7 +1372,7 @@
     "dashStreams": []
   },
   {
-    "id": 17544,
+    "id": 17558,
     "title": "Manchester United vs Brighton",
     "slug": "Manchester-United-vs-Brighton",
     "cat": "Football",
@@ -1386,7 +1393,7 @@
     "dashStreams": []
   },
   {
-    "id": 17538,
+    "id": 17552,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1407,7 +1414,7 @@
     "dashStreams": []
   },
   {
-    "id": 17545,
+    "id": 17559,
     "title": "St. Johnstone vs Rangers",
     "slug": "St.-Johnstone-vs-Rangers",
     "cat": "Football",
@@ -1533,7 +1540,7 @@
     "dashStreams": []
   },
   {
-    "id": 17539,
+    "id": 17553,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1554,7 +1561,7 @@
     "dashStreams": []
   },
   {
-    "id": 17546,
+    "id": 17560,
     "title": "Çaykur Rizespor vs Başakşehir FK",
     "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
     "cat": "Football",
@@ -1575,7 +1582,7 @@
     "dashStreams": []
   },
   {
-    "id": 17540,
+    "id": 17554,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1596,7 +1603,7 @@
     "dashStreams": []
   },
   {
-    "id": 17547,
+    "id": 17561,
     "title": "Eibar vs Sporting Gijón",
     "slug": "Eibar-vs-Sporting-Gijón",
     "cat": "Football",
@@ -1617,7 +1624,7 @@
     "dashStreams": []
   },
   {
-    "id": 17541,
+    "id": 17555,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1638,7 +1645,7 @@
     "dashStreams": []
   },
   {
-    "id": 17548,
+    "id": 17562,
     "title": "Göztepe vs Konyaspor",
     "slug": "Göztepe-vs-Konyaspor",
     "cat": "Football",
@@ -1680,7 +1687,7 @@
     "dashStreams": []
   },
   {
-    "id": 17542,
+    "id": 17556,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -1701,7 +1708,7 @@
     "dashStreams": []
   },
   {
-    "id": 17549,
+    "id": 17563,
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
@@ -2644,39 +2651,5 @@
       "endTimeUTC": "2026/12/14 04:25:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 15555,
-    "title": "Melbourne Victory vs Newcastle Jets",
-    "slug": "Melbourne-Victory-vs-Newcastle-Jets",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "A-League Men",
-      "category": "Football",
-      "teamA": "Melbourne Victory",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/5970/image",
-      "teamB": "Newcastle Jets",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2934/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-      "startTimeIST": "2026-12-12 14:10:00 IST",
-      "endTimeIST": "2026-12-12 16:30:00 IST",
-      "startTimeUTC": "2026/12/12 08:40:00 +0000",
-      "endTimeUTC": "2026/12/12 11:00:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-        "key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-      },
-      {
-        "title": "SPORTDIGITAL FUSSBALL - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-        "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-      }
-    ]
   }
 ]
