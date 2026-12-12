@@ -152,6 +152,12 @@
         "key": "d558fc98e5c9a9af977c8e2548aeebd9:38965d0cf54bef90049023ed6806f9d9"
       },
       {
+        "title": "SONYLIV ENG - AQ",
+        "type": "hls",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797092422~acl=/*~id=31595338306964617455961978355672~hmac=7c59d4f9ad21a21f8ccec9a23a7e342aa4274f1fa6a95ff91c4624084fd76a22",
+        "key": null
+      },
+      {
         "title": "STARZPLAY - AQ",
         "type": "dash",
         "url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
@@ -166,7 +172,7 @@
       {
         "title": "TEN CRICKET HD",
         "type": "hls",
-        "url": "https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8",
+        "url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
         "key": null
       }
     ]
