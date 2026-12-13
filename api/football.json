@@ -116,12 +116,6 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
         "key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
-      },
-      {
-        "title": "SporTV BR - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
-        "key": "9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
       }
     ]
   },
@@ -145,6 +139,12 @@
       "endTimeUTC": "2026/12/13 14:50:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xiergfeqym/out/v1/be461b2085a047328738fbf1277d1b5a/cenc.mpd",
+        "key": "134e59ffb583a55a64c2bf5ccbe9144d:64c7fb1610a8f54857f1e83cbea60d0c"
+      },
       {
         "title": "SKY BUNDESLIGA - AQ",
         "type": "dash",
