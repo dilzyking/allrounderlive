@@ -1,33 +1,5 @@
 [
   {
-    "id": 19860,
-    "title": "1. FSV Mainz 05 vs SC Freiburg",
-    "slug": "1.-FSV-Mainz-05-vs-SC-Freiburg",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "1. FSV Mainz 05",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2556/image",
-      "teamB": "SC Freiburg",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2538/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTimeIST": "2026-12-13 20:00:00 IST",
-      "endTimeIST": "2026-12-13 22:20:00 IST",
-      "startTimeUTC": "2026/12/13 14:30:00 +0000",
-      "endTimeUTC": "2026/12/13 16:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qhbrwxn9qi/out/v1/4b8326cfa1a548099972363efddeb65a/cenc.mpd",
-        "key": "48654a95c803306a89311c6dc564f32b:db07d08f25524f945e4d93bea192568a"
-      }
-    ]
-  },
-  {
     "id": 19861,
     "title": "Deportivo de A Coruña vs Athletic Club",
     "slug": "Deportivo-de-A-Coruña-vs-Athletic-Club",
