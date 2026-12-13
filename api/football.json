@@ -1,245 +1,5 @@
 [
   {
-    "id": 19854,
-    "title": "Arsenal vs Bournemouth",
-    "slug": "Arsenal-vs-Bournemouth",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Arsenal",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/42/image",
-      "teamB": "Bournemouth",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/60/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-13 19:30:00 IST",
-      "endTimeIST": "2026-12-13 21:50:00 IST",
-      "startTimeUTC": "2026/12/13 14:00:00 +0000",
-      "endTimeUTC": "2026/12/13 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
-        "key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
-      },
-      {
-        "title": "SKY SPORT PL - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?",
-        "key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
-      },
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://hdl4.hzzdkj.cn/live/82872931.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 19855,
-    "title": "Brighton & Hove Albion vs Everton",
-    "slug": "Brighton-&-Hove-Albion-vs-Everton",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Brighton & Hove Albion",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/30/image",
-      "teamB": "Everton",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-13 19:30:00 IST",
-      "endTimeIST": "2026-12-13 21:50:00 IST",
-      "startTimeUTC": "2026/12/13 14:00:00 +0000",
-      "endTimeUTC": "2026/12/13 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a40z9xbod2/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd",
-        "key": "fe2c5f277f82fd7e1d709d967cff0e31:f51c6f367fb2233863051c57417b0e28"
-      },
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://hdl4.hzzdkj.cn/live/95148614.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 19856,
-    "title": "Inter vs Torino",
-    "slug": "Inter-vs-Torino",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Inter",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2697/image",
-      "teamB": "Torino",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2696/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "startTimeIST": "2026-12-13 19:30:00 IST",
-      "endTimeIST": "2026-12-13 21:50:00 IST",
-      "startTimeUTC": "2026/12/13 14:00:00 +0000",
-      "endTimeUTC": "2026/12/13 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ffehwfojym/out/v1/3ea2f6ee0cc14c0ca04bfa6c92e58383/cenc.mpd",
-        "key": "fab39519a30687864a28cbfbc7e20c13:1143b221e46ace27848da333f0f4d815"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zra9ixdkft/out/v1/121cba5861694dfda85bede318fe2d5c/cenc.mpd",
-        "key": "07ca2c70eb61552f52d81c66be338bb6:e110adcdee00d26021cf8c2d1768cead"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mpx6sdjzgd/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
-        "key": "2296ea457bb33a8a3695079864b1a01d:fd44fea7fe8801d09cf516ea650feedf"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      },
-      {
-        "title": "SPORT 1 CZ - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      },
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://hdl4.hzzdkj.cn/live/50717287.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 19857,
-    "title": "Lincoln City vs Norwich City",
-    "slug": "Lincoln-City-vs-Norwich-City",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Lincoln City",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/92/image",
-      "teamB": "Norwich City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/263/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-13 19:30:00 IST",
-      "endTimeIST": "2026-12-13 21:50:00 IST",
-      "startTimeUTC": "2026/12/13 14:00:00 +0000",
-      "endTimeUTC": "2026/12/13 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pceyt6e4wl/out/v1/4410aae3e27240b09eec9b04649e36e7/cenc.mpd",
-        "key": "ce216f75b7798dab8c4b9d52fd3c63d0:c48f1f62c0c8da39abfb0de649b2f119"
-      }
-    ]
-  },
-  {
-    "id": 19858,
-    "title": "Lorient vs LOSC Lille",
-    "slug": "Lorient-vs-LOSC-Lille",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Lorient",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1656/image",
-      "teamB": "LOSC Lille",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1643/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTimeIST": "2026-12-13 19:30:00 IST",
-      "endTimeIST": "2026-12-13 21:50:00 IST",
-      "startTimeUTC": "2026/12/13 14:00:00 +0000",
-      "endTimeUTC": "2026/12/13 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/siot80z6ie/out/v1/499cf806c05e409fb51d4a58c0872e4d/cenc.mpd",
-        "key": "04fd714c7749d37d7c5c7f46e8118426:7a566ffd1a5839506f0796c627edbde8"
-      },
-      {
-        "title": "LIGUE1+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
-        "key": "7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2"
-      },
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-      },
-      {
-        "title": "beIN SPANISH - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-      }
-    ]
-  },
-  {
-    "id": 19859,
-    "title": "Sunderland vs Nottingham Forest",
-    "slug": "Sunderland-vs-Nottingham-Forest",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Sunderland",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/41/image",
-      "teamB": "Nottingham Forest",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/14/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-13 19:30:00 IST",
-      "endTimeIST": "2026-12-13 21:50:00 IST",
-      "startTimeUTC": "2026/12/13 14:00:00 +0000",
-      "endTimeUTC": "2026/12/13 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/was60g8xja/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd",
-        "key": "9948014a9945a9c57d97e0b421fb1b16:ee4f6c89be91ea53a1bb00a7593d5fe3"
-      },
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://hdl4.hzzdkj.cn/live/09459915.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 19860,
     "title": "1. FSV Mainz 05 vs SC Freiburg",
     "slug": "1.-FSV-Mainz-05-vs-SC-Freiburg",
@@ -342,7 +102,7 @@
     "title": "Fenerbahçe vs Trabzonspor",
     "slug": "Fenerbahçe-vs-Trabzonspor",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -376,7 +136,7 @@
     "title": "Spain U17 vs Italy U17",
     "slug": "Spain-U17-vs-Italy-U17",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -406,8 +166,8 @@
       {
         "title": "D SPORTS - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-        "key": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+        "key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
       }
     ]
   },
@@ -430,7 +190,26 @@
       "startTimeUTC": "2026/12/13 16:15:00 +0000",
       "endTimeUTC": "2026/12/13 18:35:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mxtws4jbki/out/v1/cf08db31113c4586aa9801117d0e2cc4/cenc.mpd",
+        "key": "38db10cb93308d22eefc7b5939236469:7bf1361462245ec6d3d4bd670d660b9a"
+      },
+      {
+        "title": "LIGUE1+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd",
+        "key": "7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2"
+      },
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+      }
+    ]
   },
   {
     "id": 19868,
@@ -451,7 +230,26 @@
       "startTimeUTC": "2026/12/13 16:30:00 +0000",
       "endTimeUTC": "2026/12/13 18:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://live.uu6611.com/live/sd-1-4628313.m3u8?txSecret=d1ca57f9a50d4adecf1b3f6615c61974&txTime=6AAB2DDD",
+        "key": null
+      },
+      {
+        "title": "CRICFy HD",
+        "type": "hls",
+        "url": "https://edgestream6.pro/hls/eJmauBDCIf.m3u8?",
+        "key": null
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://www.rtmpcdn.com/live/377b7155-61f0-47d5-bc50-90c81c3377db.m3u8?",
+        "key": null
+      }
+    ]
   },
   {
     "id": 19869,
