@@ -270,7 +270,26 @@
       "startTimeUTC": "2026/12/13 16:30:00 +0000",
       "endTimeUTC": "2026/12/13 18:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l6rss6gmom/out/v1/229d0bbebb5e4f2fa5d68d0b3b4f52f0/cenc.mpd",
+        "key": "fcb04d60ee5384765819ebb2e070ffee:810f9117cf189a89343532b568c38350"
+      },
+      {
+        "title": "DAZN DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1dreuhbh4t/out/v1/89405b9592d2467b821c993049f7851e/cenc.mpd",
+        "key": "7946f402e6828c7731ef09b089035dda:c11af5729ed62fb4f393009a75e3d16c"
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://hdl4.hzzdkj.cn/live/95148614.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 19870,
