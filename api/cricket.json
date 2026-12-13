@@ -285,39 +285,5 @@
       "endTimeUTC": "2026/12/16 12:15:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 19900,
-    "title": "West Indies Women vs Pakistan Women",
-    "slug": "West-Indies-Women-vs-Pakistan-Women",
-    "cat": "Cricket",
-    "status": "ended",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "West Indies Women",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
-      "teamB": "Pakistan Women",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-      "startTimeIST": "2026-12-13 04:00:24 IST",
-      "endTimeIST": "2026-12-13 08:00:33 IST",
-      "startTimeUTC": "2026/12/12 22:30:24 +0000",
-      "endTimeUTC": "2026/12/13 02:30:33 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FANCODE 1 - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-        "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-      },
-      {
-        "title": "FANCODE 2 - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-      }
-    ]
   }
 ]
