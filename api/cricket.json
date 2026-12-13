@@ -53,12 +53,18 @@
         "title": "HOTSTAR HIN - IN",
         "type": "dash",
         "url": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?",
-        "key": null
+        "key": "effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc"
       },
       {
         "title": "HOTSTAR ENG - IN",
         "type": "dash",
         "url": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?",
+        "key": "14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1"
+      },
+      {
+        "title": "JIO HOTSTAR - IN",
+        "type": "hls",
+        "url": "https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8",
         "key": null
       },
       {
