@@ -1,33 +1,5 @@
 [
   {
-    "id": 19844,
-    "title": "PSV Eindhoven vs SC Telstar",
-    "slug": "PSV-Eindhoven-vs-SC-Telstar",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "PSV Eindhoven",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2952/image",
-      "teamB": "SC Telstar",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2972/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "startTimeIST": "2026-12-13 16:45:00 IST",
-      "endTimeIST": "2026-12-13 19:05:00 IST",
-      "startTimeUTC": "2026/12/13 11:15:00 +0000",
-      "endTimeUTC": "2026/12/13 13:35:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SportDigital Fussball",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-        "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-      }
-    ]
-  },
-  {
     "id": 19845,
     "title": "Lazio vs AS Roma",
     "slug": "Lazio-vs-AS-Roma",
