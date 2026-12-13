@@ -1,63 +1,5 @@
 [
   {
-    "id": 19845,
-    "title": "Lazio vs AS Roma",
-    "slug": "Lazio-vs-AS-Roma",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Lazio",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2699/image",
-      "teamB": "AS Roma",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2702/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "startTimeIST": "2026-12-13 17:00:00 IST",
-      "endTimeIST": "2026-12-13 19:20:00 IST",
-      "startTimeUTC": "2026/12/13 11:30:00 +0000",
-      "endTimeUTC": "2026/12/13 13:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ievaxrbsxp/out/v1/84bf5abded7244538c12ca5800fe8bbc/cenc.mpd",
-        "key": "401cb2709c38c4985c972ace96e40798:750cc3bc476cd5b9fccfa2a57e8d2733"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jd6rxbovky/out/v1/87f602e1fa8840f48f82e45419fde1a8/cenc.mpd",
-        "key": "02959d7b794aa6a7d21c8348308c7556:9bfe9cb6dc41b7c1d18807465d2a8baf"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
-        "key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
-      },
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-        "key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
-      },
-      {
-        "title": "DAZN ITALIA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zwajtzs12i/out/v1/1ce9e16d368d4bc7b78b4e5870a4479c/cenc.mpd",
-        "key": "8daf80ff3b4da449f742603726b74985:34c3341f9380af008c71e367babc8005"
-      },
-      {
-        "title": "SPORT 1 CZ - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      }
-    ]
-  },
-  {
     "id": 19846,
     "title": "Senegal U17 vs France U17",
     "slug": "Senegal-U17-vs-France-U17",
@@ -266,7 +208,7 @@
     "title": "FC Groningen vs Feyenoord",
     "slug": "FC-Groningen-vs-Feyenoord",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -287,7 +229,7 @@
     "title": "Willem II Tilburg vs ADO Den Haag",
     "slug": "Willem-II-Tilburg-vs-ADO-Den-Haag",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -322,7 +264,50 @@
       "startTimeUTC": "2026/12/13 14:00:00 +0000",
       "endTimeUTC": "2026/12/13 16:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cllekigzzn/out/v1/bd3b0c314fff4bb1ab4693358f3cd2d3/cenc.mpd",
+        "key": "294b5761cefc22d0c6312939e13d8278:52148f1042d238849f0a7813f1da8a7b"
+      },
+      {
+        "title": "NOW SPORTS PL",
+        "type": "hls",
+        "url": "https://eventcdn02-nowe.akamaized.net/hls/CH621/index.m3u8",
+        "key": null
+      },
+      {
+        "title": "NBC SPORTS - AQ",
+        "type": "dash",
+        "url": "https://live-oneapp-prd-news.akamaized.net/Content/CMAF_OL2-CTR-4s/Live/channel(universo-east)/master.mpd",
+        "key": "96b67fa09140329a89b7a1ead134eda3:c618d32c56cdc6cad8330eb98507ca3f"
+      },
+      {
+        "title": "USA NETWORK",
+        "type": "hls",
+        "url": "https://s3.us-east-1.amazonaws.com/emre.gundap/prime.m3u8",
+        "key": null
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live.uu6611.com/live/hd-en-1-4343350.m3u8?txSecret=f5d481500a97e0876e69e762c73e462e&txTime=69DA7203",
+        "key": null
+      },
+      {
+        "title": "TNT SPORTS HD",
+        "type": "hls",
+        "url": "https://xstm.250909.cc/live/SPORTSFLUX-PRD-10065-1/a01f4324d192/1033.m3u8",
+        "key": null
+      },
+      {
+        "title": "beiN ARABIC - AQ",
+        "type": "hls",
+        "url": "https://1syrialive.s3.us-east-2.amazonaws.com/bein1/master.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 19855,
@@ -427,7 +412,38 @@
       "startTimeUTC": "2026/12/13 14:00:00 +0000",
       "endTimeUTC": "2026/12/13 16:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "NOW SPORTS PL",
+        "type": "hls",
+        "url": "https://eventcdn02-nowe.akamaized.net/hls/CH621/index.m3u8",
+        "key": null
+      },
+      {
+        "title": "NBC UNIVERSO",
+        "type": "dash",
+        "url": "https://live-oneapp-prd-news.akamaized.net/Content/CMAF_OL2-CTR-4s/Live/channel(universo-east)/master.mpd",
+        "key": "96b67fa09140329a89b7a1ead134eda3:c618d32c56cdc6cad8330eb98507ca3f"
+      },
+      {
+        "title": "HUB PREMIER HD",
+        "type": "hls",
+        "url": "https://hls.iill.top/api/Hub-Premier-1/index.m3u8",
+        "key": null
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live.vivo200.com/live/hd-en-1-4343383.m3u8?txSecret=aa6babf037888b7fef84fa0fb71b16c3&txTime=69E95F9B",
+        "key": null
+      },
+      {
+        "title": "beiN ARABIC HD",
+        "type": "hls",
+        "url": "https://6syrialive.s3.us-east-2.amazonaws.com/bein2/master.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 19860,
