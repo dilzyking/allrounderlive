@@ -204,21 +204,15 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://live.uu6611.com/live/sd-1-4628313.m3u8?txSecret=d1ca57f9a50d4adecf1b3f6615c61974&txTime=6AAB2DDD",
-        "key": null
-      },
-      {
-        "title": "CRICFy HD",
-        "type": "hls",
-        "url": "https://edgestream6.pro/hls/eJmauBDCIf.m3u8?",
-        "key": null
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/05jdglmcqf/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
+        "key": "6c8a1e5cbc1751ed3b1993224b091873:539079ab24dce3c343f8ca995682ba15"
       },
       {
         "title": "HD SERVER",
         "type": "hls",
-        "url": "https://www.rtmpcdn.com/live/377b7155-61f0-47d5-bc50-90c81c3377db.m3u8?",
+        "url": "https://hdl4.hzzdkj.cn/live/82872931.m3u8",
         "key": null
       }
     ]
@@ -282,7 +276,38 @@
       "startTimeUTC": "2026/12/13 17:00:00 +0000",
       "endTimeUTC": "2026/12/13 19:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i4zesbscc5/out/v1/9ae7e05539e74feda496e2f05c2da8a6/cenc.mpd",
+        "key": "ba3640e9bea193fad02e98a41f1abb96:647e74d7ff27dd32cbdd7137fab909cd"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/omzvjrbzbg/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
+        "key": "a47e15f81d070b9c732a9c6135da3905:4c517d832f086e5308a752d6fd775fa2"
+      },
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      },
+      {
+        "title": "DAZN ITALIA - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3m7lkgyliu/out/v1/53a20d6275324d869e8668433e57dbe8/cenc.mpd",
+        "key": "eac82d108a3a79ff615ea0347b86ee49:9358088f1dba5ee46ec7d17ee3730bf5"
+      },
+      {
+        "title": "SPORT1 CZ - AQ",
+        "type": "dash",
+        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      }
+    ]
   },
   {
     "id": 19871,
