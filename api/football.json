@@ -1,54 +1,5 @@
 [
   {
-    "id": 19861,
-    "title": "Deportivo de A Coruña vs Athletic Club",
-    "slug": "Deportivo-de-A-Coruña-vs-Athletic-Club",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Deportivo de A Coruña",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2832/image",
-      "teamB": "Athletic Club",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2825/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "startTimeIST": "2026-12-13 20:45:00 IST",
-      "endTimeIST": "2026-12-13 23:05:00 IST",
-      "startTimeUTC": "2026/12/13 15:15:00 +0000",
-      "endTimeUTC": "2026/12/13 17:35:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
-    "id": 19862,
-    "title": "Granada vs Girona FC",
-    "slug": "Granada-vs-Girona-FC",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Granada",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/33779/image",
-      "teamB": "Girona FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/24264/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "startTimeIST": "2026-12-13 20:45:00 IST",
-      "endTimeIST": "2026-12-13 23:05:00 IST",
-      "startTimeUTC": "2026/12/13 15:15:00 +0000",
-      "endTimeUTC": "2026/12/13 17:35:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "dash",
-        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-      }
-    ]
-  },
-  {
     "id": 19863,
     "title": "AZ Alkmaar vs NEC Nijmegen",
     "slug": "AZ-Alkmaar-vs-NEC-Nijmegen",
@@ -385,6 +336,12 @@
       "endTimeUTC": "2026/12/13 19:50:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hngfvu9st4/out/v1/c56c2e5aba5e4c0daa29880da8c57063/cenc.mpd",
+        "key": "df0280f95b2a9b3437c4348b26003a86:fb6dbb16c3f8c3944bea69183c53cbbb"
+      },
       {
         "title": "PREMIER SPORTS - AQ",
         "type": "dash",
