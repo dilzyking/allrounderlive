@@ -262,7 +262,7 @@
     "title": "Parma vs Fiorentina",
     "slug": "Parma-vs-Fiorentina",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -370,7 +370,26 @@
       "startTimeUTC": "2026/12/13 17:30:00 +0000",
       "endTimeUTC": "2026/12/13 19:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fdb3pubmek/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+        "key": "7e9239c1982d984a002df3ed049d0756:1b8a17598129a3618535c8fb05f103fe"
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live.vivo200.com/live/hd-en-1-4358445.m3u8?txSecret=8d99be58d5b3b9b9186cf1677d1086ef&txTime=69E95069",
+        "key": null
+      },
+      {
+        "title": "LaLiga TV HD",
+        "type": "hls",
+        "url": "https://edge2caster.pro/hls/b0h5fNwDKH.m3u8?",
+        "key": null
+      }
+    ]
   },
   {
     "id": 19883,
