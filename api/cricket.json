@@ -4,7 +4,7 @@
     "title": "Women's U19 Asia Cup",
     "slug": "women-u19-asia-cup",
     "cat": "Cricket",
-    "status": "live",
+    "status": "upcoming",
     "event": {
       "name": "Cricket",
       "category": "Cricket",
@@ -13,17 +13,17 @@
       "teamB": "Asia Cup",
       "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-      "startTimeIST": "2026-12-14 10:30:45 IST",
+      "startTimeIST": "2026-12-14 14:30:23 IST",
       "endTimeIST": "2026-12-14 18:30:49 IST",
-      "startTimeUTC": "2026/12/14 05:00:45 +0000",
+      "startTimeUTC": "2026/12/14 09:00:23 +0000",
       "endTimeUTC": "2026/12/14 13:00:49 +0000"
     },
     "dashStreams": [
       {
         "title": "WILLOW - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bzajfrfrqp/out/v1/e67f9a6f987441a69551089ef7481e7c/cenc.mpd",
-        "key": "f1f656241daf94e6535469aebe1ab72d:1061ff7a77af855579694c198817da45"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k1xaein7ce/out/v1/0637e31a55074dc3bb585913925d6f91/cenc.mpd",
+        "key": "7adfc46274647c124f2e6be4f25c200a:b7811cdef969d99998f9fa7e31d026bc"
       },
       {
         "title": "STARZPLAY - AQ",
@@ -34,13 +34,13 @@
       {
         "title": "WILLOW- ALT",
         "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bzajfrfrqp/out/v1/e67f9a6f987441a69551089ef7481e7c/cenc.mpd",
-        "key": "f1f656241daf94e6535469aebe1ab72d:1061ff7a77af855579694c198817da45"
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/k1xaein7ce/out/v1/0637e31a55074dc3bb585913925d6f91/cenc.mpd",
+        "key": "7adfc46274647c124f2e6be4f25c200a:b7811cdef969d99998f9fa7e31d026bc"
       },
       {
         "title": "SonyLiv",
         "type": "hls",
-        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120304/criclive1412/ENG/master.m3u8",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/criclive1412/ENG/master.m3u8",
         "key": null
       },
       {
