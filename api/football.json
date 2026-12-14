@@ -1,39 +1,5 @@
 [
   {
-    "id": 19901,
-    "title": "Gaziantep FK vs Beşiktaş JK",
-    "slug": "Gaziantep-FK-vs-Beşiktaş-JK",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Gaziantep FK",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/5138/image",
-      "teamB": "Beşiktaş JK",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3050/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "startTimeIST": "2026-12-14 22:30:00 IST",
-      "endTimeIST": "2026-12-15 00:50:00 IST",
-      "startTimeUTC": "2026/12/14 17:00:00 +0000",
-      "endTimeUTC": "2026/12/14 19:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-      },
-      {
-        "title": "beIN SPANISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-      }
-    ]
-  },
-  {
     "id": 19902,
     "title": "Atalanta vs Genoa",
     "slug": "Atalanta-vs-Genoa",
@@ -413,5 +379,39 @@
       "endTimeUTC": "2026/12/16 18:20:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 19901,
+    "title": "Gaziantep FK vs Beşiktaş JK",
+    "slug": "Gaziantep-FK-vs-Beşiktaş-JK",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Gaziantep FK",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/5138/image",
+      "teamB": "Beşiktaş JK",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3050/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+      "startTimeIST": "2026-12-14 22:30:00 IST",
+      "endTimeIST": "2026-12-15 00:50:00 IST",
+      "startTimeUTC": "2026/12/14 17:00:00 +0000",
+      "endTimeUTC": "2026/12/14 19:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+      },
+      {
+        "title": "beIN SPANISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+      }
+    ]
   }
 ]
