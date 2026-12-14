@@ -1,75 +1,5 @@
 [
   {
-    "id": 19904,
-    "title": "Juventus vs Monza",
-    "slug": "Juventus-vs-Monza",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Juventus",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2687/image",
-      "teamB": "Monza",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2729/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "startTimeIST": "2026-12-15 01:15:00 IST",
-      "endTimeIST": "2026-12-15 03:35:00 IST",
-      "startTimeUTC": "2026/12/14 19:45:00 +0000",
-      "endTimeUTC": "2026/12/14 22:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lzmwl0yjod/out/v1/91527db270a04d9ab79daf45d184557f/cenc.mpd",
-        "key": "828052c2ef7402be2b045dcec9517cc2:52a25c68d100d59160045519b51ae9d9"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pamv9ewky3/out/v1/79b0e625e0c843cab449f143e125a53a/cenc.mpd",
-        "key": "6186b00335d1dc747ff49251ffe68e6d:5c6850c33641ac4912152cd3708738d5"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gueetkenta/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
-        "key": "8b384a4f065b3c327741a1be77ae8717:00f647de9243711164e08387dc20b0fd"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      },
-      {
-        "title": "DAZN ITALIA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xfykd4i8ls/out/v1/1e6c66cb17b24af89c7543166ae9ba0a/cenc.mpd",
-        "key": "63fe93781b3f9e8b9ee2436f27d15fb1:ae7d359596a518a5c65c783dc4f6bcfc"
-      },
-      {
-        "title": "SPORT 1 CZ - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      },
-      {
-        "title": "CBS SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-      },
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://hdl4.hzzdkj.cn/live/97291238.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 19905,
     "title": "Espanyol vs Celta Vigo",
     "slug": "Espanyol-vs-Celta-Vigo",
@@ -448,6 +378,76 @@
         "type": "dash",
         "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
         "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+      }
+    ]
+  },
+  {
+    "id": 19904,
+    "title": "Juventus vs Monza",
+    "slug": "Juventus-vs-Monza",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Juventus",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2687/image",
+      "teamB": "Monza",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2729/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "startTimeIST": "2026-12-15 01:15:00 IST",
+      "endTimeIST": "2026-12-15 03:35:00 IST",
+      "startTimeUTC": "2026/12/14 19:45:00 +0000",
+      "endTimeUTC": "2026/12/14 22:05:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lzmwl0yjod/out/v1/91527db270a04d9ab79daf45d184557f/cenc.mpd",
+        "key": "828052c2ef7402be2b045dcec9517cc2:52a25c68d100d59160045519b51ae9d9"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pamv9ewky3/out/v1/79b0e625e0c843cab449f143e125a53a/cenc.mpd",
+        "key": "6186b00335d1dc747ff49251ffe68e6d:5c6850c33641ac4912152cd3708738d5"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gueetkenta/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+        "key": "8b384a4f065b3c327741a1be77ae8717:00f647de9243711164e08387dc20b0fd"
+      },
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      },
+      {
+        "title": "DAZN ITALIA - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xfykd4i8ls/out/v1/1e6c66cb17b24af89c7543166ae9ba0a/cenc.mpd",
+        "key": "63fe93781b3f9e8b9ee2436f27d15fb1:ae7d359596a518a5c65c783dc4f6bcfc"
+      },
+      {
+        "title": "SPORT 1 CZ - AQ",
+        "type": "dash",
+        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      },
+      {
+        "title": "CBS SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+      },
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://hdl4.hzzdkj.cn/live/97291238.m3u8",
+        "key": null
       }
     ]
   }
