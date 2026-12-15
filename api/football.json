@@ -1,10 +1,31 @@
 [
   {
+    "id": 19917,
+    "title": "Paris Saint-Germain vs Mamelodi Sundowns",
+    "slug": "Paris-Saint-Germain-vs-Mamelodi-Sundowns",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Paris Saint-Germain",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/1644/image",
+      "teamB": "Mamelodi Sundowns",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/7665/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",
+      "startTimeIST": "2026-12-16 21:30:00 IST",
+      "endTimeIST": "2026-12-16 23:50:00 IST",
+      "startTimeUTC": "2026/12/16 16:00:00 +0000",
+      "endTimeUTC": "2026/12/16 18:20:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
     "id": 19912,
     "title": "Antequera vs Villarreal",
     "slug": "Antequera-vs-Villarreal",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -38,7 +59,7 @@
     "title": "Bologna vs Palermo",
     "slug": "Bologna-vs-Palermo",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -90,7 +111,7 @@
     "title": "FC Cartagena vs Sevilla",
     "slug": "FC-Cartagena-vs-Sevilla",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -124,7 +145,7 @@
     "title": "Manchester City vs Bradford City",
     "slug": "Manchester-City-vs-Bradford-City",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -188,7 +209,7 @@
     "title": "Real Zaragoza vs FC Barcelona",
     "slug": "Real-Zaragoza-vs-FC-Barcelona",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -234,26 +255,5 @@
         "key": null
       }
     ]
-  },
-  {
-    "id": 19917,
-    "title": "Paris Saint-Germain vs Mamelodi Sundowns",
-    "slug": "Paris-Saint-Germain-vs-Mamelodi-Sundowns",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Paris Saint-Germain",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1644/image",
-      "teamB": "Mamelodi Sundowns",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/7665/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",
-      "startTimeIST": "2026-12-16 21:30:00 IST",
-      "endTimeIST": "2026-12-16 23:50:00 IST",
-      "startTimeUTC": "2026/12/16 16:00:00 +0000",
-      "endTimeUTC": "2026/12/16 18:20:00 +0000"
-    },
-    "dashStreams": []
   }
 ]
