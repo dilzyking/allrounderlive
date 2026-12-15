@@ -1,33 +1,5 @@
 [
   {
-    "id": 19909,
-    "title": "Al-Ahli vs Al-Ettifaq",
-    "slug": "Al-Ahli-vs-Al-Ettifaq",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Al-Ahli",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-      "teamB": "Al-Ettifaq",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/34318/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTimeIST": "2026-12-15 23:00:00 IST",
-      "endTimeIST": "2026-12-16 01:20:00 IST",
-      "startTimeUTC": "2026/12/15 17:30:00 +0000",
-      "endTimeUTC": "2026/12/15 19:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1n3jgxlyk1/out/v1/7ce83b190c1c48969034e6da54967c04/cenc.mpd",
-        "key": "6bf4ffc0b04bec7fdc5a1ff3ecbdc0f3:226d91d0f5d57be6912494394b7abc01"
-      }
-    ]
-  },
-  {
     "id": 19910,
     "title": "CE Europa vs Málaga CF",
     "slug": "CE-Europa-vs-Málaga-CF",
