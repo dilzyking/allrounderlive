@@ -18,7 +18,26 @@
       "startTimeUTC": "2026/12/15 03:00:58 +0000",
       "endTimeUTC": "2026/12/15 07:00:03 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PRIME VIDEO - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kpe3zqgw7e/out/v1/ee3513bea2ef4baabf6053107d424038/cenc.mpd",
+        "key": "7335282ea3c0e0343582e1565184210f:27b657d143441f001d82454eab759708"
+      },
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+        "key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+      },
+      {
+        "title": "SonyLiv",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/criclive1112/ENG/master.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 19896,
