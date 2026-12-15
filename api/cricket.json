@@ -1,45 +1,5 @@
 [
   {
-    "id": 19895,
-    "title": "New Zealand Women vs Bangladesh Women",
-    "slug": "New-Zealand-Women-vs-Bangladesh-Women",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "New Zealand Women",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
-      "teamB": "Bangladesh Women",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-      "startTimeIST": "2026-12-15 08:30:58 IST",
-      "endTimeIST": "2026-12-15 12:30:03 IST",
-      "startTimeUTC": "2026/12/15 03:00:58 +0000",
-      "endTimeUTC": "2026/12/15 07:00:03 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PRIME VIDEO - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k5z6mbr0iw/out/v1/f5089ec2922a40ebb3fe1fbdaf9c2799/cenc.mpd",
-        "key": "b567a6934c88fa5420401edfa6a9d6af:5d7eff206e4b4d0dc5568659edf5e7a8"
-      },
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-      },
-      {
-        "title": "SonyLiv",
-        "type": "hls",
-        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/criclive1512/ENG/master.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 19896,
     "title": "Sri Lanka Women vs Australia Women",
     "slug": "Sri-Lanka-Women-vs-Australia-Women",
@@ -410,6 +370,46 @@
         "title": "PTV SPORTS HD",
         "type": "hls",
         "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 19895,
+    "title": "New Zealand Women vs Bangladesh Women",
+    "slug": "New-Zealand-Women-vs-Bangladesh-Women",
+    "cat": "Cricket",
+    "status": "ended",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "New Zealand Women",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
+      "teamB": "Bangladesh Women",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+      "startTimeIST": "2026-12-15 08:30:58 IST",
+      "endTimeIST": "2026-12-15 12:30:03 IST",
+      "startTimeUTC": "2026/12/15 03:00:58 +0000",
+      "endTimeUTC": "2026/12/15 07:00:03 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "PRIME VIDEO - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k5z6mbr0iw/out/v1/f5089ec2922a40ebb3fe1fbdaf9c2799/cenc.mpd",
+        "key": "b567a6934c88fa5420401edfa6a9d6af:5d7eff206e4b4d0dc5568659edf5e7a8"
+      },
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+      },
+      {
+        "title": "SonyLiv",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/criclive1512/ENG/master.m3u8",
         "key": null
       }
     ]
