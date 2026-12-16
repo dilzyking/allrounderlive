@@ -84,6 +84,12 @@
         "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
       },
       {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+        "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+      },
+      {
         "title": "DAZN DE - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p5rnundgr3/out/v1/fb07cc593c2345dcabbbd72fa248075d/cenc.mpd",
@@ -248,6 +254,12 @@
         "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
       },
       {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+      },
+      {
         "title": "NOVA SPORTS - AQ",
         "type": "dash",
         "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
@@ -366,10 +378,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/szyotqx1eh/out/v1/84ed01b3fce44e8d9b4612df7f6a3c88/cenc.mpd",
+        "key": "7ebc25040be2789dfff325e514fc647f:240653a489b2e657b0bd2bc08b4bb31c"
       }
     ]
   },
@@ -394,10 +406,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/x34fbacgg4/out/v1/146c00deaf9145118dfe7c26a04c9702/cenc.mpd",
+        "key": "90acf8f07702502a204cefd11a4fcbb9:121035c6779feea7cc2bffae67677eee"
       }
     ]
   },
