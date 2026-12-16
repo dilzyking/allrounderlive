@@ -110,6 +110,12 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/frrwv8zzai/out/v1/7bb3f873643a453aa87f2e232a48949d/cenc-sd.mpd",
+        "key": "a45f4cc1c445941401f6b6700739a378:9f6b4344f18cc9c9f3cdc5eddbf98706"
+      },
+      {
         "title": "PARAMOUNT+ - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeao2myqv9/out/v1/1d8af3b0c51c4ad5a31a1103d83b1115/cenc.mpd",
@@ -132,6 +138,12 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
         "key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
+      },
+      {
+        "title": "SPORTSCAST - AQ",
+        "type": "hls",
+        "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9e4f61cf-9e38-415d-baf4-efc2bb03d386/master.m3u8",
+        "key": null
       }
     ]
   },
@@ -160,6 +172,12 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
         "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+      },
+      {
+        "title": "DAZN DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p5rnundgr3/out/v1/fb07cc593c2345dcabbbd72fa248075d/cenc.mpd",
+        "key": "548b082b4354418081fe643c93e26900:f74142558bac24093158229aeeea86b4"
       }
     ]
   },
@@ -302,6 +320,12 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/niindptdai/out/v1/1b75b89639d94b01ad1bfdbe4c7e8676/cenc.mpd",
+        "key": "c3dc2a70abe1eadd9464a599a7588e4b:fd8049249d552ba9f92a5d512313de80"
+      },
+      {
         "title": "PARAMOUNT+ - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bgjzbauvth/out/v1/808c000b9fc94d62aec1603685c0e172/cenc.mpd",
@@ -314,16 +338,16 @@
         "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
       },
       {
-        "title": "CBS SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-      },
-      {
         "title": "NOVA SPORTS - AQ",
         "type": "dash",
         "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
         "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      },
+      {
+        "title": "SPORTSCAST - AQ",
+        "type": "hls",
+        "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1ee56778-e8b1-4ee4-ad5d-96323b4cb45a/master.m3u8",
+        "key": null
       }
     ]
   },
@@ -378,7 +402,7 @@
       {
         "title": "CRICFy LIVE",
         "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?",
         "key": null
       }
     ]
@@ -490,7 +514,7 @@
       {
         "title": "CRICFy LIVE",
         "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?",
         "key": null
       }
     ]
@@ -544,6 +568,24 @@
     },
     "dashStreams": [
       {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wfc0l9dv2j/out/v1/a6ac0ce2018b4ad1a43179e24096dcdc/cenc.mpd",
+        "key": "8d7ac7110b028deba800a088920e9e06:152e8b98bc048288687e60cc084af914"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+        "key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
+      },
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/psglmrqhrv/out/v1/8d4c0885ce1e4e8c8f85c11378b433f7/cenc.mpd",
+        "key": "6e91d0724480ee297cee96e7fbf25c16:192e126087523d084a339eb513bf57d4"
+      },
+      {
         "title": "PREMIER SPORTS - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
@@ -589,6 +631,12 @@
       "endTimeUTC": "2026/12/16 22:20:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3sybiev5rk/out/v1/2bb042bcfa6e453497c5c006b064c600/cenc.mpd",
+        "key": "350d3a07d75dd9ed592dbeb2a7129d5b:e6eef009991077d984cf6556080c4fe5"
+      },
       {
         "title": "HD SERVER",
         "type": "hls",
