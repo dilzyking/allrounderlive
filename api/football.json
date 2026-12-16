@@ -4,7 +4,7 @@
     "title": "Arosa SC vs Atlético Madrid",
     "slug": "Arosa-SC-vs-Atlético-Madrid",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -44,7 +44,7 @@
     "title": "AS Roma vs Real Madrid",
     "slug": "AS-Roma-vs-Real-Madrid",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -72,7 +72,7 @@
     "title": "FC Bayern München vs Fútbol Club Barcelona",
     "slug": "FC-Bayern-München-vs-Fútbol-Club-Barcelona",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -106,7 +106,7 @@
     "title": "HB Køge vs Benfica",
     "slug": "HB-Køge-vs-Benfica",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -134,7 +134,7 @@
     "title": "Inter vs Arsenal",
     "slug": "Inter-vs-Arsenal",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -162,7 +162,7 @@
     "title": "Liverpool FC vs Bournemouth",
     "slug": "Liverpool-FC-vs-Bournemouth",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -220,7 +220,7 @@
     "title": "Manchester City vs FK Austria Wien",
     "slug": "Manchester-City-vs-FK-Austria-Wien",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -248,7 +248,7 @@
     "title": "Mirandés vs Deportivo de A Coruña",
     "slug": "Mirandés-vs-Deportivo-de-A-Coruña",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -276,7 +276,7 @@
     "title": "OL Lyonnes vs BK Häcken FF",
     "slug": "OL-Lyonnes-vs-BK-Häcken-FF",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -304,7 +304,7 @@
     "title": "Oud-Heverlee Leuven vs Chelsea FC",
     "slug": "Oud-Heverlee-Leuven-vs-Chelsea-FC",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -332,7 +332,7 @@
     "title": "Paris Saint-Germain vs Juventus",
     "slug": "Paris-Saint-Germain-vs-Juventus",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -360,7 +360,7 @@
     "title": "Rayo Majadahonda vs Osasuna",
     "slug": "Rayo-Majadahonda-vs-Osasuna",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -388,7 +388,7 @@
     "title": "Servette FC Chênois Féminin vs Paris FC",
     "slug": "Servette-FC-Chênois-Féminin-vs-Paris-FC",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -416,7 +416,7 @@
     "title": "SSC Napoli vs Fiorentina",
     "slug": "SSC-Napoli-vs-Fiorentina",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -480,7 +480,7 @@
     "title": "UE Sant Andreu vs Valencia",
     "slug": "UE-Sant-Andreu-vs-Valencia",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -505,64 +505,6 @@
         "title": "HD SERVER",
         "type": "hls",
         "url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8?",
-        "key": null
-      }
-    ]
-  },
-  {
-    "id": 3100,
-    "title": "Crystal Palace vs Sunderland",
-    "slug": "Crystal-Palace-vs-Sunderland",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Crystal Palace",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/7/image",
-      "teamB": "Sunderland",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
-      "startTimeIST": "2026-12-17 01:00:00 IST",
-      "endTimeIST": "2026-12-17 03:20:00 IST",
-      "startTimeUTC": "2026/12/16 19:30:00 +0000",
-      "endTimeUTC": "2026/12/16 21:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/frrwv8zzai/out/v1/7bb3f873643a453aa87f2e232a48949d/cenc-sd.mpd",
-        "key": "a45f4cc1c445941401f6b6700739a378:9f6b4344f18cc9c9f3cdc5eddbf98706"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeao2myqv9/out/v1/1d8af3b0c51c4ad5a31a1103d83b1115/cenc.mpd",
-        "key": "e86f6163bf1362b33411fa5c8fa18a76:ba33ce0d5b3162e780c299167c977fd5"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-      },
-      {
-        "title": "CBS SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-      },
-      {
-        "title": "SKY SPORT MIX - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-        "key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
-      },
-      {
-        "title": "SPORTSCAST - AQ",
-        "type": "hls",
-        "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9e4f61cf-9e38-415d-baf4-efc2bb03d386/master.m3u8",
         "key": null
       }
     ]
