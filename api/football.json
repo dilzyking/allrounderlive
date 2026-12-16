@@ -212,6 +212,12 @@
     },
     "dashStreams": [
       {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6voklgzpgl/out/v1/2942e8ebeeb547e594a23cc2e2104469/cenc.mpd",
+        "key": "2d6d604c9981d1e6c711bdbe45e1d1cf:1e19ece91678d4afde49d7d9a1f501a2"
+      },
+      {
         "title": "ESPN DEPORTES - AQ",
         "type": "dash",
         "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
@@ -240,10 +246,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5zlreiia9g/out/v1/f05bf4caca1b4e00965a224a6c8a4061/cenc.mpd",
+        "key": "e52bd909ad75ba51852d7a76a5594353:50293d4c8b339c831202c5b9b01e84e6"
       }
     ]
   },
@@ -268,10 +274,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a8foawrzue/out/v1/caaeca5423a44b73bf98d454bd96d287/cenc.mpd",
+        "key": "b5cda5c2a4a34d16d094a9050a416c3f:07996e339d5260ec633f43c6ecfb91fd"
       }
     ]
   },
@@ -295,6 +301,12 @@
       "endTimeUTC": "2026/12/16 22:20:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bgjzbauvth/out/v1/808c000b9fc94d62aec1603685c0e172/cenc.mpd",
+        "key": "78070cf742f3c5c702452a6b9058ac20:302eb3c7c5ef445a1e3945c4bbfa956d"
+      },
       {
         "title": "beIN ENGLISH - AQ",
         "type": "dash",
@@ -336,10 +348,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ux2rlyxehh/out/v1/c4863ad874af46e7be196d43be16024b/cenc.mpd",
+        "key": "1cc93b4446ba164cfe4626990e6e116d:64c82aee5b138b6332ecb5431d28c793"
       }
     ]
   },
@@ -392,10 +404,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cu41sde26i/out/v1/aed4f232ad7749878a30d3d7740508f4/cenc.mpd",
+        "key": "6ceaae08b08da05b2d01f051a043d69d:4298f95630af3f8c287c8c09af24668e"
       }
     ]
   },
