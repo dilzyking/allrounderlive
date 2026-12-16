@@ -98,52 +98,6 @@
     ]
   },
   {
-    "id": 19898,
-    "title": "Sydney Thunder vs Adelaide Strikers",
-    "slug": "Sydney-Thunder-vs-Adelaide-Strikers",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Sydney Thunder",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-      "teamB": "Adelaide Strikers",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-      "startTimeIST": "2026-12-16 13:45:00 IST",
-      "endTimeIST": "2026-12-16 17:45:00 IST",
-      "startTimeUTC": "2026/12/16 08:15:00 +0000",
-      "endTimeUTC": "2026/12/16 12:15:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "WILLOW - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cr3dslzwft/out/v1/f82f91d32acc42e98bdfc1a92dde36ca/cenc.mpd",
-        "key": "8c114d6641c688fdab83fe7f9b68f38e:62e4e761a1ecb5cc365776e3a173ad97"
-      },
-      {
-        "title": "WILLOW - ALT",
-        "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/cr3dslzwft/out/v1/f82f91d32acc42e98bdfc1a92dde36ca/cenc.mpd",
-        "key": "8c114d6641c688fdab83fe7f9b68f38e:62e4e761a1ecb5cc365776e3a173ad97"
-      },
-      {
-        "title": "TEN SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 19842,
     "title": "India vs Sri Lanka",
     "slug": "India-vs-Sri-Lanka",
