@@ -1,51 +1,5 @@
 [
   {
-    "id": 19924,
-    "title": "Al-Fayha vs Al-Nassr",
-    "slug": "Al-Fayha-vs-Al-Nassr",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Al-Fayha",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/168094/image",
-      "teamB": "Al-Nassr",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTimeIST": "2026-12-16 21:30:00 IST",
-      "endTimeIST": "2026-12-16 23:50:00 IST",
-      "startTimeUTC": "2026/12/16 16:00:00 +0000",
-      "endTimeUTC": "2026/12/16 18:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/krutqlgdkg/out/v1/23e45d438edf4c71a591a10c13227cb4/cenc.mpd",
-        "key": "a2d7501fc88a6575009dca5908730cf5:d59c3b13ef502c24b8621a5fa0f72fb5"
-      },
-      {
-        "title": "FOX SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-        "key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
-      },
-      {
-        "title": "FOX DEPORTES - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-        "key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
-      },
-      {
-        "title": "SportDigital Fussball",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-        "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-      }
-    ]
-  },
-  {
     "id": 19917,
     "title": "Paris Saint-Germain vs Mamelodi Sundowns",
     "slug": "Paris-Saint-Germain-vs-Mamelodi-Sundowns",
