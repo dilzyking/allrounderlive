@@ -84,9 +84,15 @@
         "key": "1557ef3b63bb4421711ece0549bc8d3d:c5a1780df7b3d726a7eb8f73cf8661d2"
       },
       {
-        "title": "TAPMAD - AQ",
+        "title": "TEN SPORTS HD",
         "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "PTV SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
         "key": null
       }
     ]
