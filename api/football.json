@@ -1,33 +1,5 @@
 [
   {
-    "id": 3129,
-    "title": "Al-Riyadh vs Al-Ittihad",
-    "slug": "Al-Riyadh-vs-Al-Ittihad",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Al-Riyadh",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/168088/image",
-      "teamB": "Al-Ittihad",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/34315/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTimeIST": "2026-12-17 20:15:00 IST",
-      "endTimeIST": "2026-12-17 22:35:00 IST",
-      "startTimeUTC": "2026/12/17 14:45:00 +0000",
-      "endTimeUTC": "2026/12/17 17:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 3130,
     "title": "Al-Hilal vs Abha",
     "slug": "Al-Hilal-vs-Abha",
@@ -549,5 +521,33 @@
       "endTimeUTC": "2026/12/17 22:20:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 3129,
+    "title": "Al-Riyadh vs Al-Ittihad",
+    "slug": "Al-Riyadh-vs-Al-Ittihad",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Al-Riyadh",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/168088/image",
+      "teamB": "Al-Ittihad",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/34315/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "startTimeIST": "2026-12-17 20:15:00 IST",
+      "endTimeIST": "2026-12-17 22:35:00 IST",
+      "startTimeUTC": "2026/12/17 14:45:00 +0000",
+      "endTimeUTC": "2026/12/17 17:05:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?",
+        "key": null
+      }
+    ]
   }
 ]
