@@ -84,6 +84,46 @@
     },
     "dashStreams": [
       {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd",
+        "key": "7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69"
+      },
+      {
+        "title": "WILLOW - ALT",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd",
+        "key": "7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69"
+      },
+      {
+        "title": "SKY CRICKET - AQ",
+        "type": "hls",
+        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 3154,
+    "title": "Hobart Hurricanes vs Brisbane Heat",
+    "slug": "Hobart-Hurricanes-vs-Brisbane-Heat",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Hobart Hurricanes",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+      "teamB": "Brisbane Heat",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTimeIST": "2026-12-17 13:45:00 IST",
+      "endTimeIST": "2026-12-17 17:45:00 IST",
+      "startTimeUTC": "2026/12/17 08:15:00 +0000",
+      "endTimeUTC": "2026/12/17 12:15:00 +0000"
+    },
+    "dashStreams": [
+      {
         "title": "CRICFy LIVE",
         "type": "hls",
         "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
@@ -302,6 +342,27 @@
         "key": null
       }
     ]
+  },
+  {
+    "id": 3155,
+    "title": "Melbourne Stars vs Adelaide Strikers",
+    "slug": "Melbourne-Stars-vs-Adelaide-Strikers",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Melbourne Stars",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187762/image",
+      "teamB": "Adelaide Strikers",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTimeIST": "2026-12-18 13:45:00 IST",
+      "endTimeIST": "2026-12-18 17:45:00 IST",
+      "startTimeUTC": "2026/12/18 08:15:00 +0000",
+      "endTimeUTC": "2026/12/18 12:15:00 +0000"
+    },
+    "dashStreams": []
   },
   {
     "id": 3125,
