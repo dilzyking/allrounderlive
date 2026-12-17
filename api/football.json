@@ -76,6 +76,12 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qnz2o4albl/out/v1/eb45dee6d41f4c2ab52158869cf5ff31/cenc.mpd",
+        "key": "8c8fccdf67c262069fad7e145c74a246:1a1a3334b741c0ff3dfc851accadabe8"
+      },
+      {
         "title": "PARAMOUNT+ - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xqu752nomk/out/v1/b39b765edaaa4d4d99e7dcb9eeff32f6/cenc.mpd",
@@ -86,6 +92,12 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
         "key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+      },
+      {
+        "title": "SonyLiv",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120303/footlive1712/ENG/master.m3u8",
+        "key": null
       }
     ]
   },
@@ -138,6 +150,12 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5kotqgcl5b/out/v1/a2cc03b0bc9a4fb0ab5c0bd80be94c55/cenc.mpd",
+        "key": "c94bb8eab5bcbeb1d4e5f65cb9685b30:0ab0a0f21928a4033a2f6c686f4f7982"
+      },
+      {
         "title": "PARAMOUNT+ - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n4u0t9rkq3/out/v1/cfe9d99cde9b4ae19eb6185ead2ef681/cenc.mpd",
@@ -148,6 +166,12 @@
         "type": "dash",
         "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
         "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      },
+      {
+        "title": "SonyLiv",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037140/footlive1712/ENG/master.m3u8",
+        "key": null
       }
     ]
   },
@@ -346,10 +370,22 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a2wqyo1p5x/out/v1/aea81ea32bbd41f4b012be6ef18d514f/cenc.mpd",
+        "key": "9dd542d314ced0759bff3620fefa94b7:fef6a526228cde460bc1a0855254ba3e"
+      },
+      {
         "title": "PARAMOUNT+ - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kgeeqt1tfn/out/v1/5a46a6655d104813900a3ceb0e7b2db8/cenc.mpd",
         "key": "e5e737ff16cd235833d1ff421d8f6c11:7064f25b8add2468358ef1f28c1ab4b7"
+      },
+      {
+        "title": "SonyLiv",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037139/footlive1712/ENG/master.m3u8",
+        "key": null
       }
     ]
   },
@@ -402,10 +438,22 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nzjnhmy5bt/out/v1/ce228924eb1b40d7a021e0f6bcf34511/cenc.mpd",
+        "key": "2f301b0d57675015616bead67eece179:10af406468c8cae871c113cc09ede1d4"
+      },
+      {
         "title": "PARAMOUNT+ - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y3gqoz2lmx/out/v1/d0697904f0674514be7f68a0c3c948f4/cenc.mpd",
         "key": "99fcf2f230b27383e341ed823f1f48f3:48e174bb0d07e490393caf80c292aec3"
+      },
+      {
+        "title": "SonyLiv",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2018458/footlive1712/ENG/master.m3u8",
+        "key": null
       }
     ]
   },
