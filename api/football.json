@@ -172,10 +172,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mwbksveqz4/out/v1/90528f65a7a74b7cbac588636b981a1a/cenc.mpd",
+        "key": "6b71720850f00c244119f4f93288d270:d2d70dd5cc421a3b858e8fffdd80edfb"
       }
     ]
   },
@@ -488,10 +488,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hqlyhqimyo/out/v1/ea8db9aabaf6440e88fc46d3dab63689/cenc.mpd",
+        "key": "a63fc4185168d63b5e133e4cf7263405:f56cc85fa302cf206a18077aa025835d"
       }
     ]
   },
@@ -638,6 +638,18 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
         "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+      },
+      {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+      },
+      {
+        "title": "DAZN DE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gea9bdvff1/out/v1/270030ca5b2747078e0dcd8431b59a3f/cenc.mpd",
+        "key": "0a3a53852489855cd4acae2728800d53:898d45eb47775998e5beff59196885ee"
       },
       {
         "title": "ESPN DEPORTES - AQ",
