@@ -157,12 +157,6 @@
     },
     "dashStreams": [
       {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      },
-      {
         "title": "beIN SPORTS - AQ",
         "type": "dash",
         "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
@@ -224,6 +218,12 @@
       "endTimeUTC": "2026/12/18 22:20:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/omurr1ipxk/out/v1/87e88e0d916e4216a5e1bfd70e31f4b4/cenc.mpd",
+        "key": "a4e0df31305a1121c180cfa558514c01:7c2219e3538fa6169689da09bebd589f"
+      },
       {
         "title": "beIN ENGLISH - AQ",
         "type": "dash",
