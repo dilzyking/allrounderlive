@@ -1,26 +1,5 @@
 [
   {
-    "id": 3165,
-    "title": "SC Telstar vs Willem II Tilburg",
-    "slug": "SC-Telstar-vs-Willem-II-Tilburg",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "SC Telstar",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2972/image",
-      "teamB": "Willem II Tilburg",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2961/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "startTimeIST": "2026-12-19 00:30:00 IST",
-      "endTimeIST": "2026-12-19 02:50:00 IST",
-      "startTimeUTC": "2026/12/18 19:00:00 +0000",
-      "endTimeUTC": "2026/12/18 21:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 3166,
     "title": "FC Bayern München vs SV Werder Bremen",
     "slug": "FC-Bayern-München-vs-SV-Werder-Bremen",
@@ -1243,6 +1222,27 @@
       "endTimeIST": "2026-12-20 03:50:00 IST",
       "startTimeUTC": "2026/12/19 20:00:00 +0000",
       "endTimeUTC": "2026/12/19 22:20:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 3165,
+    "title": "SC Telstar vs Willem II Tilburg",
+    "slug": "SC-Telstar-vs-Willem-II-Tilburg",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "SC Telstar",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2972/image",
+      "teamB": "Willem II Tilburg",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2961/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+      "startTimeIST": "2026-12-19 00:30:00 IST",
+      "endTimeIST": "2026-12-19 02:50:00 IST",
+      "startTimeUTC": "2026/12/18 19:00:00 +0000",
+      "endTimeUTC": "2026/12/18 21:20:00 +0000"
     },
     "dashStreams": []
   }
