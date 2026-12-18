@@ -1,131 +1,5 @@
 [
   {
-    "id": 3162,
-    "title": "1. FC Nürnberg vs VfL Osnabrück",
-    "slug": "1.-FC-Nürnberg-vs-VfL-Osnabrück",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "1. FC Nürnberg",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2523/image",
-      "teamB": "VfL Osnabrück",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2581/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "startTimeIST": "2026-12-18 23:00:00 IST",
-      "endTimeIST": "2026-12-19 01:20:00 IST",
-      "startTimeUTC": "2026/12/18 17:30:00 +0000",
-      "endTimeUTC": "2026/12/18 19:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-      },
-      {
-        "title": "SKY BUNDESLIGA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd",
-        "key": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e"
-      },
-      {
-        "title": "SKY TOP EVENT - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-        "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-      }
-    ]
-  },
-  {
-    "id": 3163,
-    "title": "Energie Cottbus vs Holstein Kiel",
-    "slug": "Energie-Cottbus-vs-Holstein-Kiel",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Energie Cottbus",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2532/image",
-      "teamB": "Holstein Kiel",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2573/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-      "startTimeIST": "2026-12-18 23:00:00 IST",
-      "endTimeIST": "2026-12-19 01:20:00 IST",
-      "startTimeUTC": "2026/12/18 17:30:00 +0000",
-      "endTimeUTC": "2026/12/18 19:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SKY BUNDESLIGA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd",
-        "key": "f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f"
-      }
-    ]
-  },
-  {
-    "id": 3164,
-    "title": "Frosinone vs Lazio",
-    "slug": "Frosinone-vs-Lazio",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Frosinone",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2801/image",
-      "teamB": "Lazio",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2699/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "startTimeIST": "2026-12-18 23:00:00 IST",
-      "endTimeIST": "2026-12-19 01:20:00 IST",
-      "startTimeUTC": "2026/12/18 17:30:00 +0000",
-      "endTimeUTC": "2026/12/18 19:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2ndtga1njq/out/v1/bae7a423143f4ab993b74d5624fb6165/cenc.mpd",
-        "key": "83d85f5dc82b24f21048a402d96b35c4:fd9ab5e05f3568e359a259d3928113de"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d6luyoq7f6/out/v1/8a4e7d29f6024f45b1f35ee1e30ea64d/cenc.mpd",
-        "key": "744b9b0c131e33164fb3deca3dee8c05:83f68cb31d2fb4c00443358b42a308f4"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
-        "key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
-      },
-      {
-        "title": "DAZN ITALIA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1/fbf2260ed8e84c03b543359d5ac82e73/cenc.mpd",
-        "key": "84636b8007ce910fa92392b857aad4dd:d0c68500952d561c35c20157c0952361"
-      },
-      {
-        "title": "CBS SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-      },
-      {
-        "title": "SPORT 1 CZ - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      }
-    ]
-  },
-  {
     "id": 3165,
     "title": "SC Telstar vs Willem II Tilburg",
     "slug": "SC-Telstar-vs-Willem-II-Tilburg",
@@ -151,7 +25,7 @@
     "title": "FC Bayern München vs SV Werder Bremen",
     "slug": "FC-Bayern-München-vs-SV-Werder-Bremen",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -331,7 +205,20 @@
       "startTimeUTC": "2026/12/18 20:00:00 +0000",
       "endTimeUTC": "2026/12/18 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+      },
+      {
+        "title": "SKY SPORT PL - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
+        "key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
+      }
+    ]
   },
   {
     "id": 3176,
