@@ -128,6 +128,27 @@
     ]
   },
   {
+    "id": 3224,
+    "title": "South Africa vs England",
+    "slug": "South-Africa-vs-England",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "South Africa",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+      "teamB": "England",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
+      "startTimeIST": "2026-12-19 13:30:23 IST",
+      "endTimeIST": "2026-12-19 21:30:28 IST",
+      "startTimeUTC": "2026/12/19 08:00:23 +0000",
+      "endTimeUTC": "2026/12/19 16:00:28 +0000"
+    },
+    "dashStreams": []
+  },
+  {
     "id": 3174,
     "title": "Sydney Thunder vs Sydney Sixers",
     "slug": "Sydney-Thunder-vs-Sydney-Sixers",
