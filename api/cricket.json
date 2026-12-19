@@ -52,58 +52,6 @@
     ]
   },
   {
-    "id": 3174,
-    "title": "Sydney Thunder vs Sydney Sixers",
-    "slug": "Sydney-Thunder-vs-Sydney-Sixers",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Sydney Thunder",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-      "teamB": "Sydney Sixers",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187764/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-      "startTimeIST": "2026-12-19 13:45:00 IST",
-      "endTimeIST": "2026-12-19 17:45:00 IST",
-      "startTimeUTC": "2026/12/19 08:15:00 +0000",
-      "endTimeUTC": "2026/12/19 12:15:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "WILLOW - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd",
-        "key": "4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473"
-      },
-      {
-        "title": "WILLOW - ALT",
-        "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd",
-        "key": "4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473"
-      },
-      {
-        "title": "TEN SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "PTV SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 3125,
     "title": "India vs Sri Lanka",
     "slug": "India-vs-Sri-Lanka",
