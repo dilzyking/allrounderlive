@@ -195,6 +195,12 @@
     },
     "dashStreams": [
       {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6boqtolda9/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
+        "key": "594d39417928630c13797dd096333b94:638a0c713e9c281b5d4079b8baea521d"
+      },
+      {
         "title": "SKY SPORT PL - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
@@ -223,10 +229,22 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lrtso70cxv/out/v1/62d2954d62d341bcb412d0981097d2ee/cenc.mpd",
+        "key": "b48a9f5e3df2b25ba94e866fc3484dca:b9ad8972bb00a98a5b34ddb6aa36ec17"
+      },
+      {
         "title": "PREMIER SPORTS - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
         "key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+      },
+      {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
       },
       {
         "title": "D SPORTS - AQ",
@@ -263,10 +281,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/34q4io9woz/out/v1/d86412af37264afead1d71c9cfc21344/cenc.mpd",
+        "key": "d59f0b12bf9756b117e9abcdaadfb1f2:9af6a1d42fe7a93b994da85db6af0932"
       }
     ]
   },
@@ -317,14 +335,7 @@
       "startTimeUTC": "2026/12/19 17:45:00 +0000",
       "endTimeUTC": "2026/12/19 20:05:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 3218,
