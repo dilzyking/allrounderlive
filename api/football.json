@@ -1,79 +1,5 @@
 [
   {
-    "id": 3185,
-    "title": "CE Sabadell vs UD Las Palmas",
-    "slug": "CE-Sabadell-vs-UD-Las-Palmas",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "CE Sabadell",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/24335/image",
-      "teamB": "UD Las Palmas",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/6577/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "startTimeIST": "2026-12-19 18:30:00 IST",
-      "endTimeIST": "2026-12-19 20:50:00 IST",
-      "startTimeUTC": "2026/12/19 13:00:00 +0000",
-      "endTimeUTC": "2026/12/19 15:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "dash",
-        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-      }
-    ]
-  },
-  {
-    "id": 3186,
-    "title": "Sevilla vs Real Racing Club",
-    "slug": "Sevilla-vs-Real-Racing-Club",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Sevilla",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2833/image",
-      "teamB": "Real Racing Club",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2835/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "startTimeIST": "2026-12-19 18:30:00 IST",
-      "endTimeIST": "2026-12-19 20:50:00 IST",
-      "startTimeUTC": "2026/12/19 13:00:00 +0000",
-      "endTimeUTC": "2026/12/19 15:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tkvi8i5vrq/out/v1/b6b7b7cedee64808802e3779784872fa/cenc.mpd",
-        "key": "1c99633d3841cea5e8325435a36ee75c:ba16499bbbb3be1ee57de490d07c72ba"
-      },
-      {
-        "title": "FANCODE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-      },
-      {
-        "title": "D SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-        "key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-      },
-      {
-        "title": "ESPN DEPORTES - AQ",
-        "type": "dash",
-        "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-        "key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-      }
-    ]
-  },
-  {
     "id": 3187,
     "title": "Sassuolo vs Parma",
     "slug": "Sassuolo-vs-Parma",
@@ -248,7 +174,7 @@
     "title": "Bournemouth vs Coventry City",
     "slug": "Bournemouth-vs-Coventry-City",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -276,7 +202,7 @@
     "title": "Burnley vs Stoke City",
     "slug": "Burnley-vs-Stoke-City",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -300,32 +226,11 @@
     ]
   },
   {
-    "id": 3194,
-    "title": "Derby County vs Lincoln City",
-    "slug": "Derby-County-vs-Lincoln-City",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Derby County",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/27/image",
-      "teamB": "Lincoln City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/92/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-19 20:30:00 IST",
-      "endTimeIST": "2026-12-19 22:50:00 IST",
-      "startTimeUTC": "2026/12/19 15:00:00 +0000",
-      "endTimeUTC": "2026/12/19 17:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 3195,
     "title": "Leeds United vs Fulham",
     "slug": "Leeds-United-vs-Fulham",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -345,6 +250,12 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5th1wwohfv/out/v1/4da9b7d2b1414cb28afd976da2c3b840/cenc.mpd",
         "key": "0785d7e1b294ce5bb05674bf6ac65092:b6803ee18b8e4fee4b2a4325ae4c7a2d"
+      },
+      {
+        "title": "SKY SPORT PL - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oln41tn1gj/out/v1/1247ce6ac92b4ee3be02e7082954348a/cenc.mpd",
+        "key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
       }
     ]
   },
@@ -353,7 +264,7 @@
     "title": "Manchester City vs Hull City",
     "slug": "Manchester-City-vs-Hull-City",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -368,6 +279,12 @@
       "endTimeUTC": "2026/12/19 17:20:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+        "key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
+      },
       {
         "title": "FUBO SPORTS - ALT",
         "type": "dash",
@@ -387,7 +304,7 @@
     "title": "Middlesbrough vs Portsmouth",
     "slug": "Middlesbrough-vs-Portsmouth",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -403,10 +320,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oimjj7p8jc/out/v1/1a522715dfb8482d85e0c60c8a78b70a/cenc.mpd",
+        "key": "e3926cbab436689e16a870fcd6ddb14a:282bf2d5a7229940bededffc3ab0f376"
       }
     ]
   },
@@ -415,7 +332,7 @@
     "title": "Norwich City vs Wolverhampton",
     "slug": "Norwich-City-vs-Wolverhampton",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -431,10 +348,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6sctzuw6gp/out/v1/76a08776af29425bb26cc9054d8374b3/cenc.mpd",
+        "key": "dbf0d3b1f068db6e2df896687cab862e:87526bc4e5ff670c7344159543a35956"
       }
     ]
   },
@@ -443,7 +360,7 @@
     "title": "Southampton vs Blackburn Rovers",
     "slug": "Southampton-vs-Blackburn-Rovers",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -459,10 +376,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ksbsogxs75/out/v1/c334855531db495391abb7b61e5ce48c/cenc.mpd",
+        "key": "6c940ba49fafebae5bf3b20d3a05601d:c31267e8a49a1c84acdca429c29430a9"
       }
     ]
   },
@@ -471,7 +388,7 @@
     "title": "Wrexham vs Queens Park Rangers",
     "slug": "Wrexham-vs-Queens-Park-Rangers",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -569,7 +486,14 @@
       "startTimeUTC": "2026/12/19 15:30:00 +0000",
       "endTimeUTC": "2026/12/19 17:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "NOVA SPORTS - AQ",
+        "type": "dash",
+        "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      }
+    ]
   },
   {
     "id": 3204,
