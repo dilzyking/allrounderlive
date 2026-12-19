@@ -1,187 +1,5 @@
 [
   {
-    "id": 3212,
-    "title": "Burgos Club de Fútbol vs Girona FC",
-    "slug": "Burgos-Club-de-Fútbol-vs-Girona-FC",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Burgos Club de Fútbol",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2854/image",
-      "teamB": "Girona FC",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/24264/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "startTimeIST": "2026-12-19 23:00:00 IST",
-      "endTimeIST": "2026-12-20 01:20:00 IST",
-      "startTimeUTC": "2026/12/19 17:30:00 +0000",
-      "endTimeUTC": "2026/12/19 19:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "dash",
-        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-      }
-    ]
-  },
-  {
-    "id": 3213,
-    "title": "Liverpool FC vs Tottenham Hotspur",
-    "slug": "Liverpool-FC-vs-Tottenham-Hotspur",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Liverpool FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
-      "teamB": "Tottenham Hotspur",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/33/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-19 23:00:00 IST",
-      "endTimeIST": "2026-12-20 01:20:00 IST",
-      "startTimeUTC": "2026/12/19 17:30:00 +0000",
-      "endTimeUTC": "2026/12/19 19:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6boqtolda9/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
-        "key": "594d39417928630c13797dd096333b94:638a0c713e9c281b5d4079b8baea521d"
-      },
-      {
-        "title": "SKY SPORT PL - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-        "key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
-      }
-    ]
-  },
-  {
-    "id": 3214,
-    "title": "Osasuna vs Villarreal",
-    "slug": "Osasuna-vs-Villarreal",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Osasuna",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2820/image",
-      "teamB": "Villarreal",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2819/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "startTimeIST": "2026-12-19 23:00:00 IST",
-      "endTimeIST": "2026-12-20 01:20:00 IST",
-      "startTimeUTC": "2026/12/19 17:30:00 +0000",
-      "endTimeUTC": "2026/12/19 19:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lrtso70cxv/out/v1/62d2954d62d341bcb412d0981097d2ee/cenc.mpd",
-        "key": "b48a9f5e3df2b25ba94e866fc3484dca:b9ad8972bb00a98a5b34ddb6aa36ec17"
-      },
-      {
-        "title": "PREMIER SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-        "key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-      },
-      {
-        "title": "FANCODE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-        "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-      },
-      {
-        "title": "D SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-        "key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-      },
-      {
-        "title": "ESPN DEPORTES - AQ",
-        "type": "dash",
-        "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-        "key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-      }
-    ]
-  },
-  {
-    "id": 3215,
-    "title": "RB Leipzig vs Borussia Dortmund",
-    "slug": "RB-Leipzig-vs-Borussia-Dortmund",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "RB Leipzig",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/36360/image",
-      "teamB": "Borussia Dortmund",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2673/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTimeIST": "2026-12-19 23:00:00 IST",
-      "endTimeIST": "2026-12-20 01:20:00 IST",
-      "startTimeUTC": "2026/12/19 17:30:00 +0000",
-      "endTimeUTC": "2026/12/19 19:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/34q4io9woz/out/v1/d86412af37264afead1d71c9cfc21344/cenc.mpd",
-        "key": "d59f0b12bf9756b117e9abcdaadfb1f2:9af6a1d42fe7a93b994da85db6af0932"
-      },
-      {
-        "title": "SKY SPORT DE - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/voytp3p31f/out/v1/0865f52bcc8243f48d25d5f1e7b5fd37/cenc.mpd",
-        "key": "28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8"
-      }
-    ]
-  },
-  {
-    "id": 3216,
-    "title": "Real Sociedad B vs Córdoba",
-    "slug": "Real-Sociedad-B-vs-Córdoba",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Real Sociedad B",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/24360/image",
-      "teamB": "Córdoba",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2850/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "startTimeIST": "2026-12-19 23:00:00 IST",
-      "endTimeIST": "2026-12-20 01:20:00 IST",
-      "startTimeUTC": "2026/12/19 17:30:00 +0000",
-      "endTimeUTC": "2026/12/19 19:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "dash",
-        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd",
-        "key": "5fc8da8b94c447468ffe392157f8c75e:333b934fdde4c1ee87e7f1c5dac4cb8f"
-      }
-    ]
-  },
-  {
     "id": 3217,
     "title": "Fortuna Sittard vs Sparta Rotterdam",
     "slug": "Fortuna-Sittard-vs-Sparta-Rotterdam",
@@ -207,7 +25,7 @@
     "title": "VfL Bochum 1848 vs 1. FC Magdeburg",
     "slug": "VfL-Bochum-1848-vs-1.-FC-Magdeburg",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -283,7 +101,14 @@
       "startTimeUTC": "2026/12/19 20:00:00 +0000",
       "endTimeUTC": "2026/12/19 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "LaLiga Hypermotion",
+        "type": "dash",
+        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+      }
+    ]
   },
   {
     "id": 3221,
@@ -304,7 +129,26 @@
       "startTimeUTC": "2026/12/19 20:00:00 +0000",
       "endTimeUTC": "2026/12/19 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+      },
+      {
+        "title": "FANCODE - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+        "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+      },
+      {
+        "title": "ESPN DEPORTES - AQ",
+        "type": "dash",
+        "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+        "key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+      }
+    ]
   },
   {
     "id": 3222,
@@ -325,7 +169,14 @@
       "startTimeUTC": "2026/12/19 20:00:00 +0000",
       "endTimeUTC": "2026/12/19 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3223,
@@ -346,7 +197,20 @@
       "startTimeUTC": "2026/12/19 20:00:00 +0000",
       "endTimeUTC": "2026/12/19 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+        "key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
+      },
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      }
+    ]
   },
   {
     "id": 3206,
