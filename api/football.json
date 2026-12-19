@@ -252,7 +252,14 @@
       "startTimeUTC": "2026/12/19 14:30:00 +0000",
       "endTimeUTC": "2026/12/19 16:50:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uxyzviuyeo/out/v1/eb76af6e8df14ae69e0cc5998cfecafb/cenc.mpd",
+        "key": "0efba3b021f95981931181d31e9d67e9:b29fcb86197e503605143ab8d495e1f5"
+      }
+    ]
   },
   {
     "id": 3189,
