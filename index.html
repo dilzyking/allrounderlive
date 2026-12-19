@@ -544,6 +544,24 @@ html.lock { overflow: hidden; }
 <section class="hero" aria-label="Featured matches"><div class="viewport" tabindex="0" aria-roledescription="carousel">
 
   
+  <article class="slide on" data-t="live" aria-label="India versus Sri Lanka" style="--o: 0" aria-hidden="false">
+  <picture>
+    <source media="(min-width:768px)" srcset="https://www.fancode.com/skillup-uploads/cms-media/India-vs-Sri-Lanka--ODIs-webtvbg-.jpg">
+    <img class="poster" src="https://images.fancode.com/skillup-uploads/cms-media/India-vs-Sri-Lanka--ODIs-Sporty-.jpg" alt="India vs Sri Lanka ODI series 2026" draggable="false" decoding="async">
+  </picture>
+  <div class="shade"></div>
+  <div class="info">
+    <span class="tag"><i></i>LIVE</span>
+    <p class="series">Sri Lanka Tour Of India, 2026</p>
+    <h2 class="teams">India<span class="versus">∨</span>Sri Lanka</h2>
+    <p class="status">RO-KO Is Back • Watch Free </p>
+    <a class="watch" href="live/ind-vs-srl"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5L20 12L8 19Z"/></svg></span> WATCH NOW </a>
+  </div>
+</article>
+
+
+
+  
   <article class="slide on" data-t="result" aria-label="Capital versus Abu Dhabi, ILT20" style="--o: 0" aria-hidden="false">
   <picture>
     <source media="(min-width:768px)" srcset="https://images.fancode.com/skillup-uploads/cms-media/IMG_7508.jpeglZGlhLzQyNTEwNzVfNTMxNjJfRFZfQURLUl9GQy1XRUJUVkJHLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJmaXQiOiJjb3ZlciIsIndpZHRoIjozODQwLCJoZWlnaHQiOjIxNjB9LCJ3ZWJwIjp7InF1YWxpdHkiOjYwLCJsb3NzbGVzcyI6ZmFsc2V9fSwib3V0cHV0Rm9ybWF0Ijoid2VicCJ9">
@@ -591,20 +609,6 @@ html.lock { overflow: hidden; }
   </div>
 </article>
 
-<article class="slide on" data-t="live" aria-label="India versus Sri Lanka" style="--o: 0" aria-hidden="false">
-  <picture>
-    <source media="(min-width:768px)" srcset="https://www.fancode.com/skillup-uploads/cms-media/India-vs-Sri-Lanka--ODIs-webtvbg-.jpg">
-    <img class="poster" src="https://images.fancode.com/skillup-uploads/cms-media/India-vs-Sri-Lanka--ODIs-Sporty-.jpg" alt="India vs Sri Lanka ODI series 2026" draggable="false" decoding="async">
-  </picture>
-  <div class="shade"></div>
-  <div class="info">
-    <span class="tag"><i></i>LIVE</span>
-    <p class="series">Sri Lanka Tour Of India, 2026</p>
-    <h2 class="teams">India<span class="versus">∨</span>Sri Lanka</h2>
-    <p class="status">RO-KO Is Back • Watch Free </p>
-    <a class="watch" href="live/ind-vs-srl"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5L20 12L8 19Z"/></svg></span> WATCH NOW </a>
-  </div>
-</article>
 
 
 
@@ -1443,6 +1447,87 @@ drawer.addEventListener("pointercancel", () => endDrag(true));
 /* Static hero HTML is ready immediately; images load normally. */
 setMode();
 document.body.classList.add("ready");
+</script>
+
+<script>
+/* hero-smooth.js
+   Add this AFTER the main carousel <script> (the one that defines viewport, slides, update, updateAmbient)
+   and BEFORE the small "Static HTML is the AllrounderLive version" script.
+   Slide look, timing, autoplay, dots, drag and arrows are unchanged. */
+(function () {
+  "use strict";
+
+  /* 1) Portrait scroll: the old update() read offsetLeft/offsetWidth and wrote --px for each slide inside
+        the same loop, forcing a layout on every slide, every scroll frame. Now geometry is measured once,
+        reads happen before writes, and unchanged values are not rewritten. */
+  var geo = null, geoW = 0;
+  function measure() {
+    geo = slides.map(function (s) { return [s.offsetLeft, s.offsetWidth]; });
+    geoW = viewport.clientWidth;
+  }
+  new ResizeObserver(function () { geo = null; }).observe(viewport);
+
+  window.update = function () {
+    if (desk) return;
+    if (!geo || geoW !== viewport.clientWidth) measure();
+    var c = viewport.scrollLeft + viewport.clientWidth / 2,
+      best = 0, bd = 1e9, i, w, d, ad, v;
+    for (i = 0; i < geo.length; i++) {
+      w = geo[i][1];
+      d = Math.max(-1.5, Math.min(1.5, (geo[i][0] + w / 2 - c) / w));
+      ad = Math.abs(d);
+      v = (-0.2 * w * d * ad).toFixed(2) + "px";
+      if (slides[i].style.getPropertyValue("--px") !== v) slides[i].style.setProperty("--px", v);
+      if (ad < bd) { bd = ad; best = i; }
+    }
+    if (best !== pos) { pos = best; cur = (best - 1 + N) % N; mark(); }
+  };
+
+  /* 2) Blurred background glow: it used to swap images (and re-blur a big layer) in the middle of the
+        slide animation. Now it decodes the image first and swaps only once scrolling has stopped. */
+  var lastScroll = 0;
+  viewport.addEventListener("scroll", function () { lastScroll = performance.now(); }, { passive: true });
+
+  window.updateAmbient = function () {
+    if (media.matches) { ++aver; akey = ""; return; }
+    var m = matches[cur], url = m.portrait, key = m.id + media.matches;
+    if (key === akey) return;
+    akey = key;
+    var v = ++aver, img = new Image();
+    function apply() {
+      if (v !== aver) return;
+      if (anim || touching || performance.now() - lastScroll < 180) { setTimeout(apply, 120); return; }
+      slot = 1 - slot;
+      layers[slot].style.backgroundImage = 'url("' + url.replace(/"/g, "%22") + '")';
+      layers[slot].classList.add("visible");
+      layers[1 - slot].classList.remove("visible");
+    }
+    img.onload = function () {
+      (img.decode ? img.decode() : Promise.resolve()).catch(function () {}).then(apply);
+    };
+    img.src = url;
+  };
+
+  /* 3) Pre-decode every hero poster while the browser is idle, so a big image is never decoded
+        for the first time while it is sliding in (the main cause of stutter on the first pass). */
+  var ric = window.requestIdleCallback || function (f) { return setTimeout(f, 200); };
+  var warmId = 0;
+  function warm() {
+    var id = ++warmId,
+      list = Array.prototype.slice.call(viewport.querySelectorAll(".poster")),
+      i = 0;
+    (function next() {
+      if (id !== warmId || i >= list.length) return;
+      var img = list[i++];
+      (img.decode ? img.decode() : Promise.resolve())
+        .catch(function () {})
+        .then(function () { ric(next); });
+    })();
+  }
+  if (document.readyState === "complete") ric(warm);
+  else addEventListener("load", function () { ric(warm); });
+  media.addEventListener("change", function () { setTimeout(function () { ric(warm); }, 300); });
+})();
 </script>
 
 <script>
