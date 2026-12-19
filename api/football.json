@@ -1,51 +1,5 @@
 [
   {
-    "id": 3206,
-    "title": "AC Milan vs Como",
-    "slug": "AC-Milan-vs-Como",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "AC Milan",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2692/image",
-      "teamB": "Como",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2704/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "startTimeIST": "2026-12-19 22:30:00 IST",
-      "endTimeIST": "2026-12-20 00:50:00 IST",
-      "startTimeUTC": "2026/12/19 17:00:00 +0000",
-      "endTimeUTC": "2026/12/19 19:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4whddcpkzi/out/v1/b728c6596b334031bf8286b3f220f1f4/cenc.mpd",
-        "key": "ad8e071c7c5f078a1cc378650835e3c2:abcf07a882598451c8bf42cb5151b99b"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y2isxunkp7/out/v1/f005cc588ed74556a9aa483a19f8140e/cenc.mpd",
-        "key": "0ca673684a6cf022badea139dd06cb39:c4ff094857fdd0e31909166d3999a41f"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bbpdvk636f/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
-        "key": "cc23aa02cc5895dee55d1782b207bfa6:19e0255071b97a4ac4b577d5c4cbc5e0"
-      },
-      {
-        "title": "SPORT1 CZ - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      }
-    ]
-  },
-  {
     "id": 3212,
     "title": "Burgos Club de Fútbol vs Girona FC",
     "slug": "Burgos-Club-de-Fútbol-vs-Girona-FC",
@@ -295,7 +249,20 @@
       "startTimeUTC": "2026/12/19 19:45:00 +0000",
       "endTimeUTC": "2026/12/19 22:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      },
+      {
+        "title": "SPORT1 CZ - AQ",
+        "type": "dash",
+        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      }
+    ]
   },
   {
     "id": 3220,
@@ -380,5 +347,51 @@
       "endTimeUTC": "2026/12/19 22:20:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 3206,
+    "title": "AC Milan vs Como",
+    "slug": "AC-Milan-vs-Como",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "AC Milan",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2692/image",
+      "teamB": "Como",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2704/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+      "startTimeIST": "2026-12-19 22:30:00 IST",
+      "endTimeIST": "2026-12-20 00:50:00 IST",
+      "startTimeUTC": "2026/12/19 17:00:00 +0000",
+      "endTimeUTC": "2026/12/19 19:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4whddcpkzi/out/v1/b728c6596b334031bf8286b3f220f1f4/cenc.mpd",
+        "key": "ad8e071c7c5f078a1cc378650835e3c2:abcf07a882598451c8bf42cb5151b99b"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y2isxunkp7/out/v1/f005cc588ed74556a9aa483a19f8140e/cenc.mpd",
+        "key": "0ca673684a6cf022badea139dd06cb39:c4ff094857fdd0e31909166d3999a41f"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bbpdvk636f/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
+        "key": "cc23aa02cc5895dee55d1782b207bfa6:19e0255071b97a4ac4b577d5c4cbc5e0"
+      },
+      {
+        "title": "SPORT1 CZ - AQ",
+        "type": "dash",
+        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      }
+    ]
   }
 ]
