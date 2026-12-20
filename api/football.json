@@ -1,39 +1,5 @@
 [
   {
-    "id": 3243,
-    "title": "Go Ahead Eagles vs AFC Ajax",
-    "slug": "Go-Ahead-Eagles-vs-AFC-Ajax",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Go Ahead Eagles",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2979/image",
-      "teamB": "AFC Ajax",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2953/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-      "startTimeIST": "2026-12-20 21:15:00 IST",
-      "endTimeIST": "2026-12-20 23:35:00 IST",
-      "startTimeUTC": "2026/12/20 15:45:00 +0000",
-      "endTimeUTC": "2026/12/20 18:05:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SportDigital Fussball",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-        "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-      },
-      {
-        "title": "D SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
-        "key": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f"
-      }
-    ]
-  },
-  {
     "id": 3244,
     "title": "Al-Nassr vs Al-Kholood",
     "slug": "Al-Nassr-vs-Al-Kholood",
