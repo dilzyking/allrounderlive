@@ -1,51 +1,5 @@
 [
   {
-    "id": 3248,
-    "title": "Genoa vs Udinese",
-    "slug": "Genoa-vs-Udinese",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Genoa",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2713/image",
-      "teamB": "Udinese",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2695/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "startTimeIST": "2026-12-20 22:30:00 IST",
-      "endTimeIST": "2026-12-21 00:50:00 IST",
-      "startTimeUTC": "2026/12/20 17:00:00 +0000",
-      "endTimeUTC": "2026/12/20 19:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/slybd0cgoc/out/v1/0ac06a27b8ee4c69bcdf59e9556a799b/cenc.mpd",
-        "key": "44807c3d2fe083c01b930f6c85657ddc:be15c8eef0bc85fbb507f9740755920c"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1hrsvp6jgb/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd",
-        "key": "37711c29962ea285756da13d8abcc6e6:5dcb88bce800bee473a6535671c9c6c0"
-      },
-      {
-        "title": "DAZN ITALIA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xbqnhjuafc/out/v1/90c729c135d34e6fa3ba73d64e0f6ce1/cenc.mpd",
-        "key": "11ff95ee0cbc2fd71b19cf89bf6c5b01:5fd9cb0884e33a300023e68293e12876"
-      },
-      {
-        "title": "CBS SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-      }
-    ]
-  },
-  {
     "id": 3249,
     "title": "Deportivo Alavés vs Elche",
     "slug": "Deportivo-Alavés-vs-Elche",
@@ -214,7 +168,7 @@
     "title": "PSV Eindhoven vs PEC Zwolle",
     "slug": "PSV-Eindhoven-vs-PEC-Zwolle",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
