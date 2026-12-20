@@ -233,7 +233,14 @@
       "startTimeUTC": "2026/12/20 14:00:00 +0000",
       "endTimeUTC": "2026/12/20 16:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h24rdrf5ux/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+        "key": "78cc1f08a5f94574ca84abb88bc7d201:31001ed9575073032a4c452886335e61"
+      }
+    ]
   },
   {
     "id": 3236,
@@ -254,7 +261,14 @@
       "startTimeUTC": "2026/12/20 14:00:00 +0000",
       "endTimeUTC": "2026/12/20 16:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+        "key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
+      }
+    ]
   },
   {
     "id": 3237,
@@ -275,7 +289,14 @@
       "startTimeUTC": "2026/12/20 14:00:00 +0000",
       "endTimeUTC": "2026/12/20 16:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p0ih8c3fxa/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd",
+        "key": "63f741bc3a15ad8024c1d685df231507:91c2a746e9d534fbad04bad7a5436f70"
+      }
+    ]
   },
   {
     "id": 3238,
@@ -296,7 +317,20 @@
       "startTimeUTC": "2026/12/20 14:00:00 +0000",
       "endTimeUTC": "2026/12/20 16:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tzbvzxfots/out/v1/fb6f40bcea374be386c68d3a3fd35f9b/cenc.mpd",
+        "key": "9bbce01bb820de0b3d838f54656abca5:555408afa7ecbe3f56c48875e065e45f"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aj5mtq9qix/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd",
+        "key": "11816620a8ad84c3d9433102a12e8fd7:b74ea69c1a14d5117c55c1d2a6b605ca"
+      }
+    ]
   },
   {
     "id": 3239,
