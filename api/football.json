@@ -1,94 +1,5 @@
 [
   {
-    "id": 3230,
-    "title": "Albacete Balompié vs Mallorca",
-    "slug": "Albacete-Balompié-vs-Mallorca",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Albacete Balompié",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2848/image",
-      "teamB": "Mallorca",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2826/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "startTimeIST": "2026-12-20 18:30:00 IST",
-      "endTimeIST": "2026-12-20 20:50:00 IST",
-      "startTimeUTC": "2026/12/20 13:00:00 +0000",
-      "endTimeUTC": "2026/12/20 15:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "dash",
-        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-      }
-    ]
-  },
-  {
-    "id": 3231,
-    "title": "Rayo Vallecano vs Málaga CF",
-    "slug": "Rayo-Vallecano-vs-Málaga-CF",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Rayo Vallecano",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2818/image",
-      "teamB": "Málaga CF",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2830/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "startTimeIST": "2026-12-20 18:30:00 IST",
-      "endTimeIST": "2026-12-20 20:50:00 IST",
-      "startTimeUTC": "2026/12/20 13:00:00 +0000",
-      "endTimeUTC": "2026/12/20 15:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yxfoooobra/out/v1/8b97f58300ae4ffeb0e3330b3b223bbe/cenc.mpd",
-        "key": "6cbfdcc1f1b891383d1b4799b2e855ae:b77e9ec06fc019d88fc04f66fba940e1"
-      },
-      {
-        "title": "PREMIER SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-        "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-      }
-    ]
-  },
-  {
-    "id": 3232,
-    "title": "Samsunspor vs Gaziantep FK",
-    "slug": "Samsunspor-vs-Gaziantep-FK",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Samsunspor",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3053/image",
-      "teamB": "Gaziantep FK",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/5138/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "startTimeIST": "2026-12-20 18:30:00 IST",
-      "endTimeIST": "2026-12-20 20:50:00 IST",
-      "startTimeUTC": "2026/12/20 13:00:00 +0000",
-      "endTimeUTC": "2026/12/20 15:20:00 +0000"
-    },
-    "dashStreams": []
-  },
-  {
     "id": 3233,
     "title": "Feyenoord vs FC Twente",
     "slug": "Feyenoord-vs-FC-Twente",
@@ -389,6 +300,12 @@
       "endTimeUTC": "2026/12/20 17:35:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bvizczf2b9/out/v1/4cf4dcc2bff247d3903ecde40ece12e7/cenc.mpd",
+        "key": "dce06d1e279162e99b8a2ee2c81dc5ec:a92cfbddedeb35ae7cac473849bc06dd"
+      },
       {
         "title": "PREMIER SPORTS - AQ",
         "type": "dash",
