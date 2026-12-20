@@ -276,6 +276,24 @@
     },
     "dashStreams": [
       {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/slybd0cgoc/out/v1/0ac06a27b8ee4c69bcdf59e9556a799b/cenc.mpd",
+        "key": "44807c3d2fe083c01b930f6c85657ddc:be15c8eef0bc85fbb507f9740755920c"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1hrsvp6jgb/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd",
+        "key": "37711c29962ea285756da13d8abcc6e6:5dcb88bce800bee473a6535671c9c6c0"
+      },
+      {
+        "title": "DAZN ITALIA - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xbqnhjuafc/out/v1/90c729c135d34e6fa3ba73d64e0f6ce1/cenc.mpd",
+        "key": "11ff95ee0cbc2fd71b19cf89bf6c5b01:5fd9cb0884e33a300023e68293e12876"
+      },
+      {
         "title": "CBS SPORTS - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
