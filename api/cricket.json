@@ -58,64 +58,6 @@
     ]
   },
   {
-    "id": 3123,
-    "title": "Women's U19 Asia Cup",
-    "slug": "women-u19-asia-cup",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Asia Cup",
-      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-      "teamB": "Asia Cup",
-      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-      "startTimeIST": "2026-12-20 14:00:13 IST",
-      "endTimeIST": "2026-12-20 19:30:51 IST",
-      "startTimeUTC": "2026/12/20 08:30:13 +0000",
-      "endTimeUTC": "2026/12/20 14:00:51 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "WILLOW - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1fwtuo10tc/out/v1/8089af4bfab143539991efe82710068a/cenc.mpd",
-        "key": "563b5df93bdb2a73ca41413f818274ae:695228e4ce30976ad11444800472f3ea"
-      },
-      {
-        "title": "STARZPLAY - AQ",
-        "type": "dash",
-        "url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
-        "key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
-      },
-      {
-        "title": "WILLOW - ALT",
-        "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1fwtuo10tc/out/v1/8089af4bfab143539991efe82710068a/cenc.mpd",
-        "key": "563b5df93bdb2a73ca41413f818274ae:695228e4ce30976ad11444800472f3ea"
-      },
-      {
-        "title": "SonyLiv",
-        "type": "hls",
-        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797797649~acl=/*~id=77368822778234091303874676739049~hmac=75507f97501e95c10f1ce1ae5a2430d93f0e54955d0298117de141d8ad96a257",
-        "key": null
-      },
-      {
-        "title": "TEN CRICKET - AQ",
-        "type": "hls",
-        "url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
-        "key": null
-      },
-      {
-        "title": "HD SERVER",
-        "type": "hls",
-        "url": "https://dai.google.com/linear/hls/event/_wNibTTjRKGbTJkQbT7_mQ/master.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 3118,
     "title": "International League T20",
     "slug": "ilt-international-league-t20",
