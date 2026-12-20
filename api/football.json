@@ -226,7 +226,7 @@
     "title": "Deportivo Alavés vs Elche",
     "slug": "Deportivo-Alavés-vs-Elche",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -241,6 +241,12 @@
       "endTimeUTC": "2026/12/20 19:50:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wzxdquqw8q/out/v1/0fdf9c41f5954580a21d7d76aca1a47b/cenc.mpd",
+        "key": "87421dac5e17c4701bcf60296fff3f11:2c8899a5846205797283c1522bf1756f"
+      },
       {
         "title": "PREMIER SPORTS - AQ",
         "type": "dash",
@@ -260,7 +266,7 @@
     "title": "FC Andorra vs Cádiz",
     "slug": "FC-Andorra-vs-Cádiz",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -288,7 +294,7 @@
     "title": "Getafe vs Levante UD",
     "slug": "Getafe-vs-Levante-UD",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -304,6 +310,12 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3ttgmdqzif/out/v1/417e6ea294ad4fcd906456f0eb95d298/cenc.mpd",
+        "key": "015dac71f3817e7e445071faad038960:5184ddbfc739729fdba05f0021d17aef"
+      },
+      {
         "title": "D SPORTS - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
@@ -316,7 +328,7 @@
     "title": "Sporting Gijón vs Leganés",
     "slug": "Sporting-Gijón-vs-Leganés",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
