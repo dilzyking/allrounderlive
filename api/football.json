@@ -77,7 +77,7 @@
     "title": "1. FC Heidenheim vs Eintracht Braunschweig",
     "slug": "1.-FC-Heidenheim-vs-Eintracht-Braunschweig",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -105,7 +105,7 @@
     "title": "Darmstadt 98 vs SpVgg Greuther Fürth",
     "slug": "Darmstadt-98-vs-SpVgg-Greuther-Fürth",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -133,7 +133,7 @@
     "title": "Hannover 96 vs 1. FC Kaiserslautern",
     "slug": "Hannover-96-vs-1.-FC-Kaiserslautern",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -175,7 +175,14 @@
       "startTimeUTC": "2026/12/20 13:00:00 +0000",
       "endTimeUTC": "2026/12/20 15:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3231,
@@ -196,7 +203,20 @@
       "startTimeUTC": "2026/12/20 13:00:00 +0000",
       "endTimeUTC": "2026/12/20 15:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PREMIER SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+        "key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+      },
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+      }
+    ]
   },
   {
     "id": 3232,
