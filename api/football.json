@@ -351,7 +351,20 @@
       "startTimeUTC": "2026/12/20 14:00:00 +0000",
       "endTimeUTC": "2026/12/20 16:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p4vv9tfoeb/out/v1/11a9dd5ccc6c436691a2bd79933fb3a0/cenc.mpd",
+        "key": "9ef6b702f0f96ad957cc088caacf37ee:265680536d347d9b29d5bfda186b4339"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dcvgn4vto/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
+        "key": "c97859fbdcb9a57c328157390bebfc34:8275bef0d478421c6aa940134b74be37"
+      }
+    ]
   },
   {
     "id": 3240,
