@@ -1,57 +1,5 @@
 [
   {
-    "id": 3226,
-    "title": "Fiorentina vs Bologna",
-    "slug": "Fiorentina-vs-Bologna",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Fiorentina",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2693/image",
-      "teamB": "Bologna",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2685/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-      "startTimeIST": "2026-12-20 17:00:00 IST",
-      "endTimeIST": "2026-12-20 19:20:00 IST",
-      "startTimeUTC": "2026/12/20 11:30:00 +0000",
-      "endTimeUTC": "2026/12/20 13:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/udoa09zxq1/out/v1/ac56a9ebb40e4b918e8f5fd06add686e/cenc.mpd",
-        "key": "fb54afce2687321a0cffce117f6875aa:0339cf127f1c641e8e443ce8a6166bc9"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hu9gzlqs5c/out/v1/538f800302b74e4ba240eeddfde37b02/cenc.mpd",
-        "key": "b6a51c0eb8d232c389e0d0203a6e824e:160845f30a0ec9a22783af4c29a23bd5"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
-        "key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      },
-      {
-        "title": "DAZN ITALIA - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ai3ht1lqur/out/v1/486fac5f44c540d0abe26d71687186e4/cenc.mpd",
-        "key": "757f057521f8d57618901e9a0fc6b690:be84795f84f644fea42b8e73129c73b2"
-      }
-    ]
-  },
-  {
     "id": 3227,
     "title": "1. FC Heidenheim vs Eintracht Braunschweig",
     "slug": "1.-FC-Heidenheim-vs-Eintracht-Braunschweig",
@@ -229,7 +177,7 @@
     "title": "Feyenoord vs FC Twente",
     "slug": "Feyenoord-vs-FC-Twente",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -250,7 +198,7 @@
     "title": "SC Cambuur vs FC Groningen",
     "slug": "SC-Cambuur-vs-FC-Groningen",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -285,7 +233,14 @@
       "startTimeUTC": "2026/12/20 14:00:00 +0000",
       "endTimeUTC": "2026/12/20 16:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3236,
@@ -306,7 +261,14 @@
       "startTimeUTC": "2026/12/20 14:00:00 +0000",
       "endTimeUTC": "2026/12/20 16:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3237,
@@ -327,7 +289,14 @@
       "startTimeUTC": "2026/12/20 14:00:00 +0000",
       "endTimeUTC": "2026/12/20 16:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3238,
@@ -348,7 +317,14 @@
       "startTimeUTC": "2026/12/20 14:00:00 +0000",
       "endTimeUTC": "2026/12/20 16:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3239,
@@ -369,7 +345,14 @@
       "startTimeUTC": "2026/12/20 14:00:00 +0000",
       "endTimeUTC": "2026/12/20 16:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3240,
