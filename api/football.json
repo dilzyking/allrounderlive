@@ -41,10 +41,34 @@
     },
     "dashStreams": [
       {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/udoa09zxq1/out/v1/ac56a9ebb40e4b918e8f5fd06add686e/cenc.mpd",
+        "key": "fb54afce2687321a0cffce117f6875aa:0339cf127f1c641e8e443ce8a6166bc9"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hu9gzlqs5c/out/v1/538f800302b74e4ba240eeddfde37b02/cenc.mpd",
+        "key": "b6a51c0eb8d232c389e0d0203a6e824e:160845f30a0ec9a22783af4c29a23bd5"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+        "key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
+      },
+      {
         "title": "beIN ENGLISH - AQ",
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
         "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      },
+      {
+        "title": "DAZN ITALIA - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ai3ht1lqur/out/v1/486fac5f44c540d0abe26d71687186e4/cenc.mpd",
+        "key": "757f057521f8d57618901e9a0fc6b690:be84795f84f644fea42b8e73129c73b2"
       }
     ]
   },
