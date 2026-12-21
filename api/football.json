@@ -1,79 +1,5 @@
 [
   {
-    "id": 3272,
-    "title": "Al-Ittihad vs Al-Shabab",
-    "slug": "Al-Ittihad-vs-Al-Shabab",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Al-Ittihad",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34315/image",
-      "teamB": "Al-Shabab",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/34313/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTimeIST": "2026-12-21 22:30:00 IST",
-      "endTimeIST": "2026-12-22 00:50:00 IST",
-      "startTimeUTC": "2026/12/21 17:00:00 +0000",
-      "endTimeUTC": "2026/12/21 19:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FOX SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-        "key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
-      },
-      {
-        "title": "FOX DEPORTES - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-        "key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
-      }
-    ]
-  },
-  {
-    "id": 3273,
-    "title": "Trabzonspor vs Kocaelispor",
-    "slug": "Trabzonspor-vs-Kocaelispor",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Trabzonspor",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3051/image",
-      "teamB": "Kocaelispor",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3065/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-      "startTimeIST": "2026-12-21 22:30:00 IST",
-      "endTimeIST": "2026-12-22 00:50:00 IST",
-      "startTimeUTC": "2026/12/21 17:00:00 +0000",
-      "endTimeUTC": "2026/12/21 19:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      },
-      {
-        "title": "beIN SPANISH - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
-        "key": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
-      }
-    ]
-  },
-  {
     "id": 3274,
     "title": "Rio Ave vs Benfica",
     "slug": "Rio-Ave-vs-Benfica",
@@ -209,5 +135,79 @@
       "endTimeUTC": "2026/12/21 23:05:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 3272,
+    "title": "Al-Ittihad vs Al-Shabab",
+    "slug": "Al-Ittihad-vs-Al-Shabab",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Al-Ittihad",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34315/image",
+      "teamB": "Al-Shabab",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/34313/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "startTimeIST": "2026-12-21 22:30:00 IST",
+      "endTimeIST": "2026-12-22 00:50:00 IST",
+      "startTimeUTC": "2026/12/21 17:00:00 +0000",
+      "endTimeUTC": "2026/12/21 19:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "FOX SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+        "key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
+      },
+      {
+        "title": "FOX DEPORTES - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+        "key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
+      }
+    ]
+  },
+  {
+    "id": 3273,
+    "title": "Trabzonspor vs Kocaelispor",
+    "slug": "Trabzonspor-vs-Kocaelispor",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Trabzonspor",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3051/image",
+      "teamB": "Kocaelispor",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3065/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+      "startTimeIST": "2026-12-21 22:30:00 IST",
+      "endTimeIST": "2026-12-22 00:50:00 IST",
+      "startTimeUTC": "2026/12/21 17:00:00 +0000",
+      "endTimeUTC": "2026/12/21 19:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "beIN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+      },
+      {
+        "title": "beIN ENGLISH - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+      },
+      {
+        "title": "beIN SPANISH - AQ",
+        "type": "dash",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
+        "key": "4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c"
+      }
+    ]
   }
 ]
