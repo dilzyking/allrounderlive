@@ -1,39 +1,5 @@
 [
   {
-    "id": 3275,
-    "title": "Celta Fortuna vs CD Eldense",
-    "slug": "Celta-Fortuna-vs-CD-Eldense",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Celta Fortuna",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/24336/image",
-      "teamB": "CD Eldense",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/47321/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "startTimeIST": "2026-12-22 01:00:00 IST",
-      "endTimeIST": "2026-12-22 03:20:00 IST",
-      "startTimeUTC": "2026/12/21 19:30:00 +0000",
-      "endTimeUTC": "2026/12/21 21:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2gwsguyrei/out/v1/4c8f9718bba74fdab38280709e8273cb/cenc.mpd",
-        "key": "0a82057ddd384fcc3df3c46952722ca3:cd23c443ffc6af23eb9d45c21b7cb826"
-      },
-      {
-        "title": "LaLiga Hypermotion",
-        "type": "dash",
-        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-      }
-    ]
-  },
-  {
     "id": 3276,
     "title": "Athletic Club vs Real Betis",
     "slug": "Athletic-Club-vs-Real-Betis",
@@ -168,6 +134,40 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
         "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+      }
+    ]
+  },
+  {
+    "id": 3275,
+    "title": "Celta Fortuna vs CD Eldense",
+    "slug": "Celta-Fortuna-vs-CD-Eldense",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Celta Fortuna",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/24336/image",
+      "teamB": "CD Eldense",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/47321/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "startTimeIST": "2026-12-22 01:00:00 IST",
+      "endTimeIST": "2026-12-22 03:20:00 IST",
+      "startTimeUTC": "2026/12/21 19:30:00 +0000",
+      "endTimeUTC": "2026/12/21 21:50:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2gwsguyrei/out/v1/4c8f9718bba74fdab38280709e8273cb/cenc.mpd",
+        "key": "0a82057ddd384fcc3df3c46952722ca3:cd23c443ffc6af23eb9d45c21b7cb826"
+      },
+      {
+        "title": "LaLiga Hypermotion",
+        "type": "dash",
+        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
       }
     ]
   }
