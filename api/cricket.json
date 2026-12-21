@@ -204,6 +204,40 @@
     ]
   },
   {
+    "id": 3120,
+    "title": "New Zealand Women vs Bangladesh Women",
+    "slug": "New-Zealand-Women-vs-Bangladesh-Women",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "New Zealand Women",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
+      "teamB": "Bangladesh Women",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+      "startTimeIST": "2026-12-23 03:30:29 IST",
+      "endTimeIST": "2026-12-23 11:30:34 IST",
+      "startTimeUTC": "2026/12/22 22:00:29 +0000",
+      "endTimeUTC": "2026/12/23 06:00:34 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "TNT SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+        "key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+      },
+      {
+        "title": "SonyLiv",
+        "type": "hls",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/Criclive2012/ENG/master.m3u8",
+        "key": null
+      }
+    ]
+  },
+  {
     "id": 3270,
     "title": "D3 T20 Trophy",
     "slug": "d3-t20-trophy",
@@ -283,7 +317,7 @@
     ]
   },
   {
-    "id": 3120,
+    "id": 3281,
     "title": "New Zealand Women vs Bangladesh Women",
     "slug": "New-Zealand-Women-vs-Bangladesh-Women",
     "cat": "Cricket",
