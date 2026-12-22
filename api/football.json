@@ -1,48 +1,86 @@
 [
   {
-    "id": 3278,
-    "title": "Famalicão vs FC Porto",
-    "slug": "Famalicão-vs-FC-Porto",
+    "id": 3284,
+    "title": "Sporting Braga vs Académico Viseu FC",
+    "slug": "Sporting-Braga-vs-Académico-Viseu-FC",
     "cat": "Football",
-    "status": "ended",
+    "status": "upcoming",
     "event": {
       "name": "Football",
       "category": "Football",
-      "teamA": "Famalicão",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/49531/image",
-      "teamB": "FC Porto",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3002/image",
+      "teamA": "Sporting Braga",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2999/image",
+      "teamB": "Académico Viseu FC",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/3022/image",
       "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "startTimeIST": "2026-12-22 02:15:00 IST",
-      "endTimeIST": "2026-12-22 04:35:00 IST",
-      "startTimeUTC": "2026/12/21 20:45:00 +0000",
-      "endTimeUTC": "2026/12/21 23:05:00 +0000"
+      "startTimeIST": "2026-12-23 00:15:00 IST",
+      "endTimeIST": "2026-12-23 02:35:00 IST",
+      "startTimeUTC": "2026/12/22 18:45:00 +0000",
+      "endTimeUTC": "2026/12/22 21:05:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "D SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-        "key": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
-      },
-      {
-        "title": "beIN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-        "key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-      },
-      {
-        "title": "beIN SPANISH - AQ",
-        "type": "dash",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-        "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-      },
-      {
-        "title": "SportDigital FussBall",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-        "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-      }
-    ]
+    "dashStreams": []
+  },
+  {
+    "id": 3285,
+    "title": "Mansfield Town vs Leyton Orient",
+    "slug": "Mansfield-Town-vs-Leyton-Orient",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Mansfield Town",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/70/image",
+      "teamB": "Leyton Orient",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/83/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+      "startTimeIST": "2026-12-23 01:15:00 IST",
+      "endTimeIST": "2026-12-23 03:35:00 IST",
+      "startTimeUTC": "2026/12/22 19:45:00 +0000",
+      "endTimeUTC": "2026/12/22 22:05:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 3286,
+    "title": "Sporting CP vs Estoril Praia",
+    "slug": "Sporting-CP-vs-Estoril-Praia",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Sporting CP",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3001/image",
+      "teamB": "Estoril Praia",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4500/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+      "startTimeIST": "2026-12-23 02:15:00 IST",
+      "endTimeIST": "2026-12-23 04:35:00 IST",
+      "startTimeUTC": "2026/12/22 20:45:00 +0000",
+      "endTimeUTC": "2026/12/22 23:05:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 3287,
+    "title": "Al-Ahli vs Al-Nassr",
+    "slug": "Al-Ahli-vs-Al-Nassr",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Al-Ahli",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+      "teamB": "Al-Nassr",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",
+      "startTimeIST": "2026-12-23 21:30:00 IST",
+      "endTimeIST": "2026-12-23 23:50:00 IST",
+      "startTimeUTC": "2026/12/23 16:00:00 +0000",
+      "endTimeUTC": "2026/12/23 18:20:00 +0000"
+    },
+    "dashStreams": []
   }
 ]
