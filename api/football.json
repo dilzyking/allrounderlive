@@ -1,51 +1,5 @@
 [
   {
-    "id": 3290,
-    "title": "Inter vs Lazio",
-    "slug": "Inter-vs-Lazio",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Inter",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2697/image",
-      "teamB": "Lazio",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2699/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/341/image/dark",
-      "startTimeIST": "2026-12-23 01:30:00 IST",
-      "endTimeIST": "2026-12-23 03:50:00 IST",
-      "startTimeUTC": "2026/12/22 20:00:00 +0000",
-      "endTimeUTC": "2026/12/22 22:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PREMIER SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-        "key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
-      },
-      {
-        "title": "D SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-        "key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-      },
-      {
-        "title": "ITALIA1 SPORTS - AQ",
-        "type": "dash",
-        "url": "https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd",
-        "key": "00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587"
-      },
-      {
-        "title": "SPORT1 CZ - AQ",
-        "type": "dash",
-        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
-        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-      }
-    ]
-  },
-  {
     "id": 3286,
     "title": "Sporting CP vs Estoril Praia",
     "slug": "Sporting-CP-vs-Estoril-Praia",
@@ -111,5 +65,51 @@
       "endTimeUTC": "2026/12/23 18:20:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 3290,
+    "title": "Inter vs Lazio",
+    "slug": "Inter-vs-Lazio",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Inter",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+      "teamB": "Lazio",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2699/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/341/image/dark",
+      "startTimeIST": "2026-12-23 01:30:00 IST",
+      "endTimeIST": "2026-12-23 03:50:00 IST",
+      "startTimeUTC": "2026/12/22 20:00:00 +0000",
+      "endTimeUTC": "2026/12/22 22:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "PREMIER SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+        "key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+      },
+      {
+        "title": "D SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+        "key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
+      },
+      {
+        "title": "ITALIA1 SPORTS - AQ",
+        "type": "dash",
+        "url": "https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd",
+        "key": "00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587"
+      },
+      {
+        "title": "SPORT1 CZ - AQ",
+        "type": "dash",
+        "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+        "key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+      }
+    ]
   }
 ]
