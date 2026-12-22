@@ -1,10 +1,31 @@
 [
   {
+    "id": 3287,
+    "title": "Al-Ahli vs Al-Nassr",
+    "slug": "Al-Ahli-vs-Al-Nassr",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Al-Ahli",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+      "teamB": "Al-Nassr",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",
+      "startTimeIST": "2026-12-23 21:30:00 IST",
+      "endTimeIST": "2026-12-23 23:50:00 IST",
+      "startTimeUTC": "2026/12/23 16:00:00 +0000",
+      "endTimeUTC": "2026/12/23 18:20:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
     "id": 3286,
     "title": "Sporting CP vs Estoril Praia",
     "slug": "Sporting-CP-vs-Estoril-Praia",
     "cat": "Football",
-    "status": "live",
+    "status": "ended",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -44,26 +65,5 @@
         "key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
       }
     ]
-  },
-  {
-    "id": 3287,
-    "title": "Al-Ahli vs Al-Nassr",
-    "slug": "Al-Ahli-vs-Al-Nassr",
-    "cat": "Football",
-    "status": "upcoming",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Al-Ahli",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-      "teamB": "Al-Nassr",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",
-      "startTimeIST": "2026-12-23 21:30:00 IST",
-      "endTimeIST": "2026-12-23 23:50:00 IST",
-      "startTimeUTC": "2026/12/23 16:00:00 +0000",
-      "endTimeUTC": "2026/12/23 18:20:00 +0000"
-    },
-    "dashStreams": []
   }
 ]
