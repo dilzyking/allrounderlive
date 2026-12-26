@@ -1,101 +1,5 @@
 [
   {
-    "id": 3291,
-    "title": "Aston Villa vs Leeds United",
-    "slug": "Aston-Villa-vs-Leeds-United",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Aston Villa",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/40/image",
-      "teamB": "Leeds United",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/34/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-26 18:00:00 IST",
-      "endTimeIST": "2026-12-26 20:20:00 IST",
-      "startTimeUTC": "2026/12/26 12:30:00 +0000",
-      "endTimeUTC": "2026/12/26 14:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
-        "key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
-      },
-      {
-        "title": "TNT SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-        "key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-      },
-      {
-        "title": "SKY SPORT PL - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-        "key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
-      }
-    ]
-  },
-  {
-    "id": 3292,
-    "title": "Bolton Wanderers vs Burnley",
-    "slug": "Bolton-Wanderers-vs-Burnley",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Bolton Wanderers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/5/image",
-      "teamB": "Burnley",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/6/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-26 18:00:00 IST",
-      "endTimeIST": "2026-12-26 20:20:00 IST",
-      "startTimeUTC": "2026/12/26 12:30:00 +0000",
-      "endTimeUTC": "2026/12/26 14:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bzagxy80be/out/v1/eb6c7ad097144b529152576ff7077457/cenc.mpd",
-        "key": "957c5dc5a71853cefbebc36c066c4acb:37ba19f7329c1f8a870b62f582eb1148"
-      }
-    ]
-  },
-  {
-    "id": 3293,
-    "title": "Sheffield United vs Middlesbrough",
-    "slug": "Sheffield-United-vs-Middlesbrough",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Sheffield United",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/15/image",
-      "teamB": "Middlesbrough",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/36/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-26 18:00:00 IST",
-      "endTimeIST": "2026-12-26 20:20:00 IST",
-      "startTimeUTC": "2026/12/26 12:30:00 +0000",
-      "endTimeUTC": "2026/12/26 14:50:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/j3q9ojemm5/out/v1/f9e4e9a5bdb0421a92c4b6d0fa179ceb/cenc.mpd",
-        "key": "7f6d4db792993d25518c8ef82acf786d:a1a94c12f958edad94fe7025e707ccc9"
-      }
-    ]
-  },
-  {
     "id": 3294,
     "title": "Blackburn Rovers vs Birmingham City",
     "slug": "Blackburn-Rovers-vs-Birmingham-City",
@@ -114,7 +18,14 @@
       "startTimeUTC": "2026/12/26 15:00:00 +0000",
       "endTimeUTC": "2026/12/26 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3295,
@@ -135,7 +46,14 @@
       "startTimeUTC": "2026/12/26 15:00:00 +0000",
       "endTimeUTC": "2026/12/26 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3296,
@@ -156,7 +74,14 @@
       "startTimeUTC": "2026/12/26 15:00:00 +0000",
       "endTimeUTC": "2026/12/26 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3297,
@@ -177,7 +102,14 @@
       "startTimeUTC": "2026/12/26 15:00:00 +0000",
       "endTimeUTC": "2026/12/26 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3298,
@@ -198,7 +130,14 @@
       "startTimeUTC": "2026/12/26 15:00:00 +0000",
       "endTimeUTC": "2026/12/26 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3299,
@@ -219,7 +158,14 @@
       "startTimeUTC": "2026/12/26 15:00:00 +0000",
       "endTimeUTC": "2026/12/26 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3300,
@@ -240,7 +186,14 @@
       "startTimeUTC": "2026/12/26 15:00:00 +0000",
       "endTimeUTC": "2026/12/26 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3301,
@@ -261,7 +214,14 @@
       "startTimeUTC": "2026/12/26 15:00:00 +0000",
       "endTimeUTC": "2026/12/26 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3302,
@@ -282,7 +242,14 @@
       "startTimeUTC": "2026/12/26 15:00:00 +0000",
       "endTimeUTC": "2026/12/26 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3303,
@@ -303,7 +270,14 @@
       "startTimeUTC": "2026/12/26 15:00:00 +0000",
       "endTimeUTC": "2026/12/26 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3304,
@@ -324,7 +298,14 @@
       "startTimeUTC": "2026/12/26 15:00:00 +0000",
       "endTimeUTC": "2026/12/26 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3305,
@@ -345,7 +326,14 @@
       "startTimeUTC": "2026/12/26 15:00:00 +0000",
       "endTimeUTC": "2026/12/26 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3306,
@@ -366,7 +354,14 @@
       "startTimeUTC": "2026/12/26 15:00:00 +0000",
       "endTimeUTC": "2026/12/26 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3307,
@@ -387,7 +382,14 @@
       "startTimeUTC": "2026/12/26 15:00:00 +0000",
       "endTimeUTC": "2026/12/26 17:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "CRICFy LIVE",
+        "type": "hls",
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3308,
