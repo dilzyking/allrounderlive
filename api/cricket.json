@@ -52,64 +52,6 @@
     ]
   },
   {
-    "id": 3318,
-    "title": "Perth Scorchers vs Melbourne Stars",
-    "slug": "Perth-Scorchers-vs-Melbourne-Stars",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Perth Scorchers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
-      "teamB": "Melbourne Stars",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-      "startTimeIST": "2026-12-26 15:45:00 IST",
-      "endTimeIST": "2026-12-26 19:45:00 IST",
-      "startTimeUTC": "2026/12/26 10:15:00 +0000",
-      "endTimeUTC": "2026/12/26 14:15:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "WILLOW - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gweo0mnz4r/out/v1/118fa41981c74ccd8ea82bf5df7ffd43/cenc.mpd",
-        "key": "c183b682e506fb8d1b22cda9ea3f41b4:02588125b3b7f51492a4fc1592659305"
-      },
-      {
-        "title": "WILLOW - ALT",
-        "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/gweo0mnz4r/out/v1/118fa41981c74ccd8ea82bf5df7ffd43/cenc.mpd",
-        "key": "c183b682e506fb8d1b22cda9ea3f41b4:02588125b3b7f51492a4fc1592659305"
-      },
-      {
-        "title": "TEN SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "PTV SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "EUROSPORT HD",
-        "type": "hls",
-        "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-        "key": null
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 3320,
     "title": "D3 T20 Trophy",
     "slug": "d3-t20-trophy",
