@@ -230,7 +230,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(a)p
 <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Main menu" inert>
   <div class="dr-head"><a href="#" aria-label="MATCHDEKHO"><img src="https://imgh.in/host/bfpz0q" alt="MATCHDEKHO"></a><button class="dclose" type="button" aria-label="Close menu">&times;</button></div>
   <nav class="dr-nav" aria-label="Sections">
-    <a class="dr-item cur" href="#">Home</a><a class="dr-item" href="#">Schedule</a><a class="dr-item" href="#channels">Cricket</a><a class="dr-item" href="#">Football</a><a class="dr-item" href="#">Formula 1</a><a class="dr-item" href="#">All Sports</a><a class="dr-item" href="#">Offers</a><a class="dr-item" href="#">Help &amp; Support</a>
+    <a class="dr-item cur" href="#">Home</a><a class="dr-item" href="#">Schedule</a><a class="dr-item" href="#channels">Cricket</a><a class="dr-item" href="#">Football</a><a class="dr-item" href="#">Formula 1</a><a class="dr-item" href="#">All Sports</a><a class="dr-item" href="#">Offers</a><a class="dr-item" href="#">Help & Support</a>
   </nav>
   <div class="dr-foot"><a class="dr-login" href="#">Sign in / Sign up</a></div>
 </aside>
@@ -255,14 +255,14 @@ const $=s=>document.querySelector(s);
 const WA_CHANNEL='https://whatsapp.com/channel/0029Vb99cQ95K3zXgZsecR29';
 const WHATSAPP_CHAT='https://w.app/balajinew1'; // <-- put your WhatsApp number here (country code + number, no + or spaces)
 const channels=[
-{name:'Hindi',url:'https://allrounder3-0.pages.dev/cricket/sony-3',logo:'EUR'},
+{name:'EURO',url:'https://allrounder3-0.pages.dev/cricket/sony-3',logo:'EUR'},
 {name:'Iphone Wale',url:'https://fifa-world-cup-live.pages.dev/ios.html',logo:'IOS'},
-  {name:'English,url:'https://allrounder3-0.pages.dev/eng',logo:'FC'},
+  {name:'Fancode',url:'https://allrounder3-0.pages.dev/eng',logo:'FC'},
 
-{name:'Willow',url:'https://allrounder3-0.pages.dev/cricket/willow',logo:'WL'}
-
+{name:'Willow',url:'https://allrounder3-0.pages.dev/cricket/willow',logo:'WL'},
+{name:'TNT',url:'https://allrounder3-0.pages.dev/cricket/tnt',logo:'TNT'}
 ];
-const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&','<':'<','>':'>','"':'"',"'":'&#39;'}[c]));
 
 /* Channels + player switching */
 const grid=$('#channelsGrid'),player=$('#matchPlayer');
