@@ -554,6 +554,22 @@ html.lock { overflow: hidden; }
   </div>
 </section>
 
+<section id="aboutSite" style="max-width:900px;margin:32px auto;padding:0 16px;line-height:1.6">
+<h2></h2><p></p>
+<h3>Which sports can I follow here?</h3><p>Browse the <a href="#cricket">cricket</a>, <a href="#football">football</a> and <a href="#worldSportsSection">world sports</a> sections.</p>
+<h3>Where do I find today’s matches?</h3><p>Open the sport you want and check its match list for fixtures and timings.</p>
+</section>
+<script>
+(function(){
+  var about={"AllrounderLive":"AllrounderLive puts cricket and football together, so you can check international series and league matches from one page.",
+  "AlrounderLive":"AlrounderLive is for fans who follow live cricket and football, including Big Bash, ILT20 and international tours.",
+  "Match Dekho":"Match Dekho, or MatchDekho, helps you find aaj ka match quickly, with fixtures, schedules and highlights.",
+  "Foot Dekho":"FootDekho, also written Foot Dekho, is an all-sports page. Despite the name, it covers cricket and other sports as well as football."};
+  var s=document.getElementById("aboutSite");
+  s.querySelector("h2").textContent="About "+site.name;
+  s.querySelector("p").textContent=about[site.name]||"";
+})();
+</script>
 <footer class="md-footer" id="matchdekhoFooter" aria-label="AllrounderLive footer">
   <div class="mf-accent" aria-hidden="true"></div>
   <div class="mf-container">
