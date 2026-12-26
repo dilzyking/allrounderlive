@@ -4,7 +4,7 @@
     "title": "Blackburn Rovers vs Birmingham City",
     "slug": "Blackburn-Rovers-vs-Birmingham-City",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -20,10 +20,16 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ybshfot6my/out/v1/52c57ce3836e424586019399509bcc14/cenc.mpd",
+        "key": "9f02dd497f6e9000b8b3071ac67a4569:7f17f32cce1c034c543894fe57f3e0cf"
+      },
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0yj34fcf1z/out/v1/9ce3b61d85554af1b728b379a7c380b8/cenc.mpd",
+        "key": "2d3233004eae0b1f37014361c91e3fab:913d93a33feea22e91a67f2561540cf1"
       }
     ]
   },
@@ -32,7 +38,7 @@
     "title": "Cardiff City vs Millwall",
     "slug": "Cardiff-City-vs-Millwall",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -46,21 +52,14 @@
       "startTimeUTC": "2026/12/26 15:00:00 +0000",
       "endTimeUTC": "2026/12/26 17:20:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 3296,
     "title": "Charlton Athletic vs Southampton",
     "slug": "Charlton-Athletic-vs-Southampton",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -88,7 +87,7 @@
     "title": "Everton vs Sunderland",
     "slug": "Everton-vs-Sunderland",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -116,7 +115,7 @@
     "title": "Fulham vs Brighton & Hove Albion",
     "slug": "Fulham-vs-Brighton-&-Hove-Albion",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -144,7 +143,7 @@
     "title": "Ipswich Town vs Brentford",
     "slug": "Ipswich-Town-vs-Brentford",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -164,6 +163,12 @@
         "type": "dash",
         "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/59wbkak6fy/out/v1/4da9b7d2b1414cb28afd976da2c3b840/cenc.mpd",
         "key": "73a998b36bfb6837c7e9a4881703f4e2:4d8c2ade1b96c86bb5a5c3d8c562ebd2"
+      },
+      {
+        "title": "SKY SPORT PL - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hyp8tlzaqp/out/v1/995e12d465c24be991d3be61d911f3b5/cenc.mpd",
+        "key": "8cd50695fb14e27dfd8908637f1da467:2bbe80619ec5e303ef1b79781bf3b757"
       }
     ]
   },
@@ -172,7 +177,7 @@
     "title": "Lincoln City vs West Bromwich Albion",
     "slug": "Lincoln-City-vs-West-Bromwich-Albion",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -193,7 +198,7 @@
     "title": "Portsmouth vs Watford",
     "slug": "Portsmouth-vs-Watford",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -214,7 +219,7 @@
     "title": "Preston North End vs Derby County",
     "slug": "Preston-North-End-vs-Derby-County",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -235,7 +240,7 @@
     "title": "Queens Park Rangers vs Bristol City",
     "slug": "Queens-Park-Rangers-vs-Bristol-City",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -256,7 +261,7 @@
     "title": "Stoke City vs Wrexham",
     "slug": "Stoke-City-vs-Wrexham",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -284,7 +289,7 @@
     "title": "Tottenham Hotspur vs Bournemouth",
     "slug": "Tottenham-Hotspur-vs-Bournemouth",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -312,7 +317,7 @@
     "title": "West Ham United vs Norwich City",
     "slug": "West-Ham-United-vs-Norwich-City",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -340,7 +345,7 @@
     "title": "Wolverhampton vs Swansea City",
     "slug": "Wolverhampton-vs-Swansea-City",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
