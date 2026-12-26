@@ -82,39 +82,5 @@
       "endTimeUTC": "2026/12/27 21:20:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 3309,
-    "title": "Newcastle United vs Manchester City",
-    "slug": "Newcastle-United-vs-Manchester-City",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Newcastle United",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/39/image",
-      "teamB": "Manchester City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/17/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-27 01:30:00 IST",
-      "endTimeIST": "2026-12-27 03:50:00 IST",
-      "startTimeUTC": "2026/12/26 20:00:00 +0000",
-      "endTimeUTC": "2026/12/26 22:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SKY SPORT PL - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-        "key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
-      },
-      {
-        "title": "SKY SPORTS EPL",
-        "type": "hls",
-        "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
-        "key": null
-      }
-    ]
   }
 ]
