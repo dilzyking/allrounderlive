@@ -52,64 +52,6 @@
     ]
   },
   {
-    "id": 3319,
-    "title": "Sydney Thunder vs Melbourne Renegades",
-    "slug": "Sydney-Thunder-vs-Melbourne-Renegades",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Sydney Thunder",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-      "teamB": "Melbourne Renegades",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-      "startTimeIST": "2026-12-27 13:45:00 IST",
-      "endTimeIST": "2026-12-27 17:45:00 IST",
-      "startTimeUTC": "2026/12/27 08:15:00 +0000",
-      "endTimeUTC": "2026/12/27 12:15:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "WILLOW - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
-        "key": "00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
-      },
-      {
-        "title": "WILLOW - ALT",
-        "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
-        "key": "00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
-      },
-      {
-        "title": "TEN SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "PTV SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "EUROSPORT HD",
-        "type": "hls",
-        "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-        "key": null
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 3125,
     "title": "India vs Sri Lanka",
     "slug": "India-vs-Sri-Lanka",
@@ -318,5 +260,63 @@
       "endTimeUTC": "2026/12/29 20:00:48 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 3319,
+    "title": "Sydney Thunder vs Melbourne Renegades",
+    "slug": "Sydney-Thunder-vs-Melbourne-Renegades",
+    "cat": "Cricket",
+    "status": "ended",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Sydney Thunder",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+      "teamB": "Melbourne Renegades",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTimeIST": "2026-12-27 13:45:00 IST",
+      "endTimeIST": "2026-12-27 17:45:00 IST",
+      "startTimeUTC": "2026/12/27 08:15:00 +0000",
+      "endTimeUTC": "2026/12/27 12:15:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "WILLOW - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
+        "key": "00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
+      },
+      {
+        "title": "WILLOW - ALT",
+        "type": "dash",
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
+        "key": "00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
+      },
+      {
+        "title": "TEN SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "PTV SPORTS HD",
+        "type": "hls",
+        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+        "key": null
+      },
+      {
+        "title": "EUROSPORT HD",
+        "type": "hls",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+        "key": null
+      },
+      {
+        "title": "TAPMAD - AQ",
+        "type": "hls",
+        "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+        "key": null
+      }
+    ]
   }
 ]
