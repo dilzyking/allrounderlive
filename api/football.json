@@ -44,7 +44,7 @@
     "title": "Manchester United vs Nottingham Forest",
     "slug": "Manchester-United-vs-Nottingham-Forest",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -60,16 +60,10 @@
     },
     "dashStreams": [
       {
-        "title": "NBC SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
-        "key": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e"
-      },
-      {
         "title": "FUBO SPORTS - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
-        "key": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/itjhs51zwz/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
+        "key": "33a514cea613d87ff9d66a631f479375:25bd84bc83618efcff6d3267bc578cc8"
       },
       {
         "title": "SKY SPORT PL - AQ",
