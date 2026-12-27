@@ -1,45 +1,5 @@
 [
   {
-    "id": 3310,
-    "title": "Coventry City vs Chelsea",
-    "slug": "Coventry-City-vs-Chelsea",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Coventry City",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/11/image",
-      "teamB": "Chelsea",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2026-12-27 19:30:00 IST",
-      "endTimeIST": "2026-12-27 21:50:00 IST",
-      "startTimeUTC": "2026/12/27 14:00:00 +0000",
-      "endTimeUTC": "2026/12/27 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mibl1kagx8/out/v1/38d1a6a0ee4e4ff2aa8b760d07cabb9e/cenc.mpd",
-        "key": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
-      },
-      {
-        "title": "SKY SPORT PL - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-        "key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
-      },
-      {
-        "title": "SKY SPORTS EPL",
-        "type": "hls",
-        "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 3313,
     "title": "Al-Nassr vs Al Wasl",
     "slug": "Al-Nassr-vs-Al-Wasl",
