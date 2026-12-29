@@ -199,34 +199,6 @@
     "dashStreams": []
   },
   {
-    "id": 3350,
-    "title": "Birmingham City vs Cardiff City",
-    "slug": "Birmingham-City-vs-Cardiff-City",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Birmingham City",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
-      "teamB": "Cardiff City",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-30 01:30:00 IST",
-      "endTimeIST": "2026-12-30 03:50:00 IST",
-      "startTimeUTC": "2026/12/29 20:00:00 +0000",
-      "endTimeUTC": "2026/12/29 22:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/br0p9osscz/out/v1/2424310b7fff48f7863c58b1851478c6/cenc.mpd",
-        "key": "cfb8b6d5ced98afe9a52f059cf735e86:4cc241fe801e10a27a20c3326d6109d5"
-      }
-    ]
-  },
-  {
     "id": 3351,
     "title": "Everton vs Manchester City",
     "slug": "Everton-vs-Manchester-City",
