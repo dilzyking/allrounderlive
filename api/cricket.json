@@ -1,39 +1,5 @@
 [
   {
-    "id": 3320,
-    "title": "D3 T20 Trophy",
-    "slug": "d3-t20-trophy",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "D3 T20",
-      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "teamB": "D3 T20",
-      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "startTimeIST": "2026-12-29 17:30:04 IST",
-      "endTimeIST": "2026-12-29 22:00:11 IST",
-      "startTimeUTC": "2026/12/29 12:00:04 +0000",
-      "endTimeUTC": "2026/12/29 16:30:11 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "T SPORTS HD",
-        "type": "hls",
-        "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-        "key": null
-      },
-      {
-        "title": "T SPORTS - LQ",
-        "type": "hls",
-        "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 3324,
     "title": "South Africa Women vs India Women",
     "slug": "South-Africa-Women-vs-India-Women",
@@ -163,6 +129,40 @@
       "endTimeUTC": "2026/12/30 12:15:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 3320,
+    "title": "D3 T20 Trophy",
+    "slug": "d3-t20-trophy",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "D3 T20",
+      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "teamB": "D3 T20",
+      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "startTimeIST": "2026-12-30 17:30:08 IST",
+      "endTimeIST": "2026-12-30 22:00:11 IST",
+      "startTimeUTC": "2026/12/30 12:00:08 +0000",
+      "endTimeUTC": "2026/12/30 16:30:11 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "T SPORTS HD",
+        "type": "hls",
+        "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+        "key": null
+      },
+      {
+        "title": "T SPORTS - LQ",
+        "type": "hls",
+        "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3368,
