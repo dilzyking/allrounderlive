@@ -1,45 +1,5 @@
 [
   {
-    "id": 3337,
-    "title": "Wrexham vs Blackburn Rovers",
-    "slug": "Wrexham-vs-Blackburn-Rovers",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Wrexham",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
-      "teamB": "Blackburn Rovers",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/46/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTimeIST": "2026-12-29 23:30:00 IST",
-      "endTimeIST": "2026-12-30 01:50:00 IST",
-      "startTimeUTC": "2026/12/29 18:00:00 +0000",
-      "endTimeUTC": "2026/12/29 20:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d1llpvv8n6/out/v1/0a69cedf167b49b1ac3a353b3421ea15/cenc.mpd",
-        "key": "659aee08881789d54ea5a07541378b1d:34011b9b2ed78e46363d882c101293e8"
-      },
-      {
-        "title": "PARAMOUNT+ - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zavlpgt2tt/out/v1/49eeda41feb34437acc4bc25f815b7d1/cenc.mpd",
-        "key": "3cb07211c4e4bc2075c4f0c179f92fc7:d9ce82f47cc16935a741791ef565926c"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-        "key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-      }
-    ]
-  },
-  {
     "id": 3338,
     "title": "Casa Pia vs Famalicão",
     "slug": "Casa-Pia-vs-Famalicão",
@@ -397,7 +357,7 @@
     "title": "Birmingham City vs Cardiff City",
     "slug": "Birmingham-City-vs-Cardiff-City",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
