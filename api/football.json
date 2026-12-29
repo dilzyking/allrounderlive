@@ -153,7 +153,14 @@
       "startTimeUTC": "2026/12/29 19:45:00 +0000",
       "endTimeUTC": "2026/12/29 22:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live.vivo155.com/live/sd-1-4563780.m3u8?txSecret=8fd62798f91b4125fb6aac2439f1ab74&txTime=6B342073",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3342,
@@ -264,7 +271,14 @@
       "startTimeUTC": "2026/12/29 19:45:00 +0000",
       "endTimeUTC": "2026/12/29 22:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live.vivo155.com/live/sd-1-4563784.m3u8?txSecret=edeafd6d7b74345c9b96dce8a2a8d00c&txTime=6B3421D9",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3346,
@@ -285,7 +299,14 @@
       "startTimeUTC": "2026/12/29 19:45:00 +0000",
       "endTimeUTC": "2026/12/29 22:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live.vivo155.com/live/sd-1-4563785.m3u8?txSecret=45216c14c5ed7e65ff03616d56540f65&txTime=6B34221B",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3347,
@@ -362,7 +383,14 @@
       "startTimeUTC": "2026/12/29 19:45:00 +0000",
       "endTimeUTC": "2026/12/29 22:05:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "HD SERVER",
+        "type": "hls",
+        "url": "https://live.vivo155.com/live/sd-1-4563788.m3u8?txSecret=48658d9da32924d300534d97ab33b79d&txTime=6B342268",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3350,
