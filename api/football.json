@@ -399,7 +399,14 @@
       "startTimeUTC": "2026/12/29 20:00:00 +0000",
       "endTimeUTC": "2026/12/29 22:20:00 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/br0p9osscz/out/v1/2424310b7fff48f7863c58b1851478c6/cenc.mpd",
+        "key": "cfb8b6d5ced98afe9a52f059cf735e86:4cc241fe801e10a27a20c3326d6109d5"
+      }
+    ]
   },
   {
     "id": 3351,
