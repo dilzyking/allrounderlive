@@ -1,39 +1,5 @@
 [
   {
-    "id": 3320,
-    "title": "D3 T20 Trophy",
-    "slug": "d3-t20-trophy",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "D3 T20",
-      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "teamB": "D3 T20",
-      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "startTimeIST": "2026-12-30 17:30:08 IST",
-      "endTimeIST": "2026-12-30 22:00:11 IST",
-      "startTimeUTC": "2026/12/30 12:00:08 +0000",
-      "endTimeUTC": "2026/12/30 16:30:11 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "T SPORTS HD",
-        "type": "hls",
-        "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-        "key": null
-      },
-      {
-        "title": "T SPORTS - LQ",
-        "type": "hls",
-        "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 3324,
     "title": "South Africa Women vs India Women",
     "slug": "South-Africa-Women-vs-India-Women",
@@ -56,14 +22,14 @@
       {
         "title": "WILLOW - AQ",
         "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd",
-        "key": "be6c318b606777398d364144d1242338:5135a0da31b6eb9da57a52744164f681"
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6wmgphjhcf/out/v1/40267886357f46538b99e2feac7cd896/cenc.mpd",
+        "key": "31ec9241115d814ae6ec4bcc27e7d39e:6ec72aa63bf4885a7a5d014cb5a4f14a"
       },
       {
         "title": "WILLOW - ALT",
         "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd",
-        "key": "be6c318b606777398d364144d1242338:5135a0da31b6eb9da57a52744164f681"
+        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/6wmgphjhcf/out/v1/40267886357f46538b99e2feac7cd896/cenc.mpd",
+        "key": "31ec9241115d814ae6ec4bcc27e7d39e:6ec72aa63bf4885a7a5d014cb5a4f14a"
       },
       {
         "title": "A SPORTS HD",
@@ -81,6 +47,40 @@
         "title": "HOTSTAR ENG - IN",
         "type": "hls",
         "url": "https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026/master_ap.m3u8?a=ns&hdnea=exp=1798644621~acl=/hls/live/2123181/inallow-indvssa-2026/eng/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026~ttl=86400~type=free~data=ip=6ieWHcASKohlQQgb3vas1P-userid=k0AmaRho544WTJeq7s4mVOe1tLKrdCweWL5EpCFBviGg-did=74QTpt8i0CVx3aEDdiOXkq-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=10efc950c4c4f72bb841fde86991383a3b73b923698912010405e33e6c1adf32",
+        "key": null
+      }
+    ]
+  },
+  {
+    "id": 3320,
+    "title": "D3 T20 Trophy",
+    "slug": "d3-t20-trophy",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "D3 T20",
+      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "teamB": "D3 T20",
+      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "startTimeIST": "2026-12-31 12:00:30 IST",
+      "endTimeIST": "2026-12-31 22:00:33 IST",
+      "startTimeUTC": "2026/12/31 06:30:30 +0000",
+      "endTimeUTC": "2026/12/31 16:30:33 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "T SPORTS HD",
+        "type": "hls",
+        "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+        "key": null
+      },
+      {
+        "title": "T SPORTS - LQ",
+        "type": "hls",
+        "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
         "key": null
       }
     ]
