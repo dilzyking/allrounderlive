@@ -20,10 +20,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "SKY SPORT PL - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
+        "key": "e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f"
       }
     ]
   },
@@ -46,14 +46,7 @@
       "startTimeUTC": "2026/12/30 19:30:00 +0000",
       "endTimeUTC": "2026/12/30 21:50:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 3356,
@@ -74,14 +67,7 @@
       "startTimeUTC": "2026/12/30 19:30:00 +0000",
       "endTimeUTC": "2026/12/30 21:50:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 3357,
@@ -102,14 +88,7 @@
       "startTimeUTC": "2026/12/30 19:30:00 +0000",
       "endTimeUTC": "2026/12/30 21:50:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 3358,
@@ -130,14 +109,7 @@
       "startTimeUTC": "2026/12/30 19:30:00 +0000",
       "endTimeUTC": "2026/12/30 21:50:00 +0000"
     },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
-      }
-    ]
+    "dashStreams": []
   },
   {
     "id": 3359,
