@@ -545,7 +545,15 @@ html.lock { overflow: hidden; }
     <button type="button" class="arrow next" id="cricketLiveNext" aria-label="Next cricket matches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 4 8 8-8 8"></path></svg></button>
   </div>
 </section>
-
+  
+<section class="live sonyliv-live-section" id="sonyliv" aria-label="SonyLIV live matches">
+  <h2 class="section-title">SonyLIV</h2>
+  <div class="live-rail">
+    <div class="rail" id="sonyLiveTrack" aria-busy="false"></div>
+    <button type="button" class="arrow prev" id="sonyLiveArrowLeft" aria-label="Previous SonyLIV matches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4-8 8 8 8"/></svg></button>
+    <button type="button" class="arrow next" id="sonyLiveArrowRight" aria-label="Next SonyLIV matches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 4 8 8-8 8"/></svg></button>
+  </div>
+</section>
 <section class="live prime-live-section" id="primevideo" aria-label="Prime Video live matches">
   <h2 class="section-title">Prime Video</h2>
   <div class="live-rail">
@@ -564,14 +572,7 @@ html.lock { overflow: hidden; }
   </div>
 </section>
 
-<section class="live sonyliv-live-section" id="sonyliv" aria-label="SonyLIV live matches">
-  <h2 class="section-title">SonyLIV</h2>
-  <div class="live-rail">
-    <div class="rail" id="sonyLiveTrack" aria-busy="false"></div>
-    <button type="button" class="arrow prev" id="sonyLiveArrowLeft" aria-label="Previous SonyLIV matches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4-8 8 8 8"/></svg></button>
-    <button type="button" class="arrow next" id="sonyLiveArrowRight" aria-label="Next SonyLIV matches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 4 8 8-8 8"/></svg></button>
-  </div>
-</section>
+
 
 <section class="live fancode-live-section" id="fancodeSection" aria-label="FanCode matches">
   <h2 class="section-title">FanCode</h2>
@@ -582,20 +583,9 @@ html.lock { overflow: hidden; }
   </div>
 </section>
 
-<section class="live world-sports-section" id="worldSportsSection" aria-label="World Sports matches">
-  <h2 class="section-title">World Sports</h2>
-  <div class="live-rail">
-    <div class="rail" id="worldSportsTrack" aria-busy="false"></div>
-    <button type="button" class="arrow prev" id="worldSportsArrowLeft" aria-label="Previous World Sports matches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4-8 8 8 8"/></svg></button>
-    <button type="button" class="arrow next" id="worldSportsArrowRight" aria-label="Next World Sports matches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 4 8 8-8 8"/></svg></button>
-  </div>
-</section>
 
-<section id="aboutSite" style="max-width:900px;margin:32px auto;padding:0 16px;line-height:1.6">
-<h2></h2><p></p>
-<h3>Which sports can I follow here?</h3><p>Browse the <a href="#cricket">cricket</a>, <a href="#football">football</a> and <a href="#worldSportsSection">world sports</a> sections.</p>
-<h3>Where do I find today’s matches?</h3><p>Open the sport you want and check its match list for fixtures and timings.</p>
-</section>
+
+
 <script>
 (function(){
   var about={"AllrounderLive":"Looking for All Rounder Live cricket or Allrounder Live? You are in the right place. AllrounderLive puts cricket and football together, so you can check international series and league matches from one page.",
