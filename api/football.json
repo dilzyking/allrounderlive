@@ -1,45 +1,5 @@
 [
   {
-    "id": 3373,
-    "title": "Al-Ittihad vs Al-Taawoun",
-    "slug": "Al-Ittihad-vs-Al-Taawoun",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Al-Ittihad",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34315/image",
-      "teamB": "Al-Taawoun",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/56021/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTimeIST": "2026-12-31 22:30:00 IST",
-      "endTimeIST": "2027-01-01 00:50:00 IST",
-      "startTimeUTC": "2026/12/31 17:00:00 +0000",
-      "endTimeUTC": "2026/12/31 19:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/txeqcabf8x/out/v1/92e464b8d85f4909a0fb036b4d6f09b1/cenc.mpd",
-        "key": "ebba618c9afd4dc7939ea1e010f7e30a:a9dc79b0fa8a78b826796c59b3532159"
-      },
-      {
-        "title": "FOX DEPORTES - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-        "key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
-      },
-      {
-        "title": "FOX SOCCER+ HD",
-        "type": "dash",
-        "url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
-        "key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
-      }
-    ]
-  },
-  {
     "id": 3375,
     "title": "Millwall vs Wolverhampton",
     "slug": "Millwall-vs-Wolverhampton",
@@ -920,5 +880,45 @@
       "endTimeUTC": "2027/01/02 22:50:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 3373,
+    "title": "Al-Ittihad vs Al-Taawoun",
+    "slug": "Al-Ittihad-vs-Al-Taawoun",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Al-Ittihad",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34315/image",
+      "teamB": "Al-Taawoun",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/56021/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+      "startTimeIST": "2026-12-31 22:30:00 IST",
+      "endTimeIST": "2027-01-01 00:50:00 IST",
+      "startTimeUTC": "2026/12/31 17:00:00 +0000",
+      "endTimeUTC": "2026/12/31 19:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "DAZN SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/txeqcabf8x/out/v1/92e464b8d85f4909a0fb036b4d6f09b1/cenc.mpd",
+        "key": "ebba618c9afd4dc7939ea1e010f7e30a:a9dc79b0fa8a78b826796c59b3532159"
+      },
+      {
+        "title": "FOX DEPORTES - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+        "key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
+      },
+      {
+        "title": "FOX SOCCER+ HD",
+        "type": "dash",
+        "url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
+        "key": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
+      }
+    ]
   }
 ]
