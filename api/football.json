@@ -50,7 +50,7 @@
     "title": "Burnley vs Sheffield United",
     "slug": "Burnley-vs-Sheffield-United",
     "cat": "Football",
-    "status": "upcoming",
+    "status": "live",
     "event": {
       "name": "Football",
       "category": "Football",
@@ -65,6 +65,12 @@
       "endTimeUTC": "2027/01/01 19:50:00 +0000"
     },
     "dashStreams": [
+      {
+        "title": "PARAMOUNT+ - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f6db8pyvew/out/v1/80e3d72d6f5c4c72bcb4b494500ac2cb/cenc.mpd",
+        "key": "8676cffdf0752fe572c5adb320ee476e:547c5d4d16df8225c1a7d09930ab3e20"
+      },
       {
         "title": "beIN ENGLISH - AQ",
         "type": "dash",
