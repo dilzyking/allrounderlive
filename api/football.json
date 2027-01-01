@@ -883,33 +883,5 @@
       "endTimeUTC": "2027/01/02 22:50:00 +0000"
     },
     "dashStreams": []
-  },
-  {
-    "id": 3389,
-    "title": "Neom SC vs Al-Ahli",
-    "slug": "Neom-SC-vs-Al-Ahli",
-    "cat": "Football",
-    "status": "ended",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Neom SC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/530631/image",
-      "teamB": "Al-Ahli",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTimeIST": "2027-01-01 19:30:00 IST",
-      "endTimeIST": "2027-01-01 21:50:00 IST",
-      "startTimeUTC": "2027/01/01 14:00:00 +0000",
-      "endTimeUTC": "2027/01/01 16:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "SportDigital FussBall",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-        "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-      }
-    ]
   }
 ]
