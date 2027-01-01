@@ -1,51 +1,5 @@
 [
   {
-    "id": 3387,
-    "title": "Leeds United vs Everton",
-    "slug": "Leeds-United-vs-Everton",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Leeds United",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34/image",
-      "teamB": "Everton",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTimeIST": "2027-01-02 01:30:00 IST",
-      "endTimeIST": "2027-01-02 03:50:00 IST",
-      "startTimeUTC": "2027/01/01 20:00:00 +0000",
-      "endTimeUTC": "2027/01/01 22:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "FOX SPORTS PL - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd",
-        "key": "8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297"
-      },
-      {
-        "title": "FUBO SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
-        "key": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1"
-      },
-      {
-        "title": "SKY SPORT PL - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-        "key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
-      },
-      {
-        "title": "SKY SPORTS EPL",
-        "type": "hls",
-        "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 3391,
     "title": "Cagliari vs Genoa",
     "slug": "Cagliari-vs-Genoa",
@@ -590,5 +544,51 @@
       "endTimeUTC": "2027/01/02 22:50:00 +0000"
     },
     "dashStreams": []
+  },
+  {
+    "id": 3387,
+    "title": "Leeds United vs Everton",
+    "slug": "Leeds-United-vs-Everton",
+    "cat": "Football",
+    "status": "ended",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Leeds United",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/34/image",
+      "teamB": "Everton",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "startTimeIST": "2027-01-02 01:30:00 IST",
+      "endTimeIST": "2027-01-02 03:50:00 IST",
+      "startTimeUTC": "2027/01/01 20:00:00 +0000",
+      "endTimeUTC": "2027/01/01 22:20:00 +0000"
+    },
+    "dashStreams": [
+      {
+        "title": "FOX SPORTS PL - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd",
+        "key": "8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297"
+      },
+      {
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
+        "key": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1"
+      },
+      {
+        "title": "SKY SPORT PL - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
+        "key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
+      },
+      {
+        "title": "SKY SPORTS EPL",
+        "type": "hls",
+        "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
+        "key": null
+      }
+    ]
   }
 ]
