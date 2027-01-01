@@ -82,7 +82,14 @@
       "startTimeUTC": "2027/01/01 07:45:38 +0000",
       "endTimeUTC": "2027/01/01 17:00:46 +0000"
     },
-    "dashStreams": []
+    "dashStreams": [
+      {
+        "title": "T SPORTS - LQ",
+        "type": "hls",
+        "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
+        "key": null
+      }
+    ]
   },
   {
     "id": 3370,
