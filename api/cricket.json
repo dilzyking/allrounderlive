@@ -1,69 +1,5 @@
 [
   {
-    "id": 3369,
-    "title": "Melbourne Renegades vs Sydney Sixers",
-    "slug": "Melbourne-Renegades-vs-Sydney-Sixers",
-    "cat": "Cricket",
-    "status": "live",
-    "event": {
-      "name": "Cricket",
-      "category": "Cricket",
-      "teamA": "Melbourne Renegades",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-      "teamB": "Sydney Sixers",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187764/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-      "startTimeIST": "2027-01-01 10:30:00 IST",
-      "endTimeIST": "2027-01-01 14:30:00 IST",
-      "startTimeUTC": "2027/01/01 05:00:00 +0000",
-      "endTimeUTC": "2027/01/01 09:00:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "WILLOW - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd",
-        "key": "9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831"
-      },
-      {
-        "title": "FOX SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
-        "key": "3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e"
-      },
-      {
-        "title": "WILLOW - ALT",
-        "type": "dash",
-        "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd",
-        "key": "9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831"
-      },
-      {
-        "title": "TEN SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "PTV SPORTS HD",
-        "type": "hls",
-        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-        "key": null
-      },
-      {
-        "title": "EUROSPORT HD",
-        "type": "hls",
-        "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-        "key": null
-      },
-      {
-        "title": "TAPMAD - AQ",
-        "type": "hls",
-        "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-        "key": null
-      }
-    ]
-  },
-  {
     "id": 3417,
     "title": "D3 T20 Trophy",
     "slug": "d3-t20-trophy",
@@ -118,6 +54,12 @@
         "key": "8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc"
       },
       {
+        "title": "FOX CRICKET - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
+        "key": "3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e"
+      },
+      {
         "title": "WILLOW - ALT",
         "type": "dash",
         "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd",
@@ -154,6 +96,48 @@
         "key": null
       }
     ]
+  },
+  {
+    "id": 3420,
+    "title": "Sydney Thunder vs Perth Scorchers",
+    "slug": "Sydney-Thunder-vs-Perth-Scorchers",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Sydney Thunder",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+      "teamB": "Perth Scorchers",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTimeIST": "2027-01-02 13:45:00 IST",
+      "endTimeIST": "2027-01-02 17:45:00 IST",
+      "startTimeUTC": "2027/01/02 08:15:00 +0000",
+      "endTimeUTC": "2027/01/02 12:15:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 3421,
+    "title": "Sydney Sixers vs Adelaide Strikers",
+    "slug": "Sydney-Sixers-vs-Adelaide-Strikers",
+    "cat": "Cricket",
+    "status": "upcoming",
+    "event": {
+      "name": "Cricket",
+      "category": "Cricket",
+      "teamA": "Sydney Sixers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+      "teamB": "Adelaide Strikers",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTimeIST": "2027-01-03 13:45:00 IST",
+      "endTimeIST": "2027-01-03 17:45:00 IST",
+      "startTimeUTC": "2027/01/03 08:15:00 +0000",
+      "endTimeUTC": "2027/01/03 12:15:00 +0000"
+    },
+    "dashStreams": []
   },
   {
     "id": 3374,
