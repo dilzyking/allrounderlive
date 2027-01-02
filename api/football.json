@@ -1,85 +1,5 @@
 [
   {
-    "id": 3393,
-    "title": "Eibar vs Real Sociedad B",
-    "slug": "Eibar-vs-Real-Sociedad-B",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Eibar",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2839/image",
-      "teamB": "Real Sociedad B",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/24360/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-      "startTimeIST": "2027-01-02 18:30:00 IST",
-      "endTimeIST": "2027-01-02 20:50:00 IST",
-      "startTimeUTC": "2027/01/02 13:00:00 +0000",
-      "endTimeUTC": "2027/01/02 15:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "CRICFy LIVE",
-        "type": "dash",
-        "url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-        "key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-      }
-    ]
-  },
-  {
-    "id": 3394,
-    "title": "Rayo Vallecano vs Atlético Madrid",
-    "slug": "Rayo-Vallecano-vs-Atlético-Madrid",
-    "cat": "Football",
-    "status": "live",
-    "event": {
-      "name": "Football",
-      "category": "Football",
-      "teamA": "Rayo Vallecano",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2818/image",
-      "teamB": "Atlético Madrid",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-      "startTimeIST": "2027-01-02 18:30:00 IST",
-      "endTimeIST": "2027-01-02 20:50:00 IST",
-      "startTimeUTC": "2027/01/02 13:00:00 +0000",
-      "endTimeUTC": "2027/01/02 15:20:00 +0000"
-    },
-    "dashStreams": [
-      {
-        "title": "DAZN SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2mwcybldte/out/v1/18b4a6dd47b944e6952464925988b083/cenc.mpd",
-        "key": "42abe3670cb60a0360df0701e990ff55:3c0c1d28a3e78d1339832a51b03bc3a5"
-      },
-      {
-        "title": "beIN ENGLISH - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-        "key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-      },
-      {
-        "title": "D SPORTS - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-        "key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-      },
-      {
-        "title": "beIN LaLiga - AQ",
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5pcujat5qp/out/v1/9549c38c8ecb4920bb9a86274fb23c82/cenc.mpd",
-        "key": "14c480a4e02b511c2686238e497770a1:3a48af6173a9a12fcd56e5a0f82e1305"
-      },
-      {
-        "title": "ESPN DEPORTES HD",
-        "type": "dash",
-        "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-        "key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-      }
-    ]
-  },
-  {
     "id": 3395,
     "title": "Fiorentina vs Lazio",
     "slug": "Fiorentina-vs-Lazio",
@@ -186,10 +106,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5jptcn5kd7/out/v1/734e2579f6ef499a9d667b8911659679/cenc.mpd",
+        "key": "d54be49ae8088afee19683b987733854:c36e7d08e1021e89ecd127a6a934842e"
       }
     ]
   },
@@ -214,10 +134,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f7bbuvzdid/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd",
+        "key": "8ee6419067d33608c79f3d907ca9634c:4715285955a8cf4d06ae962d7dd241c1"
       }
     ]
   },
@@ -242,10 +162,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h9ibjyauj4/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd",
+        "key": "aa4648fb62b4d003a02ac652adc15c22:9a1d693ff6f5713ba6b53e6099f81490"
       }
     ]
   },
@@ -270,10 +190,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wttq5axllg/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd",
+        "key": "30309be0d9215f683b2d9948fba8d599:acc2c0f9c6f054f8461c84558d40d42c"
       }
     ]
   },
@@ -298,10 +218,10 @@
     },
     "dashStreams": [
       {
-        "title": "CRICFy LIVE",
-        "type": "hls",
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "key": null
+        "title": "FUBO SPORTS - AQ",
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7pwvzhtksl/out/v1/de058960bb97403fa0291d38b662be1f/cenc.mpd",
+        "key": "7cee39a6ca714e07a07c259880573937:0ebc9f26f0de9cd50b93c9d0db639877"
       }
     ]
   },
